@@ -4,6 +4,15 @@
  "pages": 5,
  "items": [
   {
+   "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "How my context engineering changed for Gemini 4 Neon (8 minute read)",
+   "snippet": "Most long agent prompts are old workarounds for weaker models - remove conflicting instructions and duplicated tool rules so that Gemini spends its thinking tokens on the actual task.",
+   "published_at": "2026-11-26T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://x.com/artificialanlys/status/2125691597602058284",
    "source": "TLDR AI",
    "weight": 1.5,
@@ -73,114 +82,6 @@
    "title": "langchain-ai/langchain langchain-anthropic==1.7.13",
    "snippet": "Changes since langchain-anthropic==1.7.12 release(anthropic): 1.7.13 (#42102) feat(anthropic): accept custom HTTP and SDK clients (#42101) chore(model-profiles): refresh model profile data (#42085) ch",
    "published_at": "2026-11-25T21:41:59+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph-cli==0.4.44",
-   "snippet": "Changes since cli==0.4.43 * feat(cli): add url to deploy list --json (#9793) * release(cli): 0.4.44 (#9794) * fix(cli): omit an empty secrets list when updating a deployment (#9737) * chore(deps): bum",
-   "published_at": "2026-11-25T20:52:34+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-   "snippet": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
-   "published_at": "2026-11-25T19:30:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "source": "Hugging Face blog",
-   "weight": 1.3,
-   "title": "Where scientists draw the line on AI agents",
-   "snippet": "",
-   "published_at": "2026-11-25T18:52:55+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-charts 0.3a0",
-   "snippet": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart",
-   "published_at": "2026-11-25T18:16:50+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-   "source": "The Pragmatic Engineer (Gergely Orosz)",
-   "weight": 1.2,
-   "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-   "snippet": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
-   "published_at": "2026-11-25T17:31:32+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.thealgorithmicbridge.com/p/why-ai-will-never-have-good-taste",
-   "source": "The Algorithmic Bridge (Alberto Romero)",
-   "weight": 1.0,
-   "title": "Why AI Will Never Have Good Taste",
-   "snippet": "A dosis of much-needed hope",
-   "published_at": "2026-11-25T17:31:08+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/traeger-cfo-resigns-months-retention-bonus-award-compensation/875778/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Traeger CFO resigns 8 months after retention bonus award",
-   "snippet": "Joey Hord is leaving less than a year after the grill maker said it would pay him a $270,938 bonus partly aimed at promoting retention.",
-   "published_at": "2026-11-25T16:27:05+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "California fines Afterpay $2.7M",
-   "snippet": "The state imposed the penalty on Block’s buy now, pay later business after finding the company failed to assess customers’ ability to repay loans.",
-   "published_at": "2026-11-25T16:05:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Illinois fights for interchange law",
-   "snippet": "The state’s attorney general filed a brief in appellate court Monday stressing the invalidity of a federal move to stop the Illinois Interchange Fee Prohibition Act.",
-   "published_at": "2026-11-25T16:03:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/polyais-ex-machine-learning-chief-raises-20m-for-new-robotics-startup/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "PolyAI’s ex-machine learning chief raises $20m for new robotics startup",
-   "snippet": "",
-   "published_at": "2026-11-25T15:00:17+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/deepfake-detections-surge-fraudsters-utilize-ai-report-finds/875693/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Deepfake detections surge as fraudsters utilize AI, report finds",
-   "snippet": "California, Texas and Florida driver’s licenses are among the most targeted identity documents in the world, Entrust says.",
-   "published_at": "2026-11-25T14:34:06+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
-   "source": "GitHub: All-Hands-AI/OpenHands",
-   "weight": 1.1,
-   "title": "All-Hands-AI/OpenHands v1.46.0",
-   "snippet": "## 1.46.0 (2026-11-25) ## What's Changed ### Features * feat(conversation): list and unshare the conversations shared with a team org (OHE-4205) by @hieptl in https://github.com/OpenHands/OpenHands/pu",
-   "published_at": "2026-11-25T14:13:07+00:00",
    "also_in": []
   }
  ]
