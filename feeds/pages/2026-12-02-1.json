@@ -1,87 +1,276 @@
 {
  "set": "2026-12-02",
  "page": 1,
- "pages": 1,
+ "pages": 4,
  "items": [
   {
-   "url": "https://www.finextra.com/event-info/647/financial-messaging-at-a-tipping-point-a-blueprint-for-modern-platforms",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Financial messaging at a tipping point: A blueprint for modern platforms",
-   "snippet": "What does the next phase of payments transformation look like?",
-   "published_at": "2026-12-02T15:00:00+00:00",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Datasette Charts: Datasette Advent Day 2",
+   "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I ",
+   "published_at": "2026-12-02T23:59:03+00:00",
    "also_in": []
   },
   {
-   "url": "https://sifted.eu/articles/devotion-labs-founding-team/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab",
-   "snippet": "",
-   "published_at": "2026-12-02T05:00:47+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "UK's AI ambitions collide with mounting safety fears",
-   "snippet": "",
-   "published_at": "2026-12-02T05:00:34+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/initiativ-e4m-seed/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
-   "snippet": "",
-   "published_at": "2026-12-02T05:00:31+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/11-early-stage-belgian-startups-to-watch-according-to-vcs/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "11 early-stage Belgian startups to watch, according to VCs",
-   "snippet": "",
-   "published_at": "2026-12-02T05:00:21+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.22",
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.1",
    "source": "GitHub: BerriAI/litellm",
    "weight": 1.1,
-   "title": "BerriAI/litellm 1.108.22 (LTS)",
-   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
-   "published_at": "2026-12-02T00:12:35+00:00",
+   "title": "BerriAI/litellm v1.112.1",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "published_at": "2026-12-02T21:33:51+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.vatcalc.com/angola/angola-b2b-e-invoicing-plans/",
-   "source": "VATCalc (e-invoicing)",
+   "url": "https://therecord.media/flock-safety-cameras-layoffs",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Flock announces major staff reduction amid ongoing backlash",
+   "snippet": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+   "published_at": "2026-12-02T21:30:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/ey-parthenon-rolls-out-ai-agents-mergers-acquisitions-advisory-work/876224/",
+   "source": "CFO Dive",
    "weight": 1.3,
-   "title": "Angola B2B e-invoicing Jan 2027 second phase",
-   "snippet": "",
-   "published_at": "2026-12-02T00:09:48+00:00",
+   "title": "EY-Parthenon rolls out AI agents for M&A advisory work",
+   "snippet": "The new platform reflects a broader push by consulting firms to use AI across the deal lifecycle.",
+   "published_at": "2026-12-02T20:57:13+00:00",
    "also_in": []
   },
   {
-   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-   "source": "Latent Space",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
+   "source": "GitHub: All-Hands-AI/OpenHands",
+   "weight": 1.1,
+   "title": "All-Hands-AI/OpenHands v1.48.0",
+   "snippet": "## 1.48.0 (2026-12-02) ## What's Changed ### Features * feat(automations): hide factory automations from the list by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20074 * feat(factorie",
+   "published_at": "2026-12-02T20:38:26+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Evaluating OpenWiki with WikiBench",
+   "snippet": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.",
+   "published_at": "2026-12-02T20:32:23+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Fine-tuning an open model on our docs agent's traces",
+   "snippet": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
+   "published_at": "2026-12-02T20:31:18+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette 1.0a47",
+   "snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 ",
+   "published_at": "2026-12-02T20:09:05+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/we-built-our-own-outbound-tool-in-a-weekend-our-agents-picked-a-vendor-wed-never-heard-of-and-they-closed-a-sponsorship-on-their-own-the-agents-019/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "We Built Our Own Outbound Tool in a Weekend, Our Agents Picked a Vendor We’d Never Heard Of, and They Closed a Sponsorship on Their Own: The Agents #019",
+   "snippet": "Amelia and I just published Episode #019 of The Agents. Same setup: 3 humans, 21+ agents in production, and a dog. This week our agents built their own first-touch outbound system in one weekend. They",
+   "published_at": "2026-12-02T20:01:18+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI blog",
    "weight": 1.4,
-   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-   "snippet": "December 1, 2026 — Amazon, the open frontier lab?",
-   "published_at": "2026-12-02T00:02:51+00:00",
+   "title": "The demand for frontier intelligence",
+   "snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "published_at": "2026-12-02T20:00:00+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "snippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "published_at": "2026-12-02T20:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+   "source": "Interconnects (Nathan Lambert)",
+   "weight": 1.3,
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "snippet": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+   "published_at": "2026-12-02T19:56:47+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111844/kalshi-banned-from-offering-sports-betting-to-new-york-users-under-21",
    "source": "Finextra headlines",
    "weight": 1.0,
-   "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
-   "snippet": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce.",
-   "published_at": "2026-12-02T00:01:00+00:00",
+   "title": "Kalshi banned from offering sports betting to New York users under 21",
+   "snippet": "New York Attorney General Letitia James and Governor Kathy Hochul today announced that they have secured a court order barring Kalshi from offering sports betting to individuals in New York under the ",
+   "published_at": "2026-12-02T19:53:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.23",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm 1.108.23 (LTS)",
+   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
+   "published_at": "2026-12-02T19:37:05+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/spyware-pegasus-poland-israel",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+   "snippet": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political oppone",
+   "published_at": "2026-12-02T19:15:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "snippet": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+   "published_at": "2026-12-02T18:30:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111843/allica-bank-revamps-app-with-ai",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Allica Bank revamps app with AI",
+   "snippet": "Allica Bank, the digital bank built uniquely for established businesses, has demonstrated how its investment in AI-native engineering is dramatically accelerating the pace at which it can build and im",
+   "published_at": "2026-12-02T18:28:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111842/sunbit-makes-senior-hires",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Sunbit makes senior hires",
+   "snippet": "Sunbit, the personalized finance partner that unlocks your best way to pay, today announced four leadership changes as it prepares for its next phase of growth. Eric Watson joins as Chief Legal Office",
+   "published_at": "2026-12-02T18:13:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111841/ncr-atleos-helps-st-galler-kantonalbank-streamline-atm-software-management",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "NCR Atleos helps St Galler Kantonalbank streamline ATM software management",
+   "snippet": "NCR Atleos Corporation (NYSE: NATL) (“Atleos”), a leader in expanding self-service financial access for financial institutions, retailers and consumers, known as NCR (Schweiz) GmbH in Switzerland, tod",
+   "published_at": "2026-12-02T18:11:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+   "snippet": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge",
+   "published_at": "2026-12-02T18:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+   "snippet": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently",
+   "published_at": "2026-12-02T17:55:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel MCP can now run AI Gateway models",
+   "snippet": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its rep",
+   "published_at": "2026-12-02T17:46:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+   "source": "GitHub: huggingface/transformers",
+   "weight": 0.9,
+   "title": "huggingface/transformers Patch release v5.25.1",
+   "snippet": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#515",
+   "published_at": "2026-12-02T17:30:34+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48",
+   "source": "GitHub: crewAIInc/crewAI",
+   "weight": 1.0,
+   "title": "crewAIInc/crewAI 1.15.48",
+   "snippet": "## What's Changed ### Features - Keep tool calls and results across conversational turns (#10026) - Pause a conversation turn for approval before listed tools run (#10030) - Let load_skill read a skil",
+   "published_at": "2026-12-02T17:27:14+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+   "snippet": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+   "published_at": "2026-12-02T17:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+   "source": "The Pragmatic Engineer (Gergely Orosz)",
+   "weight": 1.2,
+   "title": "How Ramp builds with AI",
+   "snippet": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+   "published_at": "2026-12-02T16:56:36+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
+   "snippet": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
+   "published_at": "2026-12-02T16:15:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/switzerland/switzerland-considers-0-5-vat-rise-for-military-expansion/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Swiss parliament backs defence VAT rise from 8.1% to 8.3%",
+   "snippet": "",
+   "published_at": "2026-12-02T16:05:03+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "snippet": "",
+   "published_at": "2026-12-02T15:59:23+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48846/bank-of-ireland-partners-gimi-to-make-learning-about-money-fun-for-kids",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
+   "snippet": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, sp",
+   "published_at": "2026-12-02T15:47:00+00:00",
    "also_in": []
   }
  ]
