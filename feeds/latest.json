@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:01:29+00:00",
+ "generated_at": "2026-12-04T06:50:04+00:00",
  "window_hours": 96,
  "sources_total": 84,
  "unavailable": [
@@ -15,57 +15,748 @@
   "r/MachineLearning top"
  ],
  "counts": {
-  "TLDR AI": 47,
-  "Finextra headlines": 32,
-  "Sifted": 19,
-  "Vercel blog": 18,
+  "TLDR AI": 44,
+  "Finextra headlines": 31,
+  "Sifted": 23,
+  "Vercel blog": 19,
   "Simon Willison": 12,
-  "OpenAI blog": 11,
-  "VATCalc (e-invoicing)": 10,
+  "OpenAI blog": 12,
+  "NVIDIA developer blog": 11,
+  "Hugging Face blog": 10,
   "CFO Dive": 10,
-  "Hugging Face blog": 9,
-  "NVIDIA developer blog": 8,
-  "Payments Dive": 8,
-  "Latent Space": 7,
+  "Payments Dive": 10,
+  "VATCalc (e-invoicing)": 10,
+  "Latent Space": 9,
+  "SaaStr (Jason Lemkin)": 7,
+  "SAP News Center": 6,
+  "GitHub: BerriAI/litellm": 5,
   "The Record": 5,
-  "SaaStr (Jason Lemkin)": 5,
-  "SAP News Center": 5,
-  "GitHub: BerriAI/litellm": 4,
-  "Lenny's Newsletter": 4,
-  "GitHub: anthropics/claude-code": 3,
-  "GitHub: crewAIInc/crewAI": 3,
-  "GitHub: All-Hands-AI/OpenHands": 2,
-  "LangChain blog": 2,
+  "GitHub: crewAIInc/crewAI": 4,
+  "GitHub: anthropics/claude-code": 4,
+  "Apple ML research": 4,
+  "LangChain blog": 3,
+  "GitHub: huggingface/transformers": 3,
+  "The Pragmatic Engineer (Gergely Orosz)": 3,
+  "GitHub: langchain-ai/langchain": 3,
+  "Lenny's Newsletter": 3,
+  "The Algorithmic Bridge (Alberto Romero)": 2,
+  "Tomasz Tunguz": 2,
+  "Stripe blog": 2,
   "Interconnects (Nathan Lambert)": 2,
-  "GitHub: huggingface/transformers": 2,
-  "The Pragmatic Engineer (Gergely Orosz)": 2,
   "GitHub: langchain-ai/langgraph": 2,
   "Exponential View (Azeem Azhar)": 2,
   "Google DeepMind blog": 2,
-  "Tomasz Tunguz": 2,
+  "GitHub: ollama/ollama": 1,
+  "Fintech Brainfood (Simon Taylor)": 1,
+  "GitLab blog": 1,
+  "GitHub: All-Hands-AI/OpenHands": 1,
   "Krebs on Security": 1,
   "Not Boring (Packy McCormick)": 1,
   "Net Interest (Marc Rubinstein)": 1,
   "Engineering Enablement (DX)": 1,
-  "Stripe blog": 1,
   "Ben's Bites": 1,
   "Last Week in AI": 1,
-  "One Useful Thing (Ethan Mollick)": 1,
-  "The Algorithmic Bridge (Alberto Romero)": 1,
-  "Apple ML research": 1,
-  "Sourcegraph blog": 1,
-  "GitLab blog": 1,
-  "Fintech Brainfood (Simon Taylor)": 1
+  "One Useful Thing (Ethan Mollick)": 1
  },
  "items": [
   {
-   "url": "https://www.finextra.com/event-info/649/an-industry-in-motion-why-real-time-becomes-the-foundation-for-everything-in-2027",
+   "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+   "snippet": "",
+   "published_at": "2026-12-04T05:00:46+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "13 cybersecurity startups to watch, according to VCs",
+   "snippet": "",
+   "published_at": "2026-12-04T05:00:18+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/the-uk-growth-stage-market-mapped/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The UK growth-stage market, mapped",
+   "snippet": "",
+   "published_at": "2026-12-04T05:00:08+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "snippet": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+   "published_at": "2026-12-04T04:47:10+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+   "snippet": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+   "published_at": "2026-12-04T04:16:07+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+   "source": "GitHub: ollama/ollama",
+   "weight": 1.0,
+   "title": "ollama/ollama v0.40.21",
+   "snippet": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github",
+   "published_at": "2026-12-04T03:20:31+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "snippet": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.",
+   "published_at": "2026-12-04T02:38:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+   "source": "GitHub: huggingface/transformers",
+   "weight": 0.9,
+   "title": "huggingface/transformers Release v5.26.0",
+   "snippet": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the",
+   "published_at": "2026-12-04T02:09:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments",
    "source": "Finextra headlines",
    "weight": 1.0,
-   "title": "An industry in motion: Why real-time becomes the foundation for everything in 2027",
-   "snippet": "How can financial institutions unlock real-time intelligence?",
+   "title": "Fed finalises rule for FedNow cross-border payments",
+   "snippet": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+   "published_at": "2026-12-04T00:01:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "snippet": "",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "snippet": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in",
+   "published_at": "2026-12-03T23:59:21+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.49",
+   "source": "GitHub: crewAIInc/crewAI",
+   "weight": 1.0,
+   "title": "crewAIInc/crewAI 1.15.49",
+   "snippet": "## What's Changed ### Bug Fixes - Fix agent to offer state tools only when the agent may change a field. - Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source. - Fix tools to preserve empty Exa content option dictionaries. ### Documentation - Update signer example to refuse a missing user. ### Performance - Improve resolution of an agent's platform apps in one request. ## Cont",
+   "published_at": "2026-12-03T23:20:32+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/fanatics-betting-hires-ex-peloton-cfo-sports/876369/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Fanatics Betting hires ex-Peloton CFO",
+   "snippet": "Liz Coddington will join New York City-based sports platform Fanatics on Jan. 1.",
+   "published_at": "2026-12-03T21:31:42+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Senators say Huang prioritized Nvidia profit over national security",
+   "snippet": "“You have proven over and over again that you cannot be trusted to tell the truth,” Sen. Jack Reed, D-R.I., told Nvidia CEO Jensen Huang during a Senate hearing.",
+   "published_at": "2026-12-03T21:04:37+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111863/tangerine-bank-goes-live-with-oscilar-to-unify-risk-decisioning",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Tangerine Bank goes live with Oscilar to unify risk decisioning",
+   "snippet": "Oscilar, the risk platform for financial institutions, today announced that it is live at Tangerine Bank, Canada’s original digital bank and a wholly-owned subsidiary of Scotiabank (one of Canada’s “Big 5” banks, with assets of approximately $1.5 trillion).",
+   "published_at": "2026-12-03T21:03:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.24",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm 1.108.24 (LTS)",
+   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
+   "published_at": "2026-12-03T20:29:57+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "snippet": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "published_at": "2026-12-03T20:18:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.336",
+   "snippet": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console - Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console - Added",
+   "published_at": "2026-12-03T20:16:11+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "AI-related job cuts resurge in November",
+   "snippet": "Layoffs tied to AI spiked after three relatively quiet months, amid a growing debate over the technology's impact on the workforce.",
+   "published_at": "2026-12-03T20:13:22+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Farther launches AI analyst",
+   "snippet": "Intelligent Wealth Management firm Farther Finance Inc. (Farther), overseeing more than $21 billion in client assets[1], today unveiled Sam, embedded intelligence built into Farther’s proprietary Intelligent Wealth Platform.",
+   "published_at": "2026-12-03T19:47:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111861/redwood-bank-introduces-automated-valuations-for-residential-buy-to-let-and-bridging-lending",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Redwood Bank introduces automated valuations for residential buy-to-let and bridging lending",
+   "snippet": "Redwood Bank has introduced automated valuation models (AVMs) for eligible residential investment/buy-to-let and bridging mortgage applications, helping brokers and landlords benefit from a simpler and more efficient lending process.",
+   "published_at": "2026-12-03T19:46:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Quote of the week: ‘This system is called capitalism’",
+   "snippet": "Warren Buffett, the legendary investor who died on Tuesday at the age of 96, shared his views on capitalism in the last annual shareholder letter he penned.",
+   "published_at": "2026-12-03T19:45:07+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33653/earned-wage-access-has-to-work-for-workers",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Earned Wage Access Has to Work for Workers",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-03T19:16:30+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-graphql 3.1a0",
+   "snippet": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 <l",
+   "published_at": "2026-12-03T19:04:57+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Rain expands to Europe via Dipocket acquisition",
+   "snippet": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+   "published_at": "2026-12-03T18:32:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel CDN adds cache bypass rules for frameworks",
+   "snippet": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching. Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache",
+   "published_at": "2026-12-03T18:08:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Visa Africa Fintech Accelerator startups raise over $150m",
+   "snippet": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
+   "published_at": "2026-12-03T18:05:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "snippet": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of",
+   "published_at": "2026-12-03T18:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "snippet": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+   "published_at": "2026-12-03T17:56:44+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "snippet": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+   "published_at": "2026-12-03T17:45:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+   "source": "The Pragmatic Engineer (Gergely Orosz)",
+   "weight": 1.2,
+   "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+   "snippet": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+   "published_at": "2026-12-03T17:20:57+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-anthropic==1.8.0",
+   "snippet": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) fix(core,la",
+   "published_at": "2026-12-03T17:02:17+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-openai==1.8.6",
+   "snippet": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#42230) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) chore(model-profiles): refresh model profile data (#42107) chore(m",
+   "published_at": "2026-12-03T16:59:39+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Fine-tuning an open model on our docs agent's traces",
+   "snippet": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
+   "published_at": "2026-12-03T16:34:26+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Evaluating OpenWiki with WikiBench",
+   "snippet": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.",
+   "published_at": "2026-12-03T16:34:26+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.0",
+   "snippet": "Changes since langchain-core==1.8.5 release(core): 1.9.0 (#42242) feat(core): give every `BaseMessage` an id by default (#42073) feat(core): prepare message ids for an auto-generated default (#42069) fix(core): standardize more content block shapes in content_blocks (#42205) fix(core): resolve block translators for hyphenated provider names (#42225) feat(core): expose prompt-cache policies in mode",
+   "published_at": "2026-12-03T16:25:38+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "20VC x SaaStr: Leopold’s 167-Page Comeback, OpenAI’s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
+   "snippet": "Harry Stebbings, Jason Lemkin, and Rory O’Driscoll on the hedge fund letter everyone read, the end of infinite private capital, why agents don’t churn, and the platform funds that are winning Rory is back this week, and he arrived having read all 167 pages of Leopold Aschenbrenner’s investor letter. The episode moved from that letter... <a class=\"more-link fade\" href=\"https://www.saastr.com/20vc-x",
+   "published_at": "2026-12-03T16:18:27+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "snippet": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+   "published_at": "2026-12-03T16:15:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "snippet": "",
+   "published_at": "2026-12-03T15:55:32+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "FedNow adds cross-border option",
+   "snippet": "The Federal Reserve finalized a new rule Tuesday letting intermediaries use the instant payments system to help move money over borders.",
+   "published_at": "2026-12-03T15:31:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Stripe launches managed stablecoin card programme",
+   "snippet": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
+   "published_at": "2026-12-03T15:25:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111860/lumin-digital-adds-ai-agent-detection-capabilities",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Lumin Digital adds AI agent detection capabilities",
+   "snippet": "Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform.",
+   "published_at": "2026-12-03T15:23:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "How PayPal is wooing merchants",
+   "snippet": "The company’s outgoing chief financial and operating officer described this week how the digital payments player has reworked its approach to merchants.",
+   "published_at": "2026-12-03T15:18:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "snippet": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+   "published_at": "2026-12-03T15:15:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/5-interesting-learnings-from-snowflake-at-7-billion-in-revenue-run-rate-43-growth-four-straight-quarters-of-acceleration-and-just-19-net-new-hires/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "5 Interesting Learnings from Snowflake at $7 Billion in Revenue Run-Rate: 43% Growth, Four Straight Quarters of Acceleration, and Just 19 Net New Hires",
+   "snippet": "Snowflake reported Q3 last night. Revenue was $1.74 billion, up 43% year over year. A year ago, revenue was $1.21 billion, growing 29%. Growth has now gone up four quarters in a row, and the business is at a run-rate approaching $7 billion. Large B2B companies almost never reaccelerate. Snowflake has done it four times... <a class=\"more-link fade\" href=\"https://www.saastr.com/5-interesting-learnin",
+   "published_at": "2026-12-03T15:00:56+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+   "snippet": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
    "published_at": "2026-12-03T15:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111859/synechron-expands-ai-capabilities-with-mantel-acquisition",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Synechron expands AI capabilities with Mantel acquisition",
+   "snippet": "Synechron, a global technology consulting firm, today announced it has agreed to acquire Mantel, the largest independent AI, data, cloud, and cyber transformation consultancy in Australia and New Zealand.",
+   "published_at": "2026-12-03T14:53:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111858/monex-canada-relocates-toronto-hq",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Monex Canada relocates Toronto HQ",
+   "snippet": "Monex Canada Inc. (\"Monex Canada\"), a subsidiary of the wider financial services group Monex S.A.P.I. de C.V. (\"Monex\"), an investment-grade global financial institution and a leader in commercial foreign exchange, today announced the relocation of its Toronto headquarters to a significantly expanded office space in the city's financial district.",
+   "published_at": "2026-12-03T14:51:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111857/realq-boosts-buy-side-connectivity-through-transficc-partnership",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "RealQ boosts buy-side connectivity through TransFICC partnership",
+   "snippet": "RealQ, the credit trading and data platform formed from the combination of Liquidnet Fixed Income and Neptune Networks, today announced a partnership with TransFICC, the specialist provider of fixed income connectivity.",
+   "published_at": "2026-12-03T14:50:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you",
+   "source": "The Algorithmic Bridge (Alberto Romero)",
+   "weight": 1.0,
+   "title": "The AI Encryption Scare: What You Actually Need to Know (Facts and Advice Only)",
+   "snippet": "How serious is it, and what should you do?",
+   "published_at": "2026-12-03T14:40:52+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "US government's cryptography warning sends bitcoin crashing",
+   "snippet": "Bitcoin's price tumbled by more than 10% to a two-year low on Wednesday after US authorities and tech giants warned that frontier-AI model advances pose a threat to current cryptography.",
+   "published_at": "2026-12-03T14:06:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "snippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.fintechbrainfood.com/p/agentic-black-friday",
+   "source": "Fintech Brainfood (Simon Taylor)",
+   "weight": 1.3,
+   "title": "🧠 The Agentic Black Friday that wasn’t.",
+   "snippet": "Paying isn’t hard. Everything before it is.",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111856/alphasense-secures-700m-credit-facility",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "AlphaSense secures $700m credit facility",
+   "snippet": "AlphaSense, the category-leading AI automation and market intelligence platform, today announced it has closed a $700 million revolving credit facility inclusive of a $200 million IPO accordion.",
+   "published_at": "2026-12-03T13:56:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111855/sgx-fx-secures-mtf-licences-in-uk-and-netherlands",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "SGX FX secures MTF licences in UK and Netherlands",
+   "snippet": "SGX FX, a leading provider of institutional FX trading solutions, has announced that it has been granted Multilateral Trading Facility (MTF) licenses in the UK and the Netherlands.",
+   "published_at": "2026-12-03T13:53:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "OpenTrade names Dan Appleton CFO",
+   "snippet": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
+   "published_at": "2026-12-03T13:52:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111853/anna-money-launches-ai-agent-for-smes",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Anna Money launches AI agent for SMEs",
+   "snippet": "Anna, the AI built to handle small business admin, today launches Hire Anna, an AI agent platform that takes on the everyday tasks small business owners currently struggle to do themselves.",
+   "published_at": "2026-12-03T13:51:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111852/compare-the-market-introduces-agentic-finance-protocol-to-set-rules-for-ai-shopping",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping",
+   "snippet": "Compare the Market today announced their support for AI agents facilitating consumer shopping of financial products, with the release of the Agentic Finance Protocol (AFP). Developed by Compare the Market, the AFP is an open protocol designed to help protect consumers buying regulated financial products sold or serviced via AI agents.",
+   "published_at": "2026-12-03T13:50:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "snippet": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+   "published_at": "2026-12-03T13:30:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/sweden/sweden-starts-implementing-eu-vida-vat-reforms/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Sweden enacts Jan 2027 EU ViDA VAT reforms",
+   "snippet": "",
+   "published_at": "2026-12-03T13:00:56+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+   "source": "SAP News Center",
+   "weight": 1.0,
+   "title": "COP31: After Antalya, the Economy Leads",
+   "snippet": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
+   "published_at": "2026-12-03T12:15:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "How we measure alignment",
+   "snippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "published_at": "2026-12-03T12:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33649/2027-in-banking-deadlines-data-and-ai-on-trial",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "2027 in Banking: Deadlines, Data and AI on Trial",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-03T11:54:42+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Builds now initialize up to 14s faster",
+   "snippet": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster. Two examples from real builds, measured before and afte",
+   "published_at": "2026-12-03T11:52:44+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+   "source": "SAP News Center",
+   "weight": 1.0,
+   "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+   "snippet": "One in three consumers delegate purchase decisions to AI, but 51% of shoppers continue to buy from the same brands year after year.",
+   "published_at": "2026-12-03T11:15:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/vinted-funding-valuation-raise-app/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Vinted aims to double valuation to €16bn, reports say",
+   "snippet": "",
+   "published_at": "2026-12-03T11:10:34+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Blueprint for growth: A CFO’s lessons on scaling",
+   "snippet": "",
+   "published_at": "2026-12-03T09:36:27+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33647/agentic-payments-who-confirms-and-where-the-agents-limit-should-sit",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Agentic payments: who confirms, and where the agent's limit should sit",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-03T09:03:03+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/poland/poland-raises-2023-intrastat-threshold/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Poland 2027 Intrastat threshold rises",
+   "snippet": "",
+   "published_at": "2026-12-03T07:00:46+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -75,7 +766,7 @@
    "title": "Denmark 25% VAT on short-term residential rentals July 2028",
    "snippet": "",
    "published_at": "2026-12-03T07:00:38+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -85,7 +776,7 @@
    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
    "snippet": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
    "published_at": "2026-12-03T06:03:43+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -95,7 +786,7 @@
    "title": "Quoting Matthew Prince",
    "snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on <a href=\"https:",
    "published_at": "2026-12-03T05:06:41+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -105,7 +796,7 @@
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "snippet": "",
    "published_at": "2026-12-03T05:01:31+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -115,7 +806,7 @@
    "title": "Most European startups will be locked out of the robotics revolution",
    "snippet": "",
    "published_at": "2026-12-03T05:00:51+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -125,7 +816,7 @@
    "title": "The Lord of the Rings-inspired startup aiming to use robots to rebuild stone cities",
    "snippet": "",
    "published_at": "2026-12-03T05:00:37+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -135,7 +826,7 @@
    "title": "What’s next in biotech — and why investors are coming back",
    "snippet": "",
    "published_at": "2026-12-03T05:00:36+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -145,7 +836,7 @@
    "title": "Exclusive: Balderton and Vsquared back Suprema in €25m seed round",
    "snippet": "",
    "published_at": "2026-12-03T05:00:27+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -155,7 +846,17 @@
    "title": "Exclusive: Over 70 VC firms vulnerable to email spoofing",
    "snippet": "",
    "published_at": "2026-12-03T05:00:06+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+   "snippet": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: <l",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -165,7 +866,7 @@
    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
    "snippet": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
    "published_at": "2026-12-03T02:15:24+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -175,7 +876,17 @@
    "title": "anthropics/claude-code v2.1.335",
    "snippet": "## What's changed - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans - Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row - Added click to view: in fullscreen outside VS Code, in a git rep",
    "published_at": "2026-12-03T00:17:36+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/nigeria/nigeria-6-digital-services-tax/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Nigeria Digital Services Tax January 2027",
+   "snippet": "",
+   "published_at": "2026-12-03T00:05:24+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -185,7 +896,7 @@
    "title": "Scotland launches project to accelerate quantum innovation in financial services",
    "snippet": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
    "published_at": "2026-12-03T00:01:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -195,7 +906,217 @@
    "title": "Narrative raises $30 Million for AI-powered compliance judgement",
    "snippet": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Threshold Ventures and Slow Ventures.",
    "published_at": "2026-12-03T00:01:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+   "source": "Apple ML research",
+   "weight": 1.0,
+   "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+   "snippet": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested attribute. This limitation has driven interest in activation steering techniques that offer more sta",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+   "source": "Apple ML research",
+   "weight": 1.0,
+   "title": "FastFrames: Video Generation at Interactive Latency",
+   "snippet": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We p",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+   "source": "Apple ML research",
+   "weight": 1.0,
+   "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+   "snippet": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it. We give a learner that achieves α = 2 with O",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://machinelearning.apple.com/research/informative-point-selection",
+   "source": "Apple ML research",
+   "weight": 1.0,
+   "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+   "snippet": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to construct informative prompts under a small point budget without task-specific training. Our method, PinP",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/blog/ai-sdk-7-1",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "AI SDK 7.1",
+   "snippet": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large toolsets, recovering from mid-stream errors, and tracing multi-process workflows as a single run. AI SDK 7.1",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+   "snippet": "MAI-Transcribe-2.5 from Microsoft AI is now available on AI Gateway for transcribing recorded audio. It processes an hour of audio in under six seconds across 65 languages, with speaker diarization for multi-speaker recordings such as meetings, interviews, and support calls, and support for up to 10,000 custom keywords per request for domain-specific terms like product, medi",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "MiniMax M4 now available on AI Gateway",
+   "snippet": "MiniMax M4 is now available on AI Gateway. It is MiniMax's new flagship, an open-weight multimodal reasoning model for coding and computer-use agents. Compared with earlier MiniMax models, M4 is a much larger model at 3T parameters and improves long-horizon coding. M4 also brings efficiency improvements. It activates only a small share of its total parameters for each token, so inference stays eff",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026",
+   "snippet": "GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe critical to scaling AI-assisted software delivery, including security capabilities, policy and governance, deployment capabilities, and source control, build automation and CI. “GitLab is a smart choice for enterprises focusing on consolidation, especia",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Gemini 4 Live and Gemini 4 Live Translate (7 minute read)",
+   "snippet": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (5 minute read)",
+   "snippet": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building it",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.arcee.ai/tools/distillkit",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "DistillKit (1 minute read)",
+   "snippet": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://labs.scale.com/blog/rsi-bench",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves (8 minute read)",
+   "snippet": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient at these tasks. Initial tests found that recursi",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/openai/mcpfs",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI's mcpfs (GitHub Repo)",
+   "snippet": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "The demand for frontier intelligence (2 minute read)",
+   "snippet": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://quadrillion.ai/qualia",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Quadrillion's Qualia Runs Research Experiments in Parallel (3 minute read)",
+   "snippet": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in a shared knowledge graph and delivers publication",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://x.com/ycombinator/status/2128185788890591552",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "The Case for Training and Owning Your Own AI Models (49 minute video)",
+   "snippet": "Open-weight models can run up to 1,000 times cheaper than frontier models.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Delete the Paper, Beat the Authors: FrontierCS 2 (9 minute read)",
+   "snippet": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://devin.ai/blog/devin-gets-a-gpu",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Devin Gets a GPU (8 minute read)",
+   "snippet": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS (7 minute read)",
+   "snippet": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+   "source": "Tomasz Tunguz",
+   "weight": 1.0,
+   "title": "How to Build a Software Factory",
+   "snippet": "Dan Shiebler, Co-Founder & CTO at Artemis Security, joined Theory Office Hours to explain how his team merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers, ships feature requests in under 24 hours, & now spends its scarce judgment on specification rather than code.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://stripe.com/blog/pqc",
+   "source": "Stripe blog",
+   "weight": 1.0,
+   "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+   "snippet": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
+   "published_at": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -205,7 +1126,7 @@
    "title": "Datasette Charts: Datasette Advent Day 2",
    "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: <a href=\"ht",
    "published_at": "2026-12-02T23:59:03+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -215,17 +1136,7 @@
    "title": "BerriAI/litellm v1.112.1",
    "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.1 ``` Same command for the `docker.io/litellm/litellm` image ## What's new in 1.112.1 2 PRs. 1 fixed. No action needed to upgrade ### C",
    "published_at": "2026-12-02T21:33:51+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/flock-safety-cameras-layoffs",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Flock announces major staff reduction amid ongoing backlash",
-   "snippet": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-   "published_at": "2026-12-02T21:30:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -235,7 +1146,7 @@
    "title": "EY-Parthenon rolls out AI agents for M&A advisory work",
    "snippet": "The new platform reflects a broader push by consulting firms to use AI across the deal lifecycle.",
    "published_at": "2026-12-02T20:57:13+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -245,27 +1156,17 @@
    "title": "All-Hands-AI/OpenHands v1.48.0",
    "snippet": "## 1.48.0 (2026-12-02) ## What's Changed ### Features * feat(automations): hide factory automations from the list by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20074 * feat(factories): add several automations from a factory's menu by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20076 * feat(factories): change an automation's factory from the list by @jpshackelfo",
    "published_at": "2026-12-02T20:38:26+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Evaluating OpenWiki with WikiBench",
-   "snippet": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.",
-   "published_at": "2026-12-02T20:32:23+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Fine-tuning an open model on our docs agent's traces",
-   "snippet": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
-   "published_at": "2026-12-02T20:31:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "url": "https://www.cfodive.com/news/anthropic-cfo-sells-75m-stock-ipo-compensation-ai-ipo/876201/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Anthropic CFO sells $75M in stock after IPO",
+   "snippet": "Anthropic CFO Krishna Rao exercised stock options eight days after the Claude operator went public in a historic debut.",
+   "published_at": "2026-12-02T20:18:08+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -275,7 +1176,7 @@
    "title": "datasette 1.0a47",
    "snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship",
    "published_at": "2026-12-02T20:09:05+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -285,7 +1186,7 @@
    "title": "We Built Our Own Outbound Tool in a Weekend, Our Agents Picked a Vendor We’d Never Heard Of, and They Closed a Sponsorship on Their Own: The Agents #019",
    "snippet": "Amelia and I just published Episode #019 of The Agents. Same setup: 3 humans, 21+ agents in production, and a dog. This week our agents built their own first-touch outbound system in one weekend. They chose a vendor neither of us had heard of, bought and configured the domains themselves, and started warming them up.... <a class=\"more-link fade\" href=\"https://www.saastr.com/we-built-our-own-outbou",
    "published_at": "2026-12-02T20:01:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -295,7 +1196,7 @@
    "title": "The demand for frontier intelligence",
    "snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
    "published_at": "2026-12-02T20:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -305,7 +1206,17 @@
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
    "snippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
    "published_at": "2026-12-02T20:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/cumberland-farms-says-ex-rosen-cfo-acted-alone-crack-fueled-fraud-embezzlement/876195/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Cumberland Farms says ex-Rosen CFO acted alone in crack-fueled fraud",
+   "snippet": "The convenience retailer said the electrical company lacked safeguards to protect its fuel cards from being used in its rogue CFO’s $4 million embezzlement scheme.",
+   "published_at": "2026-12-02T19:59:13+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -315,17 +1226,7 @@
    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
    "snippet": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
    "published_at": "2026-12-02T19:56:47+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111844/kalshi-banned-from-offering-sports-betting-to-new-york-users-under-21",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Kalshi banned from offering sports betting to New York users under 21",
-   "snippet": "New York Attorney General Letitia James and Governor Kathy Hochul today announced that they have secured a court order barring Kalshi from offering sports betting to individuals in New York under the age of 21.",
-   "published_at": "2026-12-02T19:53:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -335,57 +1236,7 @@
    "title": "BerriAI/litellm 1.108.23 (LTS)",
    "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
    "published_at": "2026-12-02T19:37:05+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/spyware-pegasus-poland-israel",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-   "snippet": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
-   "published_at": "2026-12-02T19:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "snippet": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
-   "published_at": "2026-12-02T18:30:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111843/allica-bank-revamps-app-with-ai",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Allica Bank revamps app with AI",
-   "snippet": "Allica Bank, the digital bank built uniquely for established businesses, has demonstrated how its investment in AI-native engineering is dramatically accelerating the pace at which it can build and improve banking technology, with its latest app and online banking redesign delivered in at least a quarter of the time taken by comparable projects historically.",
-   "published_at": "2026-12-02T18:28:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111842/sunbit-makes-senior-hires",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Sunbit makes senior hires",
-   "snippet": "Sunbit, the personalized finance partner that unlocks your best way to pay, today announced four leadership changes as it prepares for its next phase of growth. Eric Watson joins as Chief Legal Officer and Itai Perry steps into a new role as Chief Accounting Officer.",
-   "published_at": "2026-12-02T18:13:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111841/ncr-atleos-helps-st-galler-kantonalbank-streamline-atm-software-management",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "NCR Atleos helps St Galler Kantonalbank streamline ATM software management",
-   "snippet": "NCR Atleos Corporation (NYSE: NATL) (“Atleos”), a leader in expanding self-service financial access for financial institutions, retailers and consumers, known as NCR (Schweiz) GmbH in Switzerland, today announced that it has successfully completed an ATM software management initiative with St. Galler Kantonalbank (SGKB) in Switzerland, helping the bank establish a more structured and efficient app",
-   "published_at": "2026-12-02T18:11:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -395,17 +1246,7 @@
    "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
    "snippet": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge",
    "published_at": "2026-12-02T18:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-   "snippet": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-   "published_at": "2026-12-02T17:55:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -415,7 +1256,7 @@
    "title": "Vercel MCP can now run AI Gateway models",
    "snippet": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output form",
    "published_at": "2026-12-02T17:46:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -425,7 +1266,7 @@
    "title": "huggingface/transformers Patch release v5.25.1",
    "snippet": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo - Fix activate_past_recording default value (#51640) by @Cyrilvallez - [kernels] Use mamba-ssm v6 and f",
    "published_at": "2026-12-02T17:30:34+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -435,7 +1276,7 @@
    "title": "crewAIInc/crewAI 1.15.48",
    "snippet": "## What's Changed ### Features - Keep tool calls and results across conversational turns (#10026) - Pause a conversation turn for approval before listed tools run (#10030) - Let load_skill read a skill's reference files (#10029) - Sign each MCP HTTP request with an httpx.Auth (#10028) ### Bug Fixes - Fix build tool schemas whose property names start with an underscore (#10138) - Resolve traversal ",
    "published_at": "2026-12-02T17:27:14+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -445,7 +1286,7 @@
    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
    "snippet": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
    "published_at": "2026-12-02T17:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -455,7 +1296,7 @@
    "title": "How Ramp builds with AI",
    "snippet": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
    "published_at": "2026-12-02T16:56:36+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -465,7 +1306,7 @@
    "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
    "snippet": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
    "published_at": "2026-12-02T16:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -475,17 +1316,7 @@
    "title": "Swiss parliament backs defence VAT rise from 8.1% to 8.3%",
    "snippet": "",
    "published_at": "2026-12-02T16:05:03+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "Hugging Face blog",
-   "weight": 1.3,
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "snippet": "",
-   "published_at": "2026-12-02T15:59:23+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -495,17 +1326,7 @@
    "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
    "snippet": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, spending, games and quizzes.",
    "published_at": "2026-12-02T15:47:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111840/ecb-gives-update-on-significant-digital-euro-progress",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "ECB gives update on 'significant' digital euro progress",
-   "snippet": "The European Central Bank (ECB) has published the first progress report on the current phase of the digital euro project, which was launched in November 2025.",
-   "published_at": "2026-12-02T15:46:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -515,27 +1336,7 @@
    "title": "Inside Block’s $1.6B legal spending",
    "snippet": "The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion.",
    "published_at": "2026-12-02T15:45:03+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "snippet": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
-   "published_at": "2026-12-02T15:45:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111839/hkex-completes-tokenised-carbon-credit-pilot",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "HKEX completes tokenised carbon credit pilot",
-   "snippet": "Hong Kong Exchanges and Clearing Limited (HKEX) is pleased to announce today (Wednesday) the successful completion of a tokenised carbon credit pilot on its Core Climate marketplace that leverages a tokenisation platform currently under development by HKEX.",
-   "published_at": "2026-12-02T15:39:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -545,7 +1346,7 @@
    "title": "How B2B payments are evolving",
    "snippet": "Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions.",
    "published_at": "2026-12-02T15:25:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -555,7 +1356,7 @@
    "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
    "snippet": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
    "published_at": "2026-12-02T15:22:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -565,7 +1366,7 @@
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "snippet": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do no",
    "published_at": "2026-12-02T15:17:48+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -575,7 +1376,7 @@
    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
    "snippet": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to qu",
    "published_at": "2026-12-02T15:10:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -585,7 +1386,7 @@
    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
    "snippet": "",
    "published_at": "2026-12-02T15:06:47+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -595,7 +1396,7 @@
    "title": "Agents Will Finally Kill Email Marketing as We Know It",
    "snippet": "Every few years someone predicts the end of email marketing. Social was going to replace it, then content syndication, then chat, then community, then SMS. Email outlasted all of them. It’s still the best-performing channel for most B2B companies, and at SaaStr it has driven event ticket sales, sponsorship renewals and the newsletter for 14... Continue Reading",
    "published_at": "2026-12-02T15:00:59+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -605,27 +1406,7 @@
    "title": "Banco do Brasil partners Wise Platform on multi-currency accounts and international payments",
    "snippet": "Banco do Brasil has enlisted Wise Platform for a global multi-currency account, initially targeting the high-income segment.",
    "published_at": "2026-12-02T14:59:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111838/boerse-stuttgart-digital-supports-tatra-bankas-crypto-investing-launch",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Boerse Stuttgart Digital support's Tatra banka's crypto investing launch",
-   "snippet": "Boerse Stuttgart Digital, Europe's leading infrastructure partner for crypto and digital assets, enables Tatra banka to become the first bank in Slovakia to offer its clients direct access to crypto investing.",
-   "published_at": "2026-12-02T14:57:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111837/airwallex-joins-frances-cb-network",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Airwallex joins France's CB network",
-   "snippet": "Airwallex, a global financial services and payments platform for businesses, is joining the Cartes Bancaires CB network, France's domestic card and mobile payment network.",
-   "published_at": "2026-12-02T14:56:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -635,7 +1416,7 @@
    "title": "How Gen Z Turned UK Open Banking Into an Everyday Utility",
    "snippet": "Author: A finextra community member",
    "published_at": "2026-12-02T14:28:01+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -645,17 +1426,7 @@
    "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
    "snippet": "Brits should consider opening a second bank account to help protect against the risk of artificial intelligence-powered cyber attacks, says the UK's AI minister.",
    "published_at": "2026-12-02T14:10:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111836/diebold-nixdorf-lunches-cash-recycling-platform",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Diebold Nixdorf lunches cash recycling platform",
-   "snippet": "Diebold Nixdorf (NYSE: DBD), a world leader in transforming the way people bank and shop, today launched the RM5V, a high-performance cash recycling platform.",
-   "published_at": "2026-12-02T14:05:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -665,7 +1436,7 @@
    "title": "My Essay on Michael Levin in LIFE",
    "snippet": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "published_at": "2026-12-02T13:57:37+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -675,37 +1446,7 @@
    "title": "Prediction Markets: Gambling in a Financial Suit?",
    "snippet": "Author: A finextra community member",
    "published_at": "2026-12-02T13:54:06+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111835/broadridge-launches-connectivity-to-crypto-trading-venues",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Broadridge launches connectivity to crypto trading venues",
-   "snippet": "Broadridge (NYSE: BR) today announced the expansion of its digital asset connectivity providing access to multiple cryptocurrency liquidity destinations through Broadridge’s modular, low-latency, multi-asset principal trading platform within its Trading and Connectivity Solutions offering.",
-   "published_at": "2026-12-02T13:35:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111834/travelex-and-tesco-launch-pre-paid-travel-card",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Travelex and Tesco launch pre-paid travel card",
-   "snippet": "Leading foreign exchange company Travelex and Tesco Insurance and Money Services have launched the new Tesco Travel Money Card, giving customers a new, convenient, prepaid option for managing and spending their travel money overseas.",
-   "published_at": "2026-12-02T13:33:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111833/bravo-selects-mangopay-to-modernise-debt-repayments-with-wallets",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Bravo selects Mangopay to modernise debt repayments with wallets",
-   "snippet": "Bravo, the global fintech company facilitating debt restructuring and repayment arrangements between customers and creditors, has selected Mangopay to manage the movement of funds across its debt resolution services through Mangopay’s wallet-first payment infrastructure.",
-   "published_at": "2026-12-02T13:31:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -715,7 +1456,7 @@
    "title": "5 Interesting Learnings from 6sense’s 2026 B2B Buyer Experience Report: 92% of Winners Were on the Day 1 Shortlist, 82% of Buyers Picked Their Pre-Contact Favorite, and LLM Use Fell to 81%",
    "snippet": "6sense published its 2026 Global B2B Buyer Experience Report on November 2. The study covers 3,596 completed-purchase journeys and 1,011 no-decision (stalled or abandoned) journeys, all purchases of $25K or more. This is the fourth year 6sense has run it. Three things to know about the data. Respondents had to have made a qualifying purchase... <a class=\"more-link fade\" href=\"https://www.saastr.co",
    "published_at": "2026-12-02T13:00:17+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -725,7 +1466,7 @@
    "title": "Bye Bye Buffett",
    "snippet": "A Recap of Some of My Best Buffett Bits",
    "published_at": "2026-12-02T11:34:54+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -735,7 +1476,7 @@
    "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
    "snippet": "Freya as an important part of how he manages everyday life, both at home and at work",
    "published_at": "2026-12-02T11:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -745,7 +1486,7 @@
    "title": "We figured out how to measure agent effectiveness",
    "snippet": "A new way to measure the quality of context AI agents work with, and the friction poor context creates.",
    "published_at": "2026-12-02T11:09:02+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -755,7 +1496,7 @@
    "title": "Winning Corporate Trust: What Mid Sized Businesses Need From Their Banks",
    "snippet": "At Sibos 2026, BankiFi reveals how banks can solve mid-corporate operational complexity and win relationship primacy beyond traditional banking.",
    "published_at": "2026-12-02T11:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -765,7 +1506,7 @@
    "title": "The most in-demand startups in Europe, city by city",
    "snippet": "",
    "published_at": "2026-12-02T10:40:39+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -775,7 +1516,7 @@
    "title": "Planet A shifts focus with new €200m fund — here’s what it’s after",
    "snippet": "",
    "published_at": "2026-12-02T08:00:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -785,27 +1526,7 @@
    "title": "Joint statement on transition to post-quantum cryptography",
    "snippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "published_at": "2026-12-02T08:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33637/the-invisible-competitive-advantage-behind-every-successful-checkout",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "The Invisible Competitive Advantage Behind Every Successful Checkout",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-02T07:29:14+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33636/europes-next-central-banker-prefers-tokenised-deposits-is-europe-out-of-step-on-stablecoins",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Europe's Next Central Banker Prefers Tokenised Deposits. Is Europe Out of Step on Stablecoins?",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-02T07:29:01+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -815,7 +1536,7 @@
    "title": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab",
    "snippet": "",
    "published_at": "2026-12-02T05:00:47+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -825,7 +1546,7 @@
    "title": "UK's AI ambitions collide with mounting safety fears",
    "snippet": "",
    "published_at": "2026-12-02T05:00:34+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -835,7 +1556,7 @@
    "title": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
    "snippet": "",
    "published_at": "2026-12-02T05:00:31+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -845,7 +1566,7 @@
    "title": "11 early-stage Belgian startups to watch, according to VCs",
    "snippet": "",
    "published_at": "2026-12-02T05:00:21+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -855,7 +1576,7 @@
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "snippet": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "published_at": "2026-12-02T01:05:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -865,7 +1586,7 @@
    "title": "BerriAI/litellm 1.108.22 (LTS)",
    "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
    "published_at": "2026-12-02T00:12:35+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -875,7 +1596,7 @@
    "title": "Angola B2B e-invoicing Jan 2027 second phase",
    "snippet": "",
    "published_at": "2026-12-02T00:09:48+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -885,17 +1606,7 @@
    "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
    "snippet": "December 1, 2026 — Amazon, the open frontier lab?",
    "published_at": "2026-12-02T00:02:51+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
-   "snippet": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce.",
-   "published_at": "2026-12-02T00:01:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -905,7 +1616,7 @@
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "snippet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -915,7 +1626,7 @@
    "title": "Momentic builds software tests that adapt as products change",
    "snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -925,7 +1636,7 @@
    "title": "Bringing dots to more people in ChatGPT",
    "snippet": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -935,7 +1646,7 @@
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
    "snippet": "",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -945,7 +1656,7 @@
    "title": "Flint v1.1 now available on AI Gateway for free",
    "snippet": "Flint v1.1 from Recursive is now available on AI Gateway for free, replacing recursive/flint-v1 . Flint v1.1 is an updated release of Recursive's open-weight mixture-of-experts model for coding agents (39.8B total parameters, 2.5B active per token), built to investigate codebases, fix bugs, implement features, and write tests. Compared with Flint v1, the",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -955,7 +1666,7 @@
    "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
    "snippet": "Fish Audio's S3 Pro text-to-speech model and Transcribe 2 Pro speech-to-text model are now available on AI Gateway. Both models are free through December 31. S3 Pro is Fish Audio's text-to-speech model for voice agents, with lower latency and more natural, accurate speech than its S2 models. It works with the same Fish Audio voices as earlier models. Text i",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -965,7 +1676,7 @@
    "title": "SubQ Savant 1.4 now available on AI Gateway",
    "snippet": "SubQ Savant 1.4 from Subquadratic is now available on AI Gateway. SubQ Savant 1.4 is a long-context reasoning model with a 4M-token context window, the largest on AI Gateway at launch and about twice the next largest. That is enough to send a full codebase, a large contract set, or a long research archive in one request instead of chunking it or building a retrieval pipeline. The model accepts ima",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -975,7 +1686,7 @@
    "title": "Amazon Ergo (4 minute read)",
    "snippet": "Amazon released Ergo, its first open-weights model, built for coding and AI agents. The 1.1-trillion-parameter model ranks first among US open-weights models on Amazon's own coding benchmarks. It costs $1 per million input tokens and $3 per million output tokens on Bedrock. The weights are on Hugging Face.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -985,7 +1696,7 @@
    "title": "NVIDIA Nemotron 4 (9 minute read)",
    "snippet": "Nvidia announced Nemotron 4, a family of open models for agents that handle long coding and knowledge work. The first model, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning to follow.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -995,7 +1706,7 @@
    "title": "The State of Post-Training Systems (22 minute read)",
    "snippet": "Post-training moved from being a data problem in 2022 to a distributed-systems problem in 2026. Algorithms are largely a commodity now. What separates one team's run from another's is the machine around the algorithm. This blog looks at the current state of play, what breaks in production, the build-versus-buy decision, and the open questions nobody has answered yet.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1005,7 +1716,7 @@
    "title": "Research note: Takeaways from practicing incident investigation (38 minute read)",
    "snippet": "Many evaluation harnesses let an agent's code use the harness' model access. Cross-referencing transcripts with network logs allows researchers to be confident about what agents did. Investigator agents are very helpful for figuring out what happened, but they're much worse at the 'softer' parts of incident investigation. Misbehaving agents exhibit motivated reasoning and explain their actions in ",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1015,7 +1726,7 @@
    "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)",
    "snippet": "Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, restricting web searches to information available before each outcome. On 600 unseen events, its forecasting skill score rose from 12.4 to 24.0, beating Qwen3.5-27B's 20.7 with the same tools.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1023,9 +1734,9 @@
    "source": "TLDR AI",
    "weight": 1.5,
    "title": "CellGemma: Predicting Cell Responses to Accelerate Cancer Research (4 minute read)",
-   "snippet": "CellGemma is an open Google DeepMind model that predicts how human cells respond to drugs and gene edits. It was trained on more than 564 million cell states and runs on a single workstation GPU.",
+   "snippet": "CellGemma is an open Google DeepMind model that predicts how human cells respond to drugs and gene edits. It was trained on more than 564 million cell states and runs on a single workstation GPU. Discuss on TLDR →",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1035,7 +1746,7 @@
    "title": "Unlimited SVG Works (GitHub Repo)",
    "snippet": "Generating a complete SVG for a complex image is very token-expensive. Unlimited SVG makes it much cheaper by dramatically shrinking the visual prefix before decoding even begins and using a mixture-of-experts model that only activates around 0.5 billion parameters per token. It can sustain real-time generation well past 10,000 tokens. Unlimited SVG makes long-horizon, complex SVG conversion pract",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1045,7 +1756,7 @@
    "title": "RightNow Mini (Hugging Face Repo)",
    "snippet": "RightNow Mini is Inkling 2 Mini but set up to do coding work fast on a single GPU. It uses the original Inkling 2 Mini weights but runs 2.83 times faster on one GPU. The model's deep mode fixes 92 of 100 SWE-bench Verified coding tasks, where a single attempt fixes 75. RightNow Mini is released under Apache 2.0.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1055,7 +1766,7 @@
    "title": "Amazon Unveils Trainium3SR, a Faster AI Inference Chip (8 minute read)",
    "snippet": "Trainium3SR is a new Amazon chip system that pairs Trainium3 with a specialized chip that generates the output. Amazon says it runs Ergo at up to 2,200 output tokens per second, nearly 5x its standard speed. It is in limited preview.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1065,7 +1776,7 @@
    "title": "Meta is testing whether AI agents can sell hardware (4 minute read)",
    "snippet": "Meta tests selling hardware with AI agent-integrated Muse Charm pendants, priced at $299, offering a year of free Verizon 5G. The device, aimed at reducing dependence on app stores, integrates with the Muse AI app and features a camera, microphone, and connectivity options. Despite enthusiasm for AI, consumer interest in AI-powered gadgets like the Muse Charm remains uncertain compared to multifun",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1075,7 +1786,7 @@
    "title": "AWS Context is now generally available (1 minute read)",
    "snippet": "Context is a new service on AWS that gives agents a shared understanding of how businesses work, enabling them to provide validated and reliable answers and actions.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1085,7 +1796,7 @@
    "title": "You have to be disagreeable to use AI well (7 minute read)",
    "snippet": "Using AI well takes a strong ego and a willingness to keep pushing back on confident, authoritative output.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1095,7 +1806,7 @@
    "title": "Reward Hacking Benchmark (20 minute read)",
    "snippet": "Gray Swan's Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1105,7 +1816,7 @@
    "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces' (4 minute read)",
    "snippet": "Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how it can be used.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1115,7 +1826,7 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (2 minute read)",
    "snippet": "Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards, according to a cryptography review group. Discuss on TLDR →",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1125,7 +1836,7 @@
    "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
    "snippet": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1135,7 +1846,7 @@
    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
    "snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. <",
    "published_at": "2026-12-01T23:59:01+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1145,7 +1856,7 @@
    "title": "datasette 1.0a46",
    "snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in",
    "published_at": "2026-12-01T23:08:10+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1155,7 +1866,7 @@
    "title": "BerriAI/litellm v1.112.0",
    "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.0 ``` Same command for the `docker.io/litellm/litellm` image ## What's new in 1.112.0 810 PRs. 121 added, 317 fixed, 60 changed, 12 imp",
    "published_at": "2026-12-01T22:24:54+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1165,17 +1876,7 @@
    "title": "anthropics/claude-code v2.1.334",
    "snippet": "## What's changed - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237) - Windows: Added `/desktop` and `claude --desktop` on Arm computers - Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets - Self-hosted run",
    "published_at": "2026-12-01T22:12:28+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33635/how-fintech-became-integral-to-closing-talent-gaps-for-small-businesses-in-emerging-industries",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "How Fintech Became Integral to Closing Talent Gaps for Small Businesses in Emerging Industries",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-01T22:08:44+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1185,7 +1886,7 @@
    "title": "ty 1.0",
    "snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usag",
    "published_at": "2026-12-01T21:53:09+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1195,7 +1896,7 @@
    "title": "langchain-ai/langgraph langgraph-cli==0.4.45",
    "snippet": "Changes since cli==0.4.44 * release(cli): 0.4.45 (#9974) * feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)",
    "published_at": "2026-12-01T20:56:52+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1205,7 +1906,7 @@
    "title": "Job openings exceed forecasts, countering fear of ‘AI Jobspocalypse’",
    "snippet": "Employers seek “workers who can use AI to address bread and butter business problems,” according to Bill Adams, chief U.S. economist at Fifth Third Commercial Bank.",
    "published_at": "2026-12-01T20:50:24+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1215,17 +1916,7 @@
    "title": "AT Protocol: The Spaces Public Beta is Now Live",
    "snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introd",
    "published_at": "2026-12-01T20:48:54+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Veridox raises $6.5m to help insurers take on AI fraud",
-   "snippet": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence.",
-   "published_at": "2026-12-01T20:46:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1235,7 +1926,7 @@
    "title": "Nvidia CFO says 10-Q delayed for ‘more diligence’",
    "snippet": "The delay comes amid leadership turmoil at Nvidia and a reported SEC probe into its accounting practices.",
    "published_at": "2026-12-01T20:18:58+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1245,7 +1936,7 @@
    "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
    "snippet": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
    "published_at": "2026-12-01T20:18:12+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1255,7 +1946,7 @@
    "title": "Vercel CI now supports public GitHub repositories",
    "snippet": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests fr",
    "published_at": "2026-12-01T20:13:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1265,7 +1956,7 @@
    "title": "Coinbase swipes Peloton CAO",
    "snippet": "Saqib Baig steps into the chief accounting officer role as the company seeks to broaden its strategy beyond crypto and become an “everything platform.”",
    "published_at": "2026-12-01T20:02:37+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1275,7 +1966,7 @@
    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
    "snippet": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
    "published_at": "2026-12-01T19:58:05+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1285,7 +1976,7 @@
    "title": "🗞️ The Substack bears are wrong",
    "snippet": "Business isn’t easy.... but then again it isn’t meant to be.",
    "published_at": "2026-12-01T19:53:54+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1295,7 +1986,7 @@
    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
    "snippet": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
    "published_at": "2026-12-01T19:40:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1305,17 +1996,7 @@
    "title": "Streamlined domain setup and overview page",
    "snippet": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider. Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected proj",
    "published_at": "2026-12-01T19:24:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/meta-backed-scale-ai-names-spotify-cfo-finance-chief-nvidia-labor/876044/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Meta-backed Scale AI names ex-Spotify CFO as finance chief",
-   "snippet": "Spotify alum Paul Vogel will join ScaleAI next month as it expands its enterprise offerings and aims to put past controversies concerning its labor practices in the rearview.",
-   "published_at": "2026-12-01T19:22:39+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1323,9 +2004,9 @@
    "source": "NVIDIA developer blog",
    "weight": 1.0,
    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-   "snippet": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated",
+   "snippet": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicl",
    "published_at": "2026-12-01T19:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1335,17 +2016,7 @@
    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
    "snippet": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
    "published_at": "2026-12-01T19:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
-   "snippet": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations.",
-   "published_at": "2026-12-01T18:40:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1355,7 +2026,7 @@
    "title": "huggingface/transformers Release v5.25.0",
    "snippet": "# Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context wind",
    "published_at": "2026-12-01T18:05:19+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1365,7 +2036,7 @@
    "title": "VCs ‘cynical’ about UK’s new defence financing strategy",
    "snippet": "",
    "published_at": "2026-12-01T17:03:39+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1375,7 +2046,7 @@
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "snippet": "",
    "published_at": "2026-12-01T17:01:46+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1385,7 +2056,7 @@
    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
    "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "published_at": "2026-12-01T16:58:29+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1395,7 +2066,7 @@
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
    "published_at": "2026-12-01T16:30:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1405,7 +2076,7 @@
    "title": "Inside Ramp's AI Transformation",
    "snippet": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
    "published_at": "2026-12-01T16:17:11+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1415,7 +2086,7 @@
    "title": "Quoting Josh Dunsterville",
    "snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to <a href=\"https://grok.com/news/cursor-is-now",
    "published_at": "2026-12-01T16:10:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1425,7 +2096,7 @@
    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
    "snippet": "",
    "published_at": "2026-12-01T15:50:26+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1435,7 +2106,7 @@
    "title": "Agentic fraud creeps into holidays",
    "snippet": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking.",
    "published_at": "2026-12-01T15:50:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1445,17 +2116,7 @@
    "title": "langchain-ai/langgraph langgraph==1.2.25",
    "snippet": "Changes since 1.2.24 * release(langgraph): 1.2.25 (#9968) * fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) * fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) * fix(langgraph): add \"tools\" to the public `StreamMode` type (#9778) * refactor(langgraph): name the `__root__` channel with a `ROOT` constant (#9775) * c",
    "published_at": "2026-12-01T15:43:20+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48839/uphold-buys-dlt-finance-for-european-expansion",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Uphold buys DLT Finance for European expansion",
-   "snippet": "US onchain finance infrastructure provider Uphold has strengthened its European business through the acquisition of Germany's DLT Finance. Terms of the deal were not disclosed.",
-   "published_at": "2026-12-01T15:38:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1465,17 +2126,7 @@
    "title": "Airwallex creates chief AI post",
    "snippet": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products.",
    "published_at": "2026-12-01T15:27:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48838/pra-and-lloyds-chiefs-raise-encryption-concerns",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "PRA and Lloyds chiefs raise encryption concerns",
-   "snippet": "Prudential Regulation Authority chief executive Katharine Braddick and Lloyds ⁠Bank CEO Charlie Nunn have both sounded the alarm on the threat to encryption posed by AI and quantum computing.",
-   "published_at": "2026-12-01T15:02:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1485,17 +2136,7 @@
    "title": "VC Math Is All Over the Place. An 11.6x Exit Can Disappoint, and a $400M Exit Can Return 0.1x of the Fund.",
    "snippet": "This week Itamar Novick posted that one of his portfolio companies sold for 11.6x what he put in. “I wasn’t happy about it.” VC math really is all over the place A traditional pre-seed / seed fund is fairly diversified, and that means to just do \"1x\", just return what's invested, you need one 50x... Continue Readin",
    "published_at": "2026-12-01T15:00:54+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/what-jensen-huangs-return-as-nvidia-ceo-means-for-corporate-governance/875975/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "What Jensen Huang’s return as Nvidia CEO means for corporate governance",
-   "snippet": "Experts say the whirlwind CEO ouster-to-return has takeaways that can help companies and boards better prepare their corporate governance and succession planning policies.",
-   "published_at": "2026-12-01T14:30:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1505,7 +2146,7 @@
    "title": "How do you know what to ask AI",
    "snippet": "Nobody taught us how to Google",
    "published_at": "2026-12-01T14:03:50+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1515,7 +2156,7 @@
    "title": "Be brief. Be brilliant. Be gone.",
    "snippet": "How to communicate effectively to executives in high-stakes situations",
    "published_at": "2026-12-01T14:03:50+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1525,7 +2166,7 @@
    "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
    "snippet": "The USDA has launched one of the most consequential federal payroll modernization efforts in recent history.",
    "published_at": "2026-12-01T13:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1535,7 +2176,7 @@
    "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
    "snippet": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise-managed Authentication (EMA). Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Ver",
    "published_at": "2026-12-01T13:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1545,17 +2186,7 @@
    "title": "How AI Is Reshaping the SAP S/4HANA Journey",
    "snippet": "The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.",
    "published_at": "2026-12-01T12:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/workforce-cuts-help-fund-cfos-ai-investments-gartner/875942/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Workforce cuts expected to fund AI budget hikes in 2027: Gartner",
-   "snippet": "Seventy percent of surveyed companies expect AI adoption to drive selling, general and administrative headcount reductions next year.",
-   "published_at": "2026-12-01T12:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1565,17 +2196,7 @@
    "title": "Exclusive: Hoxton Ventures cofounders clash in legal dispute",
    "snippet": "",
    "published_at": "2026-12-01T11:08:58+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/finance-next-hurdle-push-for-trusted-ai-agents/874715/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Finance’s next AI hurdle: The push for trusted agents",
-   "snippet": "Firms that successfully deploy AI agents will be those that deliver reliable results, defined boundaries and accountability, writes Sage CTO Aaron Harris.",
-   "published_at": "2026-12-01T11:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1585,7 +2206,7 @@
    "title": "How Payments Are Shifting From Transactions To a Future of Programmability",
    "snippet": "In this interview, Visa's Mathieu Altwegg explores how payments and commerce are becoming more programmable, and what this could mean for consumers, businesses and financial institutions.",
    "published_at": "2026-12-01T11:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1595,7 +2216,7 @@
    "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
    "snippet": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
    "published_at": "2026-12-01T09:59:52+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1605,7 +2226,7 @@
    "title": "2027 global VAT changes",
    "snippet": "",
    "published_at": "2026-12-01T08:02:57+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1615,7 +2236,7 @@
    "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
    "snippet": "Teams that bring their own provider keys (BYOK) on AI Gateway can now fall back to their own keys instead of Vercel keys. By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys. You can now choose to use your own keys for fallback requests. For teams with strict com",
    "published_at": "2026-12-01T08:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1625,7 +2246,7 @@
    "title": "Cuba proposes VAT implementation 2027 to replace sales taxes",
    "snippet": "",
    "published_at": "2026-12-01T07:24:50+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1635,7 +2256,7 @@
    "title": "Spain 10% VAT on house rentals",
    "snippet": "",
    "published_at": "2026-12-01T06:06:48+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1645,7 +2266,7 @@
    "title": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
    "snippet": "",
    "published_at": "2026-12-01T05:01:46+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1655,7 +2276,7 @@
    "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
    "snippet": "",
    "published_at": "2026-12-01T05:00:31+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1665,7 +2286,7 @@
    "title": "The ‘weird’ vanishing of UK seed investors",
    "snippet": "",
    "published_at": "2026-12-01T05:00:02+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1675,7 +2296,7 @@
    "title": "datasette 1.0a45",
    "snippet": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new",
    "published_at": "2026-12-01T00:04:32+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1685,27 +2306,7 @@
    "title": "Kuwait VAT implementation – excise tax first",
    "snippet": "",
    "published_at": "2026-12-01T00:01:32+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/bulgaria/bulgaria-e-invoice-proposal-2023/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Bulgaria July 2028 e-invoicing and VAT e-reporting adopted",
-   "snippet": "",
-   "published_at": "2026-12-01T00:01:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/denmark/denmark-delays-digital-certified-invoicing-and-bookkeeping/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Denmark automatic e-invoicing registration and expanded SAF-T 2027",
-   "snippet": "",
-   "published_at": "2026-12-01T00:00:38+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1715,7 +2316,7 @@
    "title": "GLM 5.4 now available on AI Gateway",
    "snippet": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR providers. The Loop Transformer runs a shared block of layers twice per",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1725,7 +2326,7 @@
    "title": "Security Review now supports Deep Scans",
    "snippet": "Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. For projects, a Deep Scan reviews the root directory and the local packages it depends on in the same repository. For repositories, a Deep Scan reviews all of the code in a repository, including code not deployed by projects. How Deep Scans work A Deep ",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1735,7 +2336,7 @@
    "title": "Ergo 1.0 now available on AI Gateway",
    "snippet": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, a",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1745,7 +2346,7 @@
    "title": "Vercel Egress Firewall is available in private beta",
    "snippet": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1755,7 +2356,7 @@
    "title": "Dario Amodei Calls to Pace the Frontier (14 minute read)",
    "snippet": "Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1765,7 +2366,7 @@
    "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026 (1 minute read)",
    "snippet": "Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1775,7 +2376,7 @@
    "title": "People must remain in control of the future (4 minute read)",
    "snippet": "OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity's control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where suffici",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1785,7 +2386,7 @@
    "title": "Inside GitHub Copilot Code Review (14 minute read)",
    "snippet": "GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1795,7 +2396,7 @@
    "title": "Initial Weights an LLM Can Write as Code (3 minute read)",
    "snippet": "A program written by Gemini 4 Neon can build over 97% of a small language model from text statistics, with only a small network left to train. The result beats a same-size standard model on held-out text and can learn new facts without retraining. Discuss on TLDR →",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1805,7 +2406,7 @@
    "title": "Safety-case-based pacing is the wrong way to slow frontier AI right now (9 minute read)",
    "snippet": "Requiring a safety case before each frontier deployment would miss risks like stolen model weights, and today's evaluations cannot reliably show a capable model is safe. That mix is likely to produce safetywashing, so the authors want stopgap limits instead, such as a six-month ban on using new models for AI R&D.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1815,7 +2416,7 @@
    "title": "Belfort's Bel-0 Never Sees the Prompt (3 minute read)",
    "snippet": "Bel-0 is a research preview that runs Llama 3.1 8B entirely on encrypted data, so the provider never sees the prompt or the answer. Discuss on TLDR →",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1825,7 +2426,7 @@
    "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss (6 minute read)",
    "snippet": "Amazon's Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-find bugs. AWS used it to find 800 bugs across 22 popular open source projects. Fixes have been shared with maintainers. AWS is opening Project C2 to select customers and plans to expand access over time.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1835,7 +2436,7 @@
    "title": "Looped Models are Fast Multi-Token Predictors (1 minute read)",
    "snippet": "Shallow loops can be predictive of several future tokens. This can be leveraged to drastically accelerate the inference of looped language models. 'Floodgates' is a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. It is the fastest lossless decoding method in most cases, attaining up to 7.5",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1845,7 +2446,7 @@
    "title": "Become a founding member of TLDR's community (2 minute form)",
    "snippet": "TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. Apply here to join.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1855,7 +2456,7 @@
    "title": "Cursor has been officially Grok-ified (2 minute read)",
    "snippet": "Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX's terminal tool still has the same interface, but it now runs on Cursor's software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1865,7 +2466,7 @@
    "title": "OpenAI Shares Perplexity As Measure of Intelligence (14 minute read)",
    "snippet": "OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the m",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1875,7 +2476,7 @@
    "title": "Olmicro: Efficient Hybrid Models (7 minute read)",
    "snippet": "Olmicro is a family of fully open small language models built for research on modest hardware.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1885,7 +2486,7 @@
    "title": "Mistral Multimodal Embed (5 minute read)",
    "snippet": "Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1895,7 +2496,7 @@
    "title": "AI Is Now Smarter Than George Hotz (3 minute read)",
    "snippet": "George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels. Discuss on TLDR →",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1905,7 +2506,7 @@
    "title": "Claude projects now in beta on Team and Enterprise plans (4 minute read)",
    "snippet": "Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1915,7 +2516,7 @@
    "title": "Google Adds an AI Training Opt-Out for Search History (1 minute read)",
    "snippet": "Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1925,7 +2526,7 @@
    "title": "AWS Quick's New AI-Native Productivity Tools (10 minute read)",
    "snippet": "AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1935,7 +2536,7 @@
    "title": "2027 Predictions",
    "snippet": "2027 will be defined by enterprises that own their own models : security tokens outspend coding agents, realized IP-leakage fears push weights, prompts, & context inside the buyer's perimeter, & local & encrypted inference surge as buyers stop trusting vendor zero-retention promises. Nvidia drops to 50% of new AI GPU revenue, venture-backed M&A holds above $400b, AI advertising captures 10% of sea",
    "published_at": "2026-12-01T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1945,7 +2546,7 @@
    "title": "anthropics/claude-code v2.1.333",
    "snippet": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to stop one running agent of a workflow while the others continue - Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit - Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVER",
    "published_at": "2026-11-30T22:30:49+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1955,7 +2556,7 @@
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "snippet": "",
    "published_at": "2026-11-30T22:15:02+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1965,7 +2566,7 @@
    "title": "The Organizational AI Gap",
    "snippet": "Single-player AIs in a multiplayer world",
    "published_at": "2026-11-30T22:03:20+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1975,7 +2576,7 @@
    "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
    "snippet": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
    "published_at": "2026-11-30T22:02:40+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -1985,17 +2586,7 @@
    "title": "Bring your own backend for Vercel Board",
    "snippet": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API route with postgres() . It requires a blob store for files. vercelBlob() keeps files in a private Vercel Blob store, up to 100 MB each. vercelQu",
    "published_at": "2026-11-30T21:03:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
-   "snippet": "“If the Fed really wants to slow underlying inflation, recession is unavoidable,” Brookings Institution Senior Fellow Robin Brooks said.",
-   "published_at": "2026-11-30T20:50:43+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2005,17 +2596,7 @@
    "title": "Week Progress",
    "snippet": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. <img alt=\"Week progr",
    "published_at": "2026-11-30T19:57:27+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/qualcomm-grants-ceo-cfo-collective-65m-incentive-awards-comp-stock/875906/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Qualcomm grants CEO, CFO collective $65M in incentive awards",
-   "snippet": "Qualcomm’s CEO and CFO are set to receive millions in incentives if the chipmaker hits certain stock price targets.",
-   "published_at": "2026-11-30T19:55:01+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2025,7 +2606,7 @@
    "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
    "snippet": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
    "published_at": "2026-11-30T18:51:36+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2035,7 +2616,7 @@
    "title": "You Won’t Have Access to the AI Frontier for Much Longer",
    "snippet": "You really want to read this",
    "published_at": "2026-11-30T17:05:09+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2045,7 +2626,7 @@
    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
    "snippet": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where",
    "published_at": "2026-11-30T17:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2055,7 +2636,7 @@
    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
    "snippet": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
    "published_at": "2026-11-30T16:02:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2065,7 +2646,7 @@
    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
    "snippet": "",
    "published_at": "2026-11-30T15:10:01+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2075,7 +2656,7 @@
    "title": "Trump, Democrats target credit cards",
    "snippet": "The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage?",
    "published_at": "2026-11-30T15:08:20+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2085,7 +2666,7 @@
    "title": "Raising API Prices for 2027? Your Customers’ AI Agents Will Find Ways to Pay Less. Ours Already Do.",
    "snippet": "If you’re planning price increases for 2027, especially on your API, plan for your customers’ AI agents to start working around them the day they take effect. Ours already do. During the 2026 round of price increases, most B2B customers couldn’t do much about it. They complained, asked for a discount, and paid. Leaving meant... <a class=\"more-link fade\" href=\"https://www.saastr.com/raising-api-pri",
    "published_at": "2026-11-30T15:00:21+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2095,7 +2676,7 @@
    "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
    "snippet": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "published_at": "2026-11-30T15:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2105,7 +2686,7 @@
    "title": "Trade groups to set standards",
    "snippet": "Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties.",
    "published_at": "2026-11-30T14:30:27+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2115,7 +2696,7 @@
    "title": "My recent talks on the state of post-training & open models",
    "snippet": "Some things I’ve spent a lot of time on in the last few months.",
    "published_at": "2026-11-30T14:15:28+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2125,7 +2706,7 @@
    "title": "AutoFA: Towards Targeted AI Improvement",
    "snippet": "",
    "published_at": "2026-11-30T13:56:10+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2135,7 +2716,7 @@
    "title": "crewAIInc/crewAI 1.15.47",
    "snippet": "## What's Changed ### Documentation - Update snapshot and changelog for v1.15.46 ### Other Changes - Update litellm model catalog for v1.15.47 ## Contributors @joaomdmoura",
    "published_at": "2026-11-30T13:42:56+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2145,7 +2726,7 @@
    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
    "snippet": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
    "published_at": "2026-11-30T13:04:13+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2155,7 +2736,7 @@
    "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
    "snippet": "When procurement moves at the speed of the solution, the whole sales motion changes.",
    "published_at": "2026-11-30T12:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2165,7 +2746,7 @@
    "title": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
    "snippet": "",
    "published_at": "2026-11-30T11:53:15+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2175,7 +2756,7 @@
    "title": "Edge AI in wonderland",
    "snippet": "",
    "published_at": "2026-11-30T11:16:32+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2185,7 +2766,7 @@
    "title": "📈 What 300 years of tech booms tell us about AI",
    "snippet": "Three in four technology booms that needed a physical buildout ended in a bust...",
    "published_at": "2026-11-30T11:08:09+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2195,7 +2776,7 @@
    "title": "crewAIInc/crewAI 1.15.46",
    "snippet": "## What's Changed ### Features - Add Jev Choice decision tool - Create a temporary account when deploy or evals need a login - Answer human feedback in chat and skip classification for exact options - Give conversational agents a typed state - Let chat callers set listed state fields - Record how the saved login renews or ends - Evaluate without the sharing question when logged in - Explain why th",
    "published_at": "2026-11-30T10:30:21+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2205,7 +2786,7 @@
    "title": "Card-not-present fraud is evolving. Is payment security keeping up?",
    "snippet": "As AI gives old fraud tactics new power, can your payment security keep pace with the threat?",
    "published_at": "2026-11-30T10:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2215,7 +2796,7 @@
    "title": "When AI agents shop, the payment moment still belongs to the customer",
    "snippet": "Shoppers use AI to shop, but who pays? Discover why the payment moment still belongs to the customer.",
    "published_at": "2026-11-30T10:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2225,7 +2806,7 @@
    "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
    "snippet": "",
    "published_at": "2026-11-30T09:00:15+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   },
   {
@@ -2235,337 +2816,7 @@
    "title": "Netomi unlocks the agentic web for the enterprise",
    "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
    "published_at": "2026-11-30T08:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/hungary/hungary-proposes-initial-vida-vat-reforms-from-jan-2027/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Hungary approves initial ViDA VAT reforms for January 2027",
-   "snippet": "",
-   "published_at": "2026-11-30T07:00:42+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "How SAP Is Helping Accelerate India’s Growth",
-   "snippet": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
-   "published_at": "2026-11-30T05:15:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "AI has solved maths' greatest problem. What next?",
-   "snippet": "",
-   "published_at": "2026-11-30T05:00:18+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-   "snippet": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on o",
-   "published_at": "2026-11-30T05:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "People must remain in control of the future",
-   "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "snippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
-   "source": "Apple ML research",
-   "weight": 1.0,
-   "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
-   "snippet": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via structured pruning, but this advantage becomes unclear once the cost of pretraining the enlarged model is included. We introdu",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Vercel Connect adds a managed AWS connector",
-   "snippet": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so y",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Vercel Sandbox adds session lifecycle webhooks",
-   "snippet": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fsettings%2",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Step 5 now available on AI Gateway",
-   "snippet": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M tok",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Centralized firewall management now in public beta",
-   "snippet": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized co",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sourcegraph.com/blog/find-and-migrate-rsa-across-your-codebase",
-   "source": "Sourcegraph blog",
-   "weight": 0.9,
-   "title": "Where is RSA hiding in your codebase? A guide to finding it and moving off it",
-   "snippet": "RSA is not broken. Find where your systems use it, identify the uses that need attention, and migrate them without breaking clients.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/",
-   "source": "GitLab blog",
-   "weight": 1.0,
-   "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
-   "snippet": "AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the filesystem can leak source code, tokens, or data, or pull in a malicious package, putting your projects and credentials at risk. GitLab Duo Agent Platform limits that risk with a remote execution sandbox. The sandbox restricts network and filesystem acce",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://x.com/liquidai/status/2126374995399975380",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "d1.3-ultra (2 minute read)",
-   "snippet": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://flaviocopes.com/google-ai-account-bans/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe) (17 minute read)",
-   "snippet": "A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Does Task Framing Change How Claude Code Works? (9 minute read)",
-   "snippet": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://pengandy.com/blog/2026/evals/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "The State of AI Evaluation: Models, Agents, Products, and Physical AI (27 minute read)",
-   "snippet": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Comments on Anthropic's Strategy (67 minute read)",
-   "snippet": "Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "NVIDIA Releases Nemotron's 30B Image Generator (8 minute read)",
-   "snippet": "Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/adventists-ai/sophon-realtime",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Sophon-Realtime v1 (GitHub Repo)",
-   "snippet": "Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/NVIDIA/auto-ontology",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Auto Ontology (GitHub Repo)",
-   "snippet": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, grou",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Reflections from Vibecheck, the formal methods hackathon (29 minute read)",
-   "snippet": "Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effec",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Google develops Bundles and Agent creation for Antigravity (1 minute read)",
-   "snippet": "Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.nijho.lt/post/designing-functions-for-ai/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Designing functions for AI isn't the same as designing them for humans (20 minute read)",
-   "snippet": "Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "R&D compute explains much of Anthropic's acceleration (1 minute read)",
-   "snippet": "Anthropic's R&D acceleration comes as much from scaling R&D compute as from AI productivity gains.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)",
-   "snippet": "Verified Garbage is an experimental cryptography library written entirely by LLMs.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://saybackend.com/blog/code-mode-explained/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)",
-   "snippet": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://tomtunguz.com/scoring-2026-predictions/",
-   "source": "Tomasz Tunguz",
-   "weight": 1.0,
-   "title": "Scoring 2026's Predictions",
-   "snippet": "A scoring of the 12 predictions for 2026, arriving at 9.3 out of 12. Agents beat the workday with 27 hour task horizons & beat humans on cost per task, vector databases grew 40%, US IPOs set a record on the backs of SpaceX & Anthropic, & stablecoins missed 30% of international payments by two orders of magnitude.",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-   "snippet": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continu",
-   "published_at": "2026-11-29T23:58:09+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "sqlite-utils 4.2.2",
-   "snippet": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: <a href=\"https://simonwillison.net/tags/sqlite",
-   "published_at": "2026-11-29T22:28:22+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0",
-   "source": "GitHub: All-Hands-AI/OpenHands",
-   "weight": 1.1,
-   "title": "All-Hands-AI/OpenHands v1.47.0",
-   "snippet": "## 1.47.0 (2026-11-29) ## What's Changed ### Features * feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in https://github.com/OpenHands/OpenHands/pull/19990 ### Bug Fixes * fix(canvas): isolate corrupted conversations in history by @simonrosenberg in https://github.com/OpenHands/OpenHands/pull/20013 * fix(frontend): make usage-panel cost transparent and attributa",
-   "published_at": "2026-11-29T21:48:06+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.fintechbrainfood.com/p/kalshi-leaves-utah",
-   "source": "Fintech Brainfood (Simon Taylor)",
-   "weight": 1.3,
-   "title": "🧠 Kalshi leaves Utah",
-   "snippet": "Utah moves to drop criminal charges after Kalshi blocks users. Plus Stripe’s $200B+ talks, FinCEN’s outage and the fight over tokenized stocks.",
-   "published_at": "2026-11-29T14:00:00+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-   "source": "Lenny's Newsletter",
-   "weight": 1.0,
-   "title": "Coding is solved—now what do we do? | Simon Willison",
-   "snippet": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-   "published_at": "2026-11-29T13:31:32+00:00",
-   "first_seen": "2026-12-03T07:01:29+00:00",
+   "first_seen": "2026-12-04T06:50:04+00:00",
    "also_in": []
   }
  ]
