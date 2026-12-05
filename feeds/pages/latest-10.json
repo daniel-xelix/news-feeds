@@ -4,138 +4,39 @@
  "pages": 10,
  "items": [
   {
-   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Mistral Multimodal Embed (5 minute read)",
-   "snippet": "Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification.",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "AI Is Now Smarter Than George Hotz (3 minute read)",
-   "snippet": "George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels. Discuss on TLDR →",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Claude projects now in beta on Team and Enterprise plans (4 minute read)",
-   "snippet": "Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Google Adds an AI Training Opt-Out for Search History (1 minute read)",
-   "snippet": "Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "AWS Quick's New AI-Native Productivity Tools (10 minute read)",
-   "snippet": "AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://tomtunguz.com/2027-predictions/",
-   "source": "Tomasz Tunguz",
-   "weight": 1.0,
-   "title": "2027 Predictions",
-   "snippet": "2027 will be defined by enterprises that own their own models : security tokens outspend coding agents, realized IP-leakage fears push weights, prompts, & context inside the buyer's perimeter, & local",
-   "published_at": "2026-12-01T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-   "source": "GitHub: anthropics/claude-code",
-   "weight": 1.5,
-   "title": "anthropics/claude-code v2.1.333",
-   "snippet": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to stop one running agent ",
-   "published_at": "2026-11-30T22:30:49+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "source": "Hugging Face blog",
-   "weight": 1.3,
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "snippet": "",
-   "published_at": "2026-11-30T22:15:02+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-   "source": "One Useful Thing (Ethan Mollick)",
-   "weight": 1.1,
-   "title": "The Organizational AI Gap",
-   "snippet": "Single-player AIs in a multiplayer world",
-   "published_at": "2026-11-30T22:03:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-   "source": "Latent Space",
-   "weight": 1.4,
-   "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-   "snippet": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-   "published_at": "2026-11-30T22:02:40+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+   "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
    "source": "Vercel blog",
    "weight": 0.9,
-   "title": "Bring your own backend for Vercel Board",
-   "snippet": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first bac",
-   "published_at": "2026-11-30T21:03:00+00:00",
+   "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+   "snippet": "Teams that bring their own provider keys (BYOK) on AI Gateway can now fall back to their own keys instead of Vercel keys. By default, if a request on your provider keys fails, AI Gateway retries it on",
+   "published_at": "2026-12-01T08:00:00+00:00",
    "also_in": []
   },
   {
-   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Week Progress",
-   "snippet": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the wa",
-   "published_at": "2026-11-30T19:57:27+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-   "source": "Latent Space",
-   "weight": 1.4,
-   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-   "snippet": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict ",
-   "published_at": "2026-11-30T18:51:36+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier",
-   "source": "The Algorithmic Bridge (Alberto Romero)",
+   "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+   "source": "Sifted",
    "weight": 1.0,
-   "title": "You Won’t Have Access to the AI Frontier for Much Longer",
-   "snippet": "You really want to read this",
-   "published_at": "2026-11-30T17:05:09+00:00",
+   "title": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+   "snippet": "",
+   "published_at": "2026-12-01T05:01:46+00:00",
    "also_in": []
   },
   {
-   "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-   "source": "NVIDIA developer blog",
+   "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+   "source": "Sifted",
    "weight": 1.0,
-   "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-   "snippet": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where",
-   "published_at": "2026-11-30T17:00:00+00:00",
+   "title": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
+   "snippet": "",
+   "published_at": "2026-12-01T05:00:31+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The ‘weird’ vanishing of UK seed investors",
+   "snippet": "",
+   "published_at": "2026-12-01T05:00:02+00:00",
    "also_in": []
   }
  ]

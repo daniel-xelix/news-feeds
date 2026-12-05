@@ -2,6 +2,266 @@
  "date": "2026-12-04",
  "items": [
   {
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "snippet": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Pyt",
+   "published_at": "2026-12-04T23:54:46+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "snippet": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the <a href=\"https://2019",
+   "published_at": "2026-12-04T23:34:10+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.2",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.112.2",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.2 ``` Same command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images ## What's new in 1.112.2 5 PRs. 2 fi",
+   "published_at": "2026-12-04T22:43:20+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+   "source": "GitHub: sgl-project/sglang",
+   "weight": 1.0,
+   "title": "sgl-project/sglang v1.0.0",
+   "snippet": "# SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. **What changes when you upgrade** * **Unsupported settings are rejected.** Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. * **A cleaner interface.*",
+   "published_at": "2026-12-04T22:25:32+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.25",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm 1.108.25 (LTS)",
+   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
+   "published_at": "2026-12-04T22:08:19+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+   "source": "GitHub: crewAIInc/crewAI",
+   "weight": 1.0,
+   "title": "crewAIInc/crewAI 1.15.50",
+   "snippet": "## What's Changed ### Features - Add approval stand-in to specify reason for resumed call ### Bug Fixes - Fix preservation of any-value schemas in strict anyof/oneof - Fix preservation of legacy arxiv ID prefixes in downloads - Require transformers version >=5.17.0 due to security advisory ### Performance - Optimize managed agent's state saving to occur once per turn ### Documentation - Update sna",
+   "published_at": "2026-12-04T22:04:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain==1.5.3.dev1",
+   "snippet": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/lang",
+   "published_at": "2026-12-04T21:43:09+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-openai==1.8.7",
+   "snippet": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 (#42275) fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252) refactor: cleanups after Python 3.10 removal (#41860)",
+   "published_at": "2026-12-04T21:18:43+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-anthropic==1.9.0",
+   "snippet": "Changes since langchain-anthropic==1.8.0 release(anthropic): 1.9.0 (#42276) feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254) fix(anthropic): respect custom http client timeout and accept `anthropic.Timeout` (#42253) feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)",
+   "published_at": "2026-12-04T21:15:17+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "What the NSA's Post-Quantum Warning Means for Payments",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-04T21:04:01+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.1",
+   "snippet": "Changes since langchain-core==1.9.0 release(core): 1.9.1 (#42274) fix(core): compare `RemoveMessage` target ids (#42273) refactor: cleanups after Python 3.10 removal (#41860) feat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
+   "published_at": "2026-12-04T21:00:20+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "snippet": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "published_at": "2026-12-04T21:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/us-employers-unexpectedly-shed-6000-jobs-last-month-hiring-slowed/876496/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "US employers unexpectedly shed 6,000 jobs last month as hiring slowed",
+   "snippet": "In a discouraging signal for the pace of holiday shopping, average hourly earnings rose during the 12 months through November by just 3%, lagging inflation.",
+   "published_at": "2026-12-04T20:51:22+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/nasdaq-agrees-pay-8m-civil-penalty-settle-sec-charges-over-ipo-oversight/876490/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Nasdaq to pay $8M to settle SEC charges over microcap IPO reviews",
+   "snippet": "The regulator alleges Nasdaq failed to properly apply its listing rules when reviewing 55 microcap IPO applications flagged for potential trading volatility.",
+   "published_at": "2026-12-04T20:17:20+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Drives now supports named snapshots",
+   "snippet": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point. Until now, a drive snapshot lasted only as long as the sandbox that mounted it. drive.snapshot()",
+   "published_at": "2026-12-04T20:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "published_at": "2026-12-04T19:48:56+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
+   "source": "Elad Gil",
+   "weight": 0.9,
+   "title": "AI is making capital & labor interchangeable",
+   "snippet": "For the first time in human history, capital and labor are becoming directly fungible for more tasks",
+   "published_at": "2026-12-04T19:42:46+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/managing-ai-spend-soft-ceiling-pex-cfo-tech-costs/876472/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Managing the AI spend ‘soft ceiling’: PEX CFO",
+   "snippet": "So long as both employees and management see value, AI spending limits can continue to be adjusted, PEX CFO Luke Pritchett said.",
+   "published_at": "2026-12-04T19:36:18+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+   "snippet": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
+   "published_at": "2026-12-04T19:35:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.337",
+   "snippet": "## What's changed - Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown - Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away - Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `I",
+   "published_at": "2026-12-04T19:25:32+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "November sponsors-only newsletter",
+   "snippet": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents <li",
+   "published_at": "2026-12-04T18:48:52+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+   "published_at": "2026-12-04T18:24:42+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Elastic build machines can now select a 14 vCPU machine",
+   "snippet": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "snippet": "When a new open model is released, inference teams need to get it into production",
+   "published_at": "2026-12-04T17:49:23+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.netinterest.co/p/zero-balance",
+   "source": "Net Interest (Marc Rubinstein)",
+   "weight": 0.9,
+   "title": "Zero Balance",
+   "snippet": "What Happens When a Bank Loses its Ledger",
+   "published_at": "2026-12-04T17:30:14+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "snippet": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+   "published_at": "2026-12-04T17:30:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
    "source": "The Record",
    "weight": 0.9,
@@ -19,6 +279,16 @@
    "snippet": "Atlassian’s Molly Sands explains what data from 500+ engineering organizations reveals about AI coding costs, growing review queues, and where teams can put the time they save to better use.",
    "published_at": "2026-12-04T16:13:23+00:00",
    "first_seen": "2026-12-04T16:55:34+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/united-kingdom/ba-owner-should-see-off-hmrc-500m-avios-vat-challenge/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "BA owner should see off HMRC £500m Avios VAT challenge",
+   "snippet": "British Airways owner faces £500m VAT ruling on Avios loyalty points Is VAT due on...",
+   "published_at": "2026-12-04T16:05:54+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
    "also_in": []
   },
   {
@@ -192,6 +462,16 @@
    "also_in": []
   },
   {
+   "url": "https://www.finextra.com/blogposting/33661/financial-crime-compliance-needs-a-better-measure-of-ai-progress",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Financial Crime Compliance Needs a Better Measure of AI Progress",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-04T13:37:27+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg",
    "source": "Finextra headlines",
    "weight": 1.0,
@@ -269,6 +549,16 @@
    "snippet": "The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.",
    "published_at": "2026-12-04T12:15:00+00:00",
    "first_seen": "2026-12-04T16:55:34+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/uk/uk-intrastat-ends-jan-2022-after-brexit/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "UK Intrastat EU – Northern Ireland 2027 update",
+   "snippet": "",
+   "published_at": "2026-12-04T12:05:11+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
    "also_in": []
   },
   {
@@ -589,6 +879,46 @@
    "snippet": "Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster.",
    "published_at": "2026-12-04T00:00:00+00:00",
    "first_seen": "2026-12-04T16:55:34+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Sandbox now supports Arm®",
+   "snippet": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when creating a sandbox. The default stays amd64 for compatibility. The universal , node , python , and <co",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Connect adds Jira webhook events",
+   "snippet": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days, but Connect uses your token to renew them automatically. To enable trigger",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
+   "snippet": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing . GitLab was evaluated for Ability to Execute and Completeness of Vision .",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-05T00:52:58+00:00",
    "also_in": []
   }
  ]
