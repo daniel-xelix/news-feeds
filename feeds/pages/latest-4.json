@@ -1,8 +1,44 @@
 {
  "set": "latest",
  "page": 4,
- "pages": 9,
+ "pages": 8,
  "items": [
+  {
+   "url": "https://minimax.io/blog/m4",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "MiniMax M4 (10 minute read)",
+   "snippet": "MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens.",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Interpretability team priorities update (12 minute read)",
+   "snippet": "Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the m",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors (9 minute read)",
+   "snippet": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Prelude 9B: the first open model from OpenEuroLLM (3 minute read)",
+   "snippet": "Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruc",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.anthropic.com/research/honeytokens",
    "source": "TLDR AI",
@@ -235,42 +271,6 @@
    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
    "snippet": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
    "published_at": "2026-12-03T17:20:57+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-anthropic==1.8.0",
-   "snippet": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `",
-   "published_at": "2026-12-03T17:02:17+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-openai==1.8.6",
-   "snippet": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#",
-   "published_at": "2026-12-03T16:59:39+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Fine-tuning an open model on our docs agent's traces",
-   "snippet": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
-   "published_at": "2026-12-03T16:34:26+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Evaluating OpenWiki with WikiBench",
-   "snippet": "We built WikiBench to test whether generated wikis help coding agents. Pairing a wiki with source code scored higher than source alone, at lower cost.",
-   "published_at": "2026-12-03T16:34:26+00:00",
    "also_in": []
   }
  ]
