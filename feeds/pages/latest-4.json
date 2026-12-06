@@ -1,8 +1,64 @@
 {
  "set": "latest",
  "page": 4,
- "pages": 8,
+ "pages": 7,
  "items": [
+  {
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "snippet": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pu",
+   "published_at": "2026-12-04T02:38:29+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+   "source": "GitHub: huggingface/transformers",
+   "weight": 0.9,
+   "title": "huggingface/transformers Release v5.26.0",
+   "snippet": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transfo",
+   "published_at": "2026-12-04T02:09:29+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Fed finalises rule for FedNow cross-border payments",
+   "snippet": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+   "published_at": "2026-12-04T00:01:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device (14 minute read)",
+   "snippet": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The mod",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": [
+    "Hugging Face blog"
+   ]
+  },
+  {
+   "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+   "snippet": "Tinsel Alpha is now available on AI Gateway as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repea",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "also_in": []
+  },
   {
    "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
    "source": "Vercel blog",
@@ -217,60 +273,6 @@
    "title": "anthropics/claude-code v2.1.336",
    "snippet": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the co",
    "published_at": "2026-12-03T20:16:11+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "AI-related job cuts resurge in November",
-   "snippet": "Layoffs tied to AI spiked after three relatively quiet months, amid a growing debate over the technology's impact on the workforce.",
-   "published_at": "2026-12-03T20:13:22+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Farther launches AI analyst",
-   "snippet": "Intelligent Wealth Management firm Farther Finance Inc. (Farther), overseeing more than $21 billion in client assets[1], today unveiled Sam, embedded intelligence built into Farther’s proprietary Inte",
-   "published_at": "2026-12-03T19:47:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111861/redwood-bank-introduces-automated-valuations-for-residential-buy-to-let-and-bridging-lending",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Redwood Bank introduces automated valuations for residential buy-to-let and bridging lending",
-   "snippet": "Redwood Bank has introduced automated valuation models (AVMs) for eligible residential investment/buy-to-let and bridging mortgage applications, helping brokers and landlords benefit from a simpler an",
-   "published_at": "2026-12-03T19:46:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/quote-the-week-this-system-is-called-capitalism-warren-buffett/876331/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Quote of the week: ‘This system is called capitalism’",
-   "snippet": "Warren Buffett, the legendary investor who died on Tuesday at the age of 96, shared his views on capitalism in the last annual shareholder letter he penned.",
-   "published_at": "2026-12-03T19:45:07+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-graphql 3.1a0",
-   "snippet": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and ",
-   "published_at": "2026-12-03T19:04:57+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Rain expands to Europe via Dipocket acquisition",
-   "snippet": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
-   "published_at": "2026-12-03T18:32:00+00:00",
    "also_in": []
   }
  ]
