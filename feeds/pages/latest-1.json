@@ -1,8 +1,44 @@
 {
  "set": "latest",
  "page": 1,
- "pages": 7,
+ "pages": 6,
  "items": [
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.2",
+   "snippet": "Changes since langchain-core==1.9.1 release(core): 1.9.2 (#42297) test(core): wait for every batch run to end in the abatch cancellation test (#42298) fix(core): end chat model runs when `ainvoke` is ",
+   "published_at": "2026-12-07T02:05:32+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cursor.com/changelog/multiplayer-slack",
+   "source": "Cursor changelog",
+   "weight": 1.3,
+   "title": "Dec 7, 2026",
+   "snippet": "Dec 7, 2026 · Changelog",
+   "published_at": "2026-12-07T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "The unreasonable effectiveness of ticketing systems for agents",
+   "snippet": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+   "published_at": "2026-12-06T22:21:11+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/aisys/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "The Case for AI Systems Engineering",
+   "snippet": "A systems thinking approach to AI Engineering",
+   "published_at": "2026-12-06T21:52:58+00:00",
+   "also_in": []
+  },
   {
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "source": "Simon Willison",
@@ -89,7 +125,7 @@
    "source": "A Smart Bear (Jason Cohen)",
    "weight": 0.9,
    "title": "To get a great exit, don't build for an exit",
-   "snippet": "Business are rarely sold. If you build yours with the intent sell, but nobody buys, what are you left running?",
+   "snippet": "Business are rarely sold. If you build yours with the intent to sell, but nobody buys, what are you left running?",
    "published_at": "2026-12-06T00:00:00+00:00",
    "also_in": []
   },
@@ -235,42 +271,6 @@
    "title": "BerriAI/litellm v1.112.2",
    "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
    "published_at": "2026-12-04T22:43:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-   "source": "GitHub: sgl-project/sglang",
-   "weight": 1.0,
-   "title": "sgl-project/sglang v1.0.0",
-   "snippet": "# SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. **What changes when you upgrade** *",
-   "published_at": "2026-12-04T22:25:32+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.25",
-   "source": "GitHub: BerriAI/litellm",
-   "weight": 1.1,
-   "title": "BerriAI/litellm 1.108.25 (LTS)",
-   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
-   "published_at": "2026-12-04T22:08:19+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
-   "source": "GitHub: crewAIInc/crewAI",
-   "weight": 1.0,
-   "title": "crewAIInc/crewAI 1.15.50",
-   "snippet": "## What's Changed ### Features - Add approval stand-in to specify reason for resumed call ### Bug Fixes - Fix preservation of any-value schemas in strict anyof/oneof - Fix preservation of legacy arxiv",
-   "published_at": "2026-12-04T22:04:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain==1.5.3.dev1",
-   "snippet": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools i",
-   "published_at": "2026-12-04T21:43:09+00:00",
    "also_in": []
   }
  ]
