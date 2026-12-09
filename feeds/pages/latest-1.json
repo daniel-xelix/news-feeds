@@ -4,273 +4,273 @@
  "pages": 7,
  "items": [
   {
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "snippet": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, a",
+   "published_at": "2026-12-09T04:01:29+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain==1.5.3",
+   "snippet": "Changes since langchain==1.5.2 release(langchain): 1.5.3 (#42354) chore(langchain): allow `langgraph` 1.3 (#42353) feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal ",
+   "published_at": "2026-12-09T02:15:57+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "weight": 1.0,
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attacker",
+   "published_at": "2026-12-09T00:42:14+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+   "snippet": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
+   "published_at": "2026-12-09T00:01:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "snippet": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate th",
+   "published_at": "2026-12-08T23:58:28+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+   "source": "GitHub: crewAIInc/crewAI",
+   "weight": 1.0,
+   "title": "crewAIInc/crewAI 1.15.51",
+   "snippet": "## What's Changed ### Features - Add paginated read-only sqlite state history. ### Bug Fixes - Fix usage of provider-qualified catalog windows for OpenAI-compatible providers. - Fix separation of arxi",
+   "published_at": "2026-12-08T22:39:36+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Earshot: speech to text that stays on your device",
+   "snippet": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933M",
+   "published_at": "2026-12-08T22:38:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph==1.3.0",
+   "snippet": "Changes since 1.2.25 * release(langgraph): 1.3.0 (#9994) * perf(langgraph): optimize StreamMessagesHandler output, subgraph, and v2 streaming paths (#10072) * perf(langgraph): scan only new input mess",
+   "published_at": "2026-12-08T22:33:18+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.113.0",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "published_at": "2026-12-08T22:15:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.340",
+   "snippet": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI an",
+   "published_at": "2026-12-08T22:05:51+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.28",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm 1.108.28 (LTS)",
+   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
+   "published_at": "2026-12-08T21:50:42+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Giving new grads tokens to build the future",
+   "snippet": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating",
+   "published_at": "2026-12-08T21:34:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "snippet": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+   "published_at": "2026-12-08T21:30:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/coinbase-is-racing--harden-systems-against-cyber-attacks-cfo-says-AI/876756/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says",
+   "snippet": "“Every single company out there is more vulnerable to a cyberattack,” Coinbase CFO Alesia Haas said at a Goldman Sachs conference Monday.",
+   "published_at": "2026-12-08T21:28:22+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/4-takeaways-nvidias-latest-sec-filing-jensen-huang/876748/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "4 takeaways from Nvidia’s SEC filing",
+   "snippet": "The embattled AI chip maker’s Friday filing provides clues to some of the accounting and governance issues it is currently navigating.",
+   "published_at": "2026-12-08T21:17:52+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
+   "snippet": "LeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI agents into live client conversations on consumer me",
+   "published_at": "2026-12-08T20:50:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/small-business-optimism-slumps-two-year-low-labor-shortages-economy-unployment-hiring/876741/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Small business optimism slumps to two-year low amid labor shortages",
+   "snippet": "Business owners face trouble finding workers as immigration restrictions, baby-boomer retirements and other factors shrink the workforce.",
+   "published_at": "2026-12-08T20:49:46+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111903/euroclear-and-lch-pilot-out-of-hours-collatoral-mobility-through-tokenisation",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Euroclear and LCH pilot out-of-hours collatoral mobility through tokenisation",
+   "snippet": "Euroclear today announced the successful completion of a digital collateral pilot. Conducted in partnership with LCH, the pilot demonstrates how tokenisation can enable collateral to be mobilised outs",
+   "published_at": "2026-12-08T20:49:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/tesla-cfo-offloads-1m-stock-spacex-merger-stalls-comp/876736/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Tesla CFO offloads $1M in stock after SpaceX merger stalls",
+   "snippet": "Both Musk-led entities have dissolved special committees created to discuss the merger after failing to agree on valuation and pricing terms, according to filings.",
+   "published_at": "2026-12-08T20:12:12+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "snippet": "",
+   "published_at": "2026-12-08T20:06:21+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/slovakia/slovakia-is-efa-e-invoice-proposal-2024-delay-to-b2g/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Slovakia B2B e-invoicing & e-reporting Jan 2027 update",
+   "snippet": "",
+   "published_at": "2026-12-08T20:00:36+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Self Labs introduces Agent Vault",
+   "snippet": "AI assistants and agents are finally capable of real work and day-to-day tasks, with new solutions enabling agentic credit card payments for humans.",
+   "published_at": "2026-12-08T19:42:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111901/starlight-receives-resident-services-grant-from-capital-one",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Starlight receives resident services grant from Capital One",
+   "snippet": "Starlight, the financial technology company building the infrastructure layer for financial resilience, today announced it has received a resident services grant from Capital One to support programs a",
+   "published_at": "2026-12-08T19:39:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111900/moneygram-moves-100-to-the-cloud",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "MoneyGram moves 100% to the cloud",
+   "snippet": "MoneyGram, one of the world's leading global payments networks, today announced the completion of its move to fully cloud-based infrastructure, migrating its remaining mainframe applications and leavi",
+   "published_at": "2026-12-08T19:34:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111898/finastra-and-ncino-team-on-commercial-lending",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Finastra and nCino team on commercial lending",
+   "snippet": "Finastra today announced a strategic collaboration with nCino, creating a seamless connection between loan origination and servicing for commercial and syndicated lenders.",
+   "published_at": "2026-12-08T19:33:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "",
+   "snippet": "",
+   "published_at": "2026-12-08T19:32:12+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://www.langchain.com/blog/building-persistent-agents",
    "source": "LangChain blog",
    "weight": 1.0,
    "title": "Building Persistent Agents",
    "snippet": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-   "published_at": "2026-12-08T17:59:23+00:00",
+   "published_at": "2026-12-08T19:24:53+00:00",
    "also_in": []
   },
   {
-   "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
-   "snippet": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma....",
-   "published_at": "2026-12-08T17:24:54+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.thealgorithmicbridge.com/p/how-google-pulled-off-an-impossible",
-   "source": "The Algorithmic Bridge (Alberto Romero)",
-   "weight": 1.0,
-   "title": "How Google Pulled Off an Impossible Comeback",
-   "snippet": "It has figured out a counterintuitive secret",
-   "published_at": "2026-12-08T17:19:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
-   "snippet": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also...",
-   "published_at": "2026-12-08T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-   "source": "The Pragmatic Engineer (Gergely Orosz)",
-   "weight": 1.2,
-   "title": "What’s a “software factory” anyway?",
-   "snippet": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
-   "published_at": "2026-12-08T16:59:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://latent.space/p/apify/",
-   "source": "Latent Space",
-   "weight": 1.4,
-   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "snippet": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
-   "published_at": "2026-12-08T16:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Fiserv speeds up Walmart payments",
-   "snippet": "The payments processor and the retailer are finally rolling out their real-time, pay-by-bank option for use online and in the retailer’s app.",
-   "published_at": "2026-12-08T15:53:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain==1.5.3.dev2",
-   "snippet": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev2 Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-o",
-   "published_at": "2026-12-08T15:52:37+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
-   "snippet": "SaverLife, a nonprofit working to boost the financial health of people on lower incomes, has been picked to host an OpenAI Foundation Fellow who will provide their artificial intelligence expertise fo",
-   "published_at": "2026-12-08T15:46:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
    "source": "The Record",
    "weight": 0.9,
-   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-   "snippet": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
-   "published_at": "2026-12-08T15:45:00+00:00",
+   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+   "snippet": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+   "published_at": "2026-12-08T19:23:00+00:00",
    "also_in": []
   },
   {
-   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
-   "source": "Sifted",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Quoting Anthropic",
+   "snippet": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anth",
+   "published_at": "2026-12-08T19:17:25+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "LangChain blog",
    "weight": 1.0,
-   "title": "AI safety startup White Circle raises $60m at $500m valuation",
-   "snippet": "",
-   "published_at": "2026-12-08T15:36:40+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
-   "source": "Understanding AI (Timothy B. Lee)",
-   "weight": 1.0,
-   "title": "Robotaxis could be revolutionary for blind people",
-   "snippet": "But wheelchair users worry about being left behind.",
-   "published_at": "2026-12-08T15:26:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Obin raises $28m to scale agentic transformation across financial services",
-   "snippet": "Fintech startup Obin has raised $28 million in Series A funding for its platform that enables financial institutions to deploy AI agents across their organisations.",
-   "published_at": "2026-12-08T15:26:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "How to trust AI agent payments",
-   "snippet": "Merchants, issuers and consumers are sorting through how to adapt to artificial intelligence agents wielding credit cards, a payments consultant said.",
-   "published_at": "2026-12-08T15:08:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "California lawmakers push aggressive new AI safety legislation",
-   "snippet": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain ind",
-   "published_at": "2026-12-08T15:08:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more/",
-   "source": "SaaStr (Jason Lemkin)",
-   "weight": 0.9,
-   "title": "The Incredibly Shrinking Headcount: Microsoft, Meta, Cloudflare and More",
-   "snippet": "Meta is down 15% in a year, Microsoft just offered exits to 27% of its company, and Anthropic is generating more than $6.6M of revenue per employee On October 26, Microsoft offered voluntary buyouts t",
-   "published_at": "2026-12-08T15:00:52+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://latent.space/p/time-travel/",
-   "source": "Latent Space",
-   "weight": 1.4,
-   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-   "snippet": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-   "published_at": "2026-12-08T15:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Payward secure conditional approval for national trust bank charter",
-   "snippet": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
-   "published_at": "2026-12-08T14:55:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Fire launches Sepa instant payments",
-   "snippet": "Irish and UK payments provider Fire has announced the launch of Sepa Instant payments for all customers, enabling payments to be sent and received within seconds, 24 hours a day, 365 days a year.",
-   "published_at": "2026-12-08T14:50:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111895/pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Pliant and Sabre bring virtual card payments to US travel market",
-   "snippet": "Pliant, a fintech specializing in B2B payment solutions, today announced an expansion of its partnership with Sabre, a leading global travel technology company, to support virtual card payments for tr",
-   "published_at": "2026-12-08T14:48:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
-   "source": "GitHub: All-Hands-AI/OpenHands",
-   "weight": 1.1,
-   "title": "All-Hands-AI/OpenHands v1.51.0",
-   "snippet": "## 1.51.0 (2026-12-08) ## What's Changed ### Features * feat(projects): turn a conversation into a project by @enyst in https://github.com/OpenHands/OpenHands/pull/20407 * feat(projects): start a new ",
-   "published_at": "2026-12-08T14:47:47+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "South Africa port operator declares Force Majeure after cyberattack",
-   "snippet": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
-   "published_at": "2026-12-08T14:47:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111894/peoples-pension-adopts-ai-native-research-platform-proallocate",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "People’s Pension adopts AI-native research platform ProAllocate",
-   "snippet": "People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement³ with research platform ProAllocate⁴ to strengthen its investment research capabilities.",
-   "published_at": "2026-12-08T14:45:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111893/taurus-integrates-crystal-intelligence-to-add-real-time-crypto-risk-monitoring",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Taurus integrates Crystal Intelligence to add real-time crypto risk monitoring",
-   "snippet": "Financial institutions that use Taurus-PROTECT to custody digital assets can now screen wallet addresses for AML and sanctions exposure risk in real time, using Crystal Intelligence, without leaving t",
-   "published_at": "2026-12-08T14:43:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111892/narmi-appoints-kevin-pettet-svp-head-of-growth",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Narmi appoints Kevin Pettet SVP, head of growth",
-   "snippet": "Narmi, a leading provider of digital banking solutions for financial institutions, today announced the appointment of Kevin Pettet as Senior Vice President and Head of Growth.",
-   "published_at": "2026-12-08T14:41:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "NYC pension fund says vendor incident exposed member data",
-   "snippet": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
-   "published_at": "2026-12-08T14:41:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/munich-re-cyber-insurance-offline",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-   "snippet": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this w",
-   "published_at": "2026-12-08T14:40:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-   "source": "Lenny's Newsletter",
-   "weight": 1.0,
-   "title": "The management training you never got",
-   "snippet": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
-   "published_at": "2026-12-08T14:31:17+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "source": "Google DeepMind blog",
-   "weight": 1.4,
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "snippet": "",
-   "published_at": "2026-12-08T14:20:38+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48870/us-state-department-payment-system-hacked",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "US State Department payment system hacked",
-   "snippet": "The US State Department took an overseas payments system for American diplomats offline two weeks ago in the wake of a cyberattack.",
-   "published_at": "2026-12-08T14:11:00+00:00",
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "snippet": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pu",
+   "published_at": "2026-12-08T18:51:20+00:00",
    "also_in": []
   }
  ]
