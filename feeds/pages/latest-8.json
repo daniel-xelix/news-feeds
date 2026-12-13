@@ -1,8 +1,134 @@
 {
  "set": "latest",
  "page": 8,
- "pages": 10,
+ "pages": 9,
  "items": [
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.341",
+   "snippet": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions starting in auto mode whe",
+   "published_at": "2026-12-09T20:25:55+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.3",
+   "snippet": "Changes since langchain-core==1.9.2 release(core): 1.9.3 (#42369) docs(core): mark finish-signal APIs as added in `langchain-core` 1.9.3 (#42364) feat(core): raise `IncompleteStreamError` when a strea",
+   "published_at": "2026-12-09T19:30:08+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Build persistent agents with LangSmith Managed Agents",
+   "snippet": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+   "published_at": "2026-12-09T19:28:39+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "snippet": "",
+   "published_at": "2026-12-09T19:14:53+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
+   "source": "Exponential View (Azeem Azhar)",
+   "weight": 1.0,
+   "title": "🔮 What would it take for orbital data centers to compete with Earth?",
+   "snippet": "What will it take for orbit to be cheap enough to matter, and who wins?",
+   "published_at": "2026-12-09T18:14:51+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+   "snippet": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+   "published_at": "2026-12-09T18:09:51+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Hargreaves Lansdown customer data stolen in cyber-attack",
+   "snippet": "UK-based wealth management platform Hargreaves Lansdown says that personal information including National Insurance numbers have been stolen in a cyber-attack.",
+   "published_at": "2026-12-09T18:06:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "snippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "published_at": "2026-12-09T18:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "snippet": "",
+   "published_at": "2026-12-09T17:04:49+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+   "source": "The Pragmatic Engineer (Gergely Orosz)",
+   "weight": 1.2,
+   "title": "Building a bare-metal cloud provider with 48 people: Railway",
+   "snippet": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+   "published_at": "2026-12-09T16:27:02+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
+   "source": "Don't Worry About the Vase (Zvi)",
+   "weight": 1.2,
+   "title": "Exploring Perplexity and How to Pace the Frontier",
+   "snippet": "Two days ago AB 1 and SB 27 were introduced in California. I did an emergency RTFB (read the bill) and am happy to endorse both measures. There is still much that needs to be ironed out or improved in",
+   "published_at": "2026-12-09T16:15:44+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "snippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "published_at": "2026-12-09T16:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/videoarticle/3652/how-can-firms-fortify-infrastructures-in-the-face-of-looming-cyber-threats",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "How Can Firms Fortify Infrastructures in the Face of Looming Cyber Threats?",
+   "snippet": "In this interview, Vocalink's Brooke DiNatale and Pay.UK's David Morris discuss the unfolding need for greater cybersecurity.",
+   "published_at": "2026-12-09T15:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Conception X founder Riam Kanso on how VCs can win spinout deals",
+   "snippet": "",
+   "published_at": "2026-12-09T14:58:32+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
    "source": "Payments Dive",
@@ -145,134 +271,6 @@
    "title": "How much water and electricity does AI use?",
    "snippet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "published_at": "2026-12-09T09:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
-   "snippet": "WALLDORF — The European leader in building energy services will scale AI-driven innovation.",
-   "published_at": "2026-12-09T09:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support",
-   "snippet": "The Autonomous Enterprise creates new opportunities across SAP solutions. SAP Services and Support helps customers turn them into business outcomes.",
-   "published_at": "2026-12-09T07:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette 1.0a48",
-   "snippet": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. Th",
-   "published_at": "2026-12-09T05:52:48+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
-   "snippet": "",
-   "published_at": "2026-12-09T05:00:43+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/new-materials-startups-to-watch/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "9 new materials startups to watch, according to VCs",
-   "snippet": "",
-   "published_at": "2026-12-09T05:00:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "The State of Production AI in 2026",
-   "snippet": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable ",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-   "snippet": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, a",
-   "published_at": "2026-12-09T04:01:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain==1.5.3",
-   "snippet": "Changes since langchain==1.5.2 release(langchain): 1.5.3 (#42354) chore(langchain): allow `langgraph` 1.3 (#42353) feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal ",
-   "published_at": "2026-12-09T02:15:57+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "source": "Krebs on Security",
-   "weight": 1.0,
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attacker",
-   "published_at": "2026-12-09T00:42:14+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Harness Adapters for All, Now! (26 minute read)",
-   "snippet": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.",
-   "published_at": "2026-12-09T00:00:00+00:00",
-   "also_in": [
-    "Hugging Face blog"
-   ]
-  },
-  {
-   "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
-   "source": "Apple ML research",
-   "weight": 1.0,
-   "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
-   "snippet": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness o",
-   "published_at": "2026-12-09T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Use your AI Gateway credits in Factory",
-   "snippet": "Factory now runs on your AI Gateway credits. Sign in with Vercel , pick a team, and Factory bills every request to that team, with no API key to create or store. Factory's Free plan for individual dev",
-   "published_at": "2026-12-09T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Add Vercel CI as a Deployment Check",
-   "snippet": "You can now require Vercel CI tasks to pass before new deployments can be promoted to production. For example, you can configure end-to-end tests that run against new deployments once they are ready. ",
-   "published_at": "2026-12-09T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Create custom monitors for Speed Insights and Web Analytics",
-   "snippet": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor",
-   "published_at": "2026-12-09T00:00:00+00:00",
    "also_in": []
   }
  ]
