@@ -1,231 +1,276 @@
 {
  "set": "2026-12-14",
  "page": 1,
- "pages": 1,
+ "pages": 4,
  "items": [
   {
-   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-   "source": "Interconnects (Nathan Lambert)",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "snippet": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), whi",
+   "published_at": "2026-12-14T23:52:55+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Polly is generally available everywhere you work in LangSmith",
+   "snippet": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
+   "published_at": "2026-12-14T23:07:01+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Introducing Polly: Your AI Agent Engineer",
+   "snippet": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.",
+   "published_at": "2026-12-14T23:07:01+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph-checkpoint-conformance==0.0.3",
+   "snippet": "Initial release",
+   "published_at": "2026-12-14T23:05:17+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Quoting Sarah Drasner",
+   "snippet": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You d",
+   "published_at": "2026-12-14T23:01:10+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "sqlite-utils 4.4",
+   "snippet": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but befo",
+   "published_at": "2026-12-14T22:41:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+   "snippet": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "The Runtime Behind Production Deep Agents",
+   "snippet": "Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to productio",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How we build evals for Deep Agents",
+   "snippet": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Agent Evaluation Readiness Checklist",
+   "snippet": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.0",
+   "snippet": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directo",
+   "published_at": "2026-12-14T22:29:11+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Debugging Deep Agents with LangSmith",
+   "snippet": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.",
+   "published_at": "2026-12-14T21:51:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "Hugging Face blog",
    "weight": 1.3,
-   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-   "snippet": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
-   "published_at": "2026-12-14T13:46:03+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who",
-   "source": "Exponential View (Azeem Azhar)",
-   "weight": 1.0,
-   "title": "📈 Monday data: How is AI changing who gets a first interview?",
-   "snippet": "The humble referral is back in business",
-   "published_at": "2026-12-14T13:41:55+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111956/impactsure-expandsxpands-into-singapore",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Impactsure expandsxpands into Singapore",
-   "snippet": "Mumbai-based Impactsure Technologies (Impactsure), a financial intelligence infrastructure and enterprise AI technology company specialising in the transformation of complex banking and financial proc",
-   "published_at": "2026-12-14T13:20:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111955/palindrome-integrates-with-curo-to-automate-wealth-management-workflows",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Palindrome integrates with Curo to automate wealth management workflows",
-   "snippet": "Agentic AI specialist Palindrome is today pleased to announce a deep integration with Curo, provider of Curo Power Platform, to automate end-to-end wealth management workflows.",
-   "published_at": "2026-12-14T13:18:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111954/tech-consultancy-klarus-launches-fs-and-insurance-practice",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Tech consultancy Klarus launches FS and insurance practice",
-   "snippet": "Klarus, a specialist technology consultancy focusing on artificial intelligence (AI), has launched a dedicated Financial Services & Insurance (FS&I) practice, led by newly appointed Gary Ellison as Di",
-   "published_at": "2026-12-14T13:17:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111953/aurionpro-wins-order-from-aoutheast-asian-bank",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Aurionpro wins order from Aoutheast Asian bank",
-   "snippet": "Aurionpro Solutions, a global leader in banking technology, today announced approximately US$7 million engagement with one of the leading regional banks in Southeast Asia for the deployment of its fla",
-   "published_at": "2026-12-14T13:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/poland-airline-cyberattack-europe",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
-   "snippet": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation i",
-   "published_at": "2026-12-14T13:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/111952/paytabs-egypt-and-klivvr-collaborate-on-flexible-payments",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "PayTabs Egypt and Klivvr collaborate on flexible payments",
-   "snippet": "PayTabs Egypt, an award-winning provider of payment orchestration infrastructure and digital payment solutions, has announced the addition of Klivvr, an innovative digital financial ecosystem that emp",
-   "published_at": "2026-12-14T13:11:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Monzo raises $500m at $9.4bn valuation",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
    "snippet": "",
-   "published_at": "2026-12-14T11:27:36+00:00",
+   "published_at": "2026-12-14T21:49:44+00:00",
    "also_in": []
   },
   {
-   "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "snippet": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
-   "published_at": "2026-12-14T11:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/videoarticle/3653/sflive-hackathon-how-the-local-energy-market-could-be-sustainably-financed",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "SFLive Hackathon: How the Local Energy Market Could be Sustainably Financed",
-   "snippet": "In this interview, Lloyds Banking Group's Andrew Torr and Mihail Beshkov discuss their winning SFLive Hackathon solution.",
-   "published_at": "2026-12-14T11:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33761/from-spreadsheets-to-conversations-how-ai-is-rewriting-the-treasury-playbook",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "From spreadsheets to conversations: how AI is rewriting the treasury playbook",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-14T10:48:52+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/spons/the-state-of-finance-in-2027-5-findings-that-show-how-teams-are-adapting/876241/",
+   "url": "https://www.cfodive.com/news/tariffs-arent-going-away-near-term-kpmg-trade-chief/877311/",
    "source": "CFO Dive",
    "weight": 1.3,
-   "title": "The State of Finance in 2027: 5 findings that show how teams are adapting",
-   "snippet": "The findings highlight the gap between adding new capabilities and improving how money moves through the business.",
-   "published_at": "2026-12-14T10:00:00+00:00",
+   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+   "snippet": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+   "published_at": "2026-12-14T21:39:33+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Stop treating the payments page as the bottom of the funnel",
-   "snippet": "Stop viewing checkout as the bottom of the funnel — it’s where your best new customers are won.",
-   "published_at": "2026-12-14T10:00:00+00:00",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.5",
+   "snippet": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models ",
+   "published_at": "2026-12-14T21:09:50+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.finextra.com/blogposting/33759/2027-the-year-good-payment-data-pays-off",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "2027: The Year Good Payment Data Pays Off",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-14T09:53:45+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33758/tokenisation-built-the-prospectus-and-skipped-the-aftermarket",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Tokenisation built the prospectus and skipped the aftermarket",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-14T09:42:51+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33757/can-ai-break-bitcoin-what-the-anthropicopenai-cryptography-warning-actually-says",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-14T08:26:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/spain/spanish-b2b-crea-y-crece-e-invoice-approved-july-2027-28/",
-   "source": "VATCalc (e-invoicing)",
+   "url": "https://www.cfodive.com/news/sec-decreases-pcaob-budget-enforcement-ai-regulation/877286/",
+   "source": "CFO Dive",
    "weight": 1.3,
-   "title": "Spain 6 Oct 2027-28 B2B Crea y Crece e-invoicing new FAQs",
-   "snippet": "",
-   "published_at": "2026-12-14T08:00:29+00:00",
+   "title": "SEC cuts PCAOB budget by 3.4%",
+   "snippet": "The auditing watchdog’s 2027 budget also includes more money for technology, a change that comes after the PCAOB flagged “super intelligence” as a critical strategic component.",
+   "published_at": "2026-12-14T20:11:20+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.finextra.com/blogposting/33756/is-this-still-a-whispering-competition",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Is this still a whispering competition?",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-14T07:52:24+00:00",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "published_at": "2026-12-14T20:00:00+00:00",
    "also_in": []
   },
   {
-   "url": "https://www.vatcalc.com/eu/eu-vida-2028-warehouse-becomes-part-of-the-vat-compliance-chain/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "EU ViDA 2028: warehouse becomes part of the VAT compliance chain",
-   "snippet": "",
-   "published_at": "2026-12-14T07:16:01+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "European investors’ generosity should start at home",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:45+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Humanoid startups to watch, according to investors",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:43+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
-   "snippet": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
-   "published_at": "2026-12-14T00:01:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
    "source": "The Record",
    "weight": 0.9,
-   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-   "snippet": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed",
-   "published_at": "2026-12-14T00:00:00+00:00",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "snippet": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "published_at": "2026-12-14T20:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.347",
+   "snippet": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that a",
+   "published_at": "2026-12-14T19:55:28+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Plaid eyes early 2027 IPO - WSJ",
+   "snippet": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
+   "published_at": "2026-12-14T19:44:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111964/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "JPMorganChase and Infleqtion test logical qubits on a mortgage pooling problem",
+   "snippet": "Infleqtion (NYSE: INFQ), a global leader in quantum computing, and JPMorganChase used Infleqtion’s Sqale quantum computer to group simulated home loans into mortgage pools.",
+   "published_at": "2026-12-14T19:41:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How we rebuilt LangSmith Chat into a persistent agent",
+   "snippet": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
+   "published_at": "2026-12-14T18:19:22+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions",
+   "snippet": "LangChain just released new capabilities in Managed Deep Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
+   "published_at": "2026-12-14T18:19:22+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Meet Skydive",
+   "snippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "published_at": "2026-12-14T18:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Is insurance the answer?",
+   "snippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "published_at": "2026-12-14T18:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
+   "snippet": "European Payments Initiative (EPI) today announced that it has joined the FIDO Alliance as a Sponsor Member.",
+   "published_at": "2026-12-14T17:50:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111961/tampa-bay-federal-credit-union-picks-alkami-digital-banking-platform",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Tampa Bay Federal Credit Union picks Alkami digital banking platform",
+   "snippet": "Alkami Technology, Inc. (Nasdaq: ALKT) (\"Alkami\"), a digital sales and service platform provider for financial institutions in the U.S., today announced that Tampa Bay Federal Credit Union (Tampa Bay ",
+   "published_at": "2026-12-14T17:46:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+   "source": "Don't Worry About the Vase (Zvi)",
+   "weight": 1.2,
+   "title": "Astra 6.3: The System Card",
+   "snippet": "OpenAI has dropped yet another upgrade, so it’s time to read another system card.",
+   "published_at": "2026-12-14T17:39:31+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Agent can now clean up Vercel Flags",
+   "snippet": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags ",
+   "published_at": "2026-12-14T17:18:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "snippet": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+   "published_at": "2026-12-14T17:09:00+00:00",
    "also_in": []
   }
  ]
