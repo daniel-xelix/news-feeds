@@ -2,6 +2,546 @@
  "date": "2026-12-16",
  "items": [
   {
+   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+   "snippet": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calcula",
+   "published_at": "2026-12-16T17:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+   "snippet": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+   "published_at": "2026-12-16T17:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "snippet": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+   "published_at": "2026-12-16T16:50:41+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "raven-1: a model for evaluating agent trajectories",
+   "snippet": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+   "published_at": "2026-12-16T16:48:56+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/cline/cline/releases/tag/cli-v3.0.77",
+   "source": "GitHub: cline/cline",
+   "weight": 1.2,
+   "title": "cline/cline CLI v3.0.77",
+   "snippet": "- New `cline local` command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. `--json` or a non-terminal prints the same information - The same scr",
+   "published_at": "2026-12-16T16:42:05+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.3",
+   "source": "GitHub: cline/cline",
+   "weight": 1.2,
+   "title": "cline/cline SDK v0.2.3",
+   "snippet": "- Local model management moved into the SDK. `@cline/core` exports `getLocalModelsStatus`, `LOCAL_RUNTIME_BACKENDS`, `startLocalModelPull` and `cancelLocalModelPull` for Ollama and LM Studio. `@cline/shared` exports `LOCAL_MODEL_CATALOG`, `evaluateLocalModelFit` and `getRecommendedLocalModel`. `@cline/core` now depends on `ollama` - `@cline/shared/storage` adds a trusted-folder allow list: `isWork",
+   "published_at": "2026-12-16T16:21:39+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111990/oceanfirst-bank-signs-for-fis-commercial-loan-servicing",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
+   "snippet": "FIS (NYSE: FIS), a global leader in financial technology, today announced that OceanFirst Bank has selected FIS Commercial Loan Servicing as part of its strategy to continue growing its commercial banking franchise.",
+   "published_at": "2026-12-16T16:18:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Ramp raises $3bn at $78bn valuation",
+   "snippet": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation.",
+   "published_at": "2026-12-16T16:04:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind blog",
+   "weight": 1.4,
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "snippet": "",
+   "published_at": "2026-12-16T16:00:35+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+   "snippet": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+   "published_at": "2026-12-16T16:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111989/italian-ai-accounting-platform-sibill-raises-256m",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Italian AI accounting platform Sibill raises €25.6m",
+   "snippet": "Sibill, the Italian AI-powered financial management, administration and accounting platform for SMEs and accounting firms, today announces the closing of a €25.6 million Series B funding round.",
+   "published_at": "2026-12-16T15:56:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+   "snippet": "",
+   "published_at": "2026-12-16T15:53:23+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Google's revamped Gemini agent gets purchasing power",
+   "snippet": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots.",
+   "published_at": "2026-12-16T15:30:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Klarna pays $16m to settle FTC buyer protection case",
+   "snippet": "Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer protection on every purchase.",
+   "published_at": "2026-12-16T15:16:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111988/acclaim-raises-74m-to-build-operating-system-for-insurance-payments",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Acclaim raises $7.4m to build operating system for insurance payments",
+   "snippet": "Acclaim, the company building the operating system for insurance payments, today announced $7.4 million in total funding in its seed round led by 645 Ventures, with participation from Anthemis, Active Capital and Veridical Ventures.",
+   "published_at": "2026-12-16T15:12:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111987/american-express-and-fiserv-launch-clover-smb-credit-card",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "American Express and Fiserv launch Clover SMB credit card",
+   "snippet": "American Express (NYSE: AXP) and Fiserv, Inc. (NASDAQ: FISV) today announced an expanded partnership to deliver more value to businesses through new payment solutions, enhanced functionality in Merchant checkout solutions and greater corporate payments collaboration.",
+   "published_at": "2026-12-16T15:10:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "How shoppers pay for the holidays",
+   "snippet": "While credit card spending remained flat, consumers across all income levels are increasingly turning to BNPL providers, a Bank of America analysis found.",
+   "published_at": "2026-12-16T14:51:26+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "snippet": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+   "published_at": "2026-12-16T14:45:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48905/brits-flock-to-withdraw-cash-as-burnham-warns-of-ai-led-attack-on-banks",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
+   "snippet": "Brits have been rushing to withdraw cash as UK prime minister Andy Burnham warns that an AI-powered cyber-attack that leaves people unable to withdraw money could be weeks away.",
+   "published_at": "2026-12-16T14:27:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+   "snippet": "",
+   "published_at": "2026-12-16T14:25:09+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111986/jeeves-launches-commercial-stablecoin-cards-across-10-countries-with-bridge",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Jeeves launches commercial stablecoin cards across 10 countries with Bridge",
+   "snippet": "For enterprises across Latin America, operating globally often means navigating a complex financial system that isn’t built for their specific needs. As a result, businesses struggle to access US dollars while mitigating local currency volatility.",
+   "published_at": "2026-12-16T13:58:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "snippet": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
+   "published_at": "2026-12-16T13:30:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111985/onyze-wins-mica-authorisation",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Onyze wins MiCA authorisation",
+   "snippet": "Onyze, a Spanish technology company specialising in digital asset infrastructure for financial institutions, has received authorisation from Spain’s National Securities Market Commission (CNMV) as a Crypto-Asset Service Provider (CASP) under the European Union’s Markets in Crypto-Assets Regulation (MiCA).",
+   "published_at": "2026-12-16T13:27:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111984/xp-adopts-nasdaq-calypso",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "XP adopts Nasdaq Calypso",
+   "snippet": "XP Inc. (NASDAQ: XP) and Nasdaq (Nasdaq: NDAQ) today announced that XP will adopt Nasdaq Calypso to automate and scale its offshore treasury and capital markets operations. The move will support XP's international growth strategy and expanding product range for investors.",
+   "published_at": "2026-12-16T13:23:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111983/capitalcom-secures-canadian-registration",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Capital.com secures Canadian registration",
+   "snippet": "Capital.com, the global financial group which operates a technology-led trading platform designed to support better decisions, today announced that its Canadian entity, Capital Com Canada Inc., has been registered as an investment dealer and admitted as a member of the Canadian Investment Regulatory Organization (CIRO), effective 19 November 2026.",
+   "published_at": "2026-12-16T13:21:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.exponentialview.co/p/the-cyber-siren",
+   "source": "Exponential View (Azeem Azhar)",
+   "weight": 1.0,
+   "title": "🚨 The cyber siren",
+   "snippet": "Day 2 after a major intrusion worries me",
+   "published_at": "2026-12-16T13:20:01+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "Klarna pays $16M in FTC case",
+   "snippet": "The pay-later company agreed to settle Federal Trade Commission allegations that it didn’t provide promised consumer protections.",
+   "published_at": "2026-12-16T13:20:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111982/godutch-raises-over-12m-euros",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "GoDutch raises over 12m euros",
+   "snippet": "Financial platform GoDutch has raised more than 12 million euro in a Series A round from new and existing investors.",
+   "published_at": "2026-12-16T13:18:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111981/airtel-money-and-terrapay-launch-cross-border-mobile-money-service-across-six-african-markets",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Airtel Money and TerraPay launch cross-border mobile money service across six African markets",
+   "snippet": "Airtel Money and TerraPay have today announced the launch of a cross-border mobile money transfer service across six markets – Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya – through Xend, TerraPay’s wallet interoperability network.",
+   "published_at": "2026-12-16T13:16:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111980/triple-a-receives-virtual-asset-service-provider-licence-in-dubai",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Triple-A receives virtual asset service provider licence in Dubai",
+   "snippet": "Triple-A, a global stablecoin payments provider, today announced that Dubai’s Virtual Assets Regulatory Authority (VARA) has granted its Dubai entity, Triple A Technologies FZCO, a Virtual Asset Service Provider (VASP) licence to provide Broker-Dealer Services. With the licence in place, Triple-A plans to expand its operations in Dubai.",
+   "published_at": "2026-12-16T13:14:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111979/gigs-crosses-100m-arr-hires-leaders-from-openai-ramp-apple-and-meta",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Gigs crosses $100m ARR, hires leaders from OpenAI, Ramp, Apple and Meta",
+   "snippet": "Gigs, the network for intelligence, today announced it has passed $100 million in annual recurring revenue (ARR), up 94% in four months. This record growth comes as the leading names in banking and technology increasingly see connectivity as an essential utility that drives primacy, revenue, and stickiness: the holy trinity of product expansion.",
+   "published_at": "2026-12-16T13:11:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/global/vat-tv-december-2026-news/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "VAT TV December 2026 news",
+   "snippet": "",
+   "published_at": "2026-12-16T13:00:08+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Hugging Face Memo Series",
+   "snippet": "",
+   "published_at": "2026-12-16T12:20:44+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/eu/eu-overhaul-of-tourism-operators-vat-scheme-2023-toms/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "EU July 2029 Tour Operators Margin Scheme (TOMS) and passenger transport VAT overhaul",
+   "snippet": "",
+   "published_at": "2026-12-16T12:00:48+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33671/bridging-speed-and-data-vladyslav-kolodistyi-on-iso-20022-and-real-time-cross-border-rails",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Bridging Speed and Data: Vladyslav Kolodistyi on ISO 20022 and Real-Time Cross-Border Rails",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-16T11:43:18+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33782/the-bank-is-no-longer-the-destination-why-financial-services-are-moving-into-the-platforms-business",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "The bank is no longer the destination, why financial services are moving into the platforms business",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-16T11:23:49+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+   "source": "SAP News Center",
+   "weight": 1.0,
+   "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+   "snippet": "At the wind energy pioneer, behind every turbine installation is an HR function.",
+   "published_at": "2026-12-16T11:15:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit",
+   "source": "Engineering Enablement (DX)",
+   "weight": 1.1,
+   "title": "Orchestrating agents has a limit",
+   "snippet": "Three recent acquisitions point to where the software industry is headed: running fleets of agents.",
+   "published_at": "2026-12-16T11:11:52+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The hidden cost of deciding fast: why leaders misread their own pressure",
+   "snippet": "",
+   "published_at": "2026-12-16T11:11:39+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "snippet": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+   "published_at": "2026-12-16T11:02:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+   "source": "GitHub: ggml-org/llama.cpp",
+   "weight": 1.0,
+   "title": "ggml-org/llama.cpp v1.2.0",
+   "snippet": "## Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds `llama-server` service mode with a `.s",
+   "published_at": "2026-12-16T10:52:54+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/the-2027-burn-list/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
+   "snippet": "",
+   "published_at": "2026-12-16T10:40:07+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "snippet": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "published_at": "2026-12-16T10:32:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Protein binder design with Deep Agents and open-weight models",
+   "snippet": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
+   "published_at": "2026-12-16T10:03:27+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Build persistent agents with LangSmith Managed Agents",
+   "snippet": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+   "published_at": "2026-12-16T10:03:27+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33781/why-is-it-so-hard-for-the-middle-class-to-become-wealthy-how-technology-could-change-the-economics",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Why is it so hard for the middle class to become wealthy? How technology could change the economics",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-16T09:45:15+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48902/inside-oaknorth-a-conversation-with-chief-product-and-technology-officer-tom-harris",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Inside OakNorth: A conversation with chief product and technology officer Tom Harris",
+   "snippet": "Speaking to Finextra as part of a new CXO interview series, OakNorth’s chief product and technology officer Tom Harris explains why the bank built its own AI platform, how employees outside engineering are building tools, and where AI agents are helping with lending.",
+   "published_at": "2026-12-16T09:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33780/payments-dont-end-at-checkout-neither-does-customer-experience",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Payments Don't End at Checkout; Neither Does Customer Experience",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-16T07:09:14+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/brazil/brazil-cashback-personalised-vat-refunds-to-low-income-households/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Brazil personalised VAT Cashback Jan 2027 implementation",
+   "snippet": "Low-income households to receive targeted VAT relief directly through electronic invoices Brazil’s Federal Revenue Service...",
+   "published_at": "2026-12-16T07:05:49+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/israel/israel-4-5-vat-hike-warning-to-fund-defence/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Israel weighs 19% or 20% VAT rate for 2027",
+   "snippet": "",
+   "published_at": "2026-12-16T07:02:37+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/china/china-e-invoicing-opens-up-consumption-tax-reform-2027/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "China e-invoicing opens up Consumption Tax reform 2027",
+   "snippet": "E-invoicing enables shift of taxation from manufacturers and importers to retailers China is moving the...",
+   "published_at": "2026-12-16T07:00:45+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "snippet": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+   "published_at": "2026-12-16T07:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette 1.0a49",
+   "snippet": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - <a href=\"http",
+   "published_at": "2026-12-16T05:30:37+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/blogposting/33778/wealth-management-in-2027-from-technology-ambition-to-economic-reality",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Wealth Management in 2027: From Technology Ambition to Economic Reality",
+   "snippet": "Author: A finextra community member",
+   "published_at": "2026-12-16T05:17:38+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
    "source": "Latent Space",
    "weight": 1.4,
@@ -69,6 +609,198 @@
    "snippet": "British credit and debit card rewards firm Yonder has raised £38.6 million in equity and debt funding to back a move into European markets.",
    "published_at": "2026-12-16T00:01:00+00:00",
    "first_seen": "2026-12-16T05:53:13+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "snippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "snippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "snippet": "",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Diffusers.js: Local Image, Video and Music Generation (7 minute read)",
+   "snippet": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": [
+    "Hugging Face blog"
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Lyria 4 (7 minute read)",
+   "snippet": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Gemini Decision 2 (4 minute read)",
+   "snippet": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://anthropic.com/research/economic-index-december-2026-report",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Anthropic Economic Index report: Undercurrents (37 minute read)",
+   "snippet": "Anthropic's December index puts annual labor productivity growth in the most AI-exposed quarter of US industries 6 percentage points ahead of the rest since 2025, though it says AI is probably not the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved, while the share of Claude users in exposed roles who say AI raises their productivity a lot or enormously r",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/the-judgement-bubble/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "The judgement bubble (14 minute read)",
+   "snippet": "A superintelligent advisor cannot take over the decisions that need a human present, since explaining a decision costs something and some calls stay human. This leaves a protected space called the judgement bubble, which shrinks where the work is asynchronous and separable, like memos, code, or tax filings, and widens where you have to decide for yourself.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions (14 minute read)",
+   "snippet": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how much better concealment would look from a model",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture (111 minute read)",
+   "snippet": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Nibbling: Open-source post-training of Inkling 2 Small (42 minute read)",
+   "snippet": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source to source and was generally quite low. The r",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.beren.io/2026-12-15-Rereading-Vetta/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Rereading Vetta (14 minute read)",
+   "snippet": "A blog from nearly 20 years ago predicted, based on an extrapolation of compute quantity, that there would be human-level AGI with a mode of 2025, a mean of 2028, and a 90% credibility interval extending to 2036. The industry has found it much easier to make extremely strong crystallized intelligence, and much harder to make strong fluid intelligence. Current AIs lag dramatically on fluid intellig",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "All Models Are Hardware Co-Design (5 minute read)",
+   "snippet": "Hardware choices show up in model architectures in all kinds of ways. Despite Blackwell chips being banned, it seems many of the big labs in China are still using them. It is clear that researchers will choose Nvidia hardware given the choice, even if it requires smuggling it in.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developers.openai.com/plugins",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI Plugins (Website)",
+   "snippet": "This page contains developer documentation for building, testing, and publishing plugins on OpenAI's platform.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "How scientists really use AI, according to new data (4 minute read)",
+   "snippet": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI's Dynamic Weird Machine Programming (9 minute read)",
+   "snippet": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "MCP events are now in beta in Claude Code (2 minute read)",
+   "snippet": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (8 minute read)",
+   "snippet": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenRouter's Decisions API v1 (7 minute read)",
+   "snippet": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint.",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T17:04:33+00:00",
    "also_in": []
   }
  ]
