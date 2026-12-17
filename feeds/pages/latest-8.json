@@ -4,6 +4,78 @@
  "pages": 10,
  "items": [
   {
+   "url": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How we build evals for Deep Agents",
+   "snippet": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Agent Evaluation Readiness Checklist",
+   "snippet": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.",
+   "published_at": "2026-12-14T22:34:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.0",
+   "snippet": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directo",
+   "published_at": "2026-12-14T22:29:11+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Debugging Deep Agents with LangSmith",
+   "snippet": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.",
+   "published_at": "2026-12-14T21:51:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/tariffs-arent-going-away-near-term-kpmg-trade-chief/877311/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+   "snippet": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+   "published_at": "2026-12-14T21:39:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.5",
+   "snippet": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models ",
+   "published_at": "2026-12-14T21:09:50+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+   "source": "GitHub: ollama/ollama",
+   "weight": 1.0,
+   "title": "ollama/ollama v0.40.23",
+   "snippet": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes te",
+   "published_at": "2026-12-14T20:48:44+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/sec-decreases-pcaob-budget-enforcement-ai-regulation/877286/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "SEC cuts PCAOB budget by 3.4%",
+   "snippet": "The auditing watchdog’s 2027 budget also includes more money for technology, a change that comes after the PCAOB flagged “super intelligence” as a critical strategic component.",
+   "published_at": "2026-12-14T20:11:20+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "source": "OpenAI blog",
    "weight": 1.4,
@@ -19,6 +91,15 @@
    "title": "anthropics/claude-code v2.1.347",
    "snippet": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that a",
    "published_at": "2026-12-14T19:55:28+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/microsoft-meta-outages-underscore-ongoing-system-woes/885909/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Microsoft, Meta outages underscore ongoing system woes",
+   "snippet": "The disruptions come just weeks after a technical issue took down Microsoft 365 services globally, creating operational disruption for tech leaders.",
+   "published_at": "2026-12-14T19:37:27+00:00",
    "also_in": []
   },
   {
@@ -190,87 +271,6 @@
    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
    "snippet": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
    "published_at": "2026-12-14T12:05:31+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Preserving human understanding in the age of superintelligence",
-   "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "published_at": "2026-12-14T12:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Monzo raises $500m at $9.4bn valuation",
-   "snippet": "",
-   "published_at": "2026-12-14T11:27:36+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "snippet": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
-   "published_at": "2026-12-14T11:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/videoarticle/3653/sflive-hackathon-how-the-local-energy-market-could-be-sustainably-financed",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "SFLive Hackathon: How the Local Energy Market Could be Sustainably Financed",
-   "snippet": "In this interview, Lloyds Banking Group's Andrew Torr and Mihail Beshkov discuss their winning SFLive Hackathon solution.",
-   "published_at": "2026-12-14T11:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Stop treating the payments page as the bottom of the funnel",
-   "snippet": "Stop viewing checkout as the bottom of the funnel — it’s where your best new customers are won.",
-   "published_at": "2026-12-14T10:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Builds now finish 8s faster at P99",
-   "snippet": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects w",
-   "published_at": "2026-12-14T07:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "European investors’ generosity should start at home",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:45+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Humanoid startups to watch, according to investors",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:43+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?",
-   "snippet": "",
-   "published_at": "2026-12-14T05:00:18+00:00",
    "also_in": []
   }
  ]

@@ -4,6 +4,60 @@
  "pages": 10,
  "items": [
   {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.7",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.112.7",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "published_at": "2026-12-15T03:32:16+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Introducing Polly: Your AI Agent Engineer",
+   "snippet": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.",
+   "published_at": "2026-12-15T01:56:53+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Polly is generally available everywhere you work in LangSmith",
+   "snippet": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
+   "published_at": "2026-12-15T01:56:53+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain==1.7.0",
+   "snippet": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#4",
+   "published_at": "2026-12-15T00:01:25+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "snippet": "",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Gemini Decision 2 now available on AI Gateway",
+   "snippet": "Gemini Decision 2 from Google is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, a",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
    "source": "Vercel blog",
    "weight": 0.9,
@@ -217,60 +271,6 @@
    "title": "The Runtime Behind Production Deep Agents",
    "snippet": "Deploying long horizon agents in production requires purpose-built infrastructure. This guide covers durable execution, memory, HITL, observability, and how deepagents deploy ships it all to productio",
    "published_at": "2026-12-14T22:34:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How we build evals for Deep Agents",
-   "snippet": "Build targeted evals for Deep Agents that measure real behaviors. Discover data curation, metrics, and testing strategies to improve agent accuracy.",
-   "published_at": "2026-12-14T22:34:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Agent Evaluation Readiness Checklist",
-   "snippet": "A practical checklist for agent evaluation: error analysis, dataset construction, grader design, offline & online evals, and production readiness.",
-   "published_at": "2026-12-14T22:34:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.0",
-   "snippet": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directo",
-   "published_at": "2026-12-14T22:29:11+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Debugging Deep Agents with LangSmith",
-   "snippet": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.",
-   "published_at": "2026-12-14T21:51:06+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/tariffs-arent-going-away-near-term-kpmg-trade-chief/877311/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
-   "snippet": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
-   "published_at": "2026-12-14T21:39:33+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-core==1.9.5",
-   "snippet": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models ",
-   "published_at": "2026-12-14T21:09:50+00:00",
    "also_in": []
   }
  ]
