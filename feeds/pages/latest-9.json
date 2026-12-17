@@ -4,20 +4,182 @@
  "pages": 11,
  "items": [
   {
+   "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Polly is generally available everywhere you work in LangSmith",
+   "snippet": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
+   "published_at": "2026-12-15T01:56:53+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain==1.7.0",
+   "snippet": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#4",
+   "published_at": "2026-12-15T00:01:25+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "snippet": "",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Gemini Decision 2 now available on AI Gateway",
+   "snippet": "Gemini Decision 2 from Google is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, a",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+   "snippet": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset . Newly reported versions are typically blocked in new builds within minutes of appearin",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Security Review now supports scheduled Deep Scans",
+   "snippet": "Vercel Security Review can now run Deep Scans on a schedule. A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that hav",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+   "snippet": "Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Python 3.15 is now available on Vercel",
+   "snippet": "Python 3.15 is now available for builds and Vercel Functions. This release includes: Lazy imports: Mark an import as lazy and Python won’t load the module until your code first uses it. Async tasks: O",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "The New Gemini Agent (6 minute read)",
+   "snippet": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/meet-skydive/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI's Skydive (6 minute read)",
+   "snippet": "OpenAI launched Skydive, a ChatGPT feature that sees a Mac's screen and operates its apps in real time from spoken or typed requests. It works over 10 times faster than ChatGPT's existing computer use",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "GPT-6.3 Astra's System Card (12 minute read)",
+   "snippet": "GPT-6.3 Astra demonstrates stronger jailbreak resistance and greater persistence when encountering obstacles. This post examines declining chain-of-thought monitorability, increased reasoning controll",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Collaboration beats routing (23 minute read)",
+   "snippet": "Collaborative multi-agent systems outperform traditional whole-task routing by delegating subtasks to appropriate models, providing a cost-effective solution for complex tasks. Experiments with Gemini",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sakana.ai/sakana-code-release/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (57 minute read)",
+   "snippet": "Sakana Code is a high-performance, extensible coding agent built for transparency and deep customization. Fugu Max v2 is an orchestration model. Together, they push the Pareto frontier for cost-effici",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "DeepSeek-V4.1-Flash-1214 (Hugging Face Repo)",
+   "snippet": "The DeepSeek-V4.1-Flash-1214 update systematically addresses key limitations from earlier versions. The model achieves overall performance on par with open-source models several times its size. It sti",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Code Proof For Everybody (13 minute read)",
+   "snippet": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant. Discuss on TLDR →",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "The Shrinking Half-Life of an Inference Advantage (9 minute read)",
+   "snippet": "AI agents are commoditizing inference performance by making it dramatically cheaper to catch up to a known performance target. The agents that make it cheaper to optimize make it cheaper for everyone ",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://xinmingtu.cn/blog/2026/compressing-the-world/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Compressing the World (17 minute read)",
+   "snippet": "Models can learn far more than language.",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://claude.com/resources/articles/auto-model-router",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "A Model Router for Claude Enterprise (3 minute read)",
+   "snippet": "Claude Enterprise admins can now turn on Auto, a model router in beta that picks Haiku, Sonnet, or Opus and an effort level from each chat's first message.",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Muse to get Meeting bot, Games, and video editing features (3 minute read)",
+   "snippet": "Meta plans to update Muse with a meeting bot, multiplayer games, and video editing capabilities.",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://claude.com/resources/articles/make-widgets",
    "source": "TLDR AI",
    "weight": 1.5,
    "title": "Claude Can Now Make Phone Widgets (2 minute read)",
    "snippet": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app.",
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://tomtunguz.com/state-of-ai-2026-office-hours/",
-   "source": "Tomasz Tunguz",
-   "weight": 1.0,
-   "title": "State of AI 2026 : Office Hours with Peter Walker",
-   "snippet": "OpenRouter processed 3.13 quadrillion tokens this year. Office Hours walks through agent traffic, the falling price of a token, how teams choose models, & which trends will last.",
    "published_at": "2026-12-15T00:00:00+00:00",
    "also_in": []
   },
@@ -109,168 +271,6 @@
    "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.0",
    "snippet": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directo",
    "published_at": "2026-12-14T22:29:11+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Debugging Deep Agents with LangSmith",
-   "snippet": "Debug deep agents with LangSmith's tracing and analysis. Analyze complex traces, optimize prompts with Polly, and improve performance.",
-   "published_at": "2026-12-14T21:51:06+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/tariffs-arent-going-away-near-term-kpmg-trade-chief/877311/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
-   "snippet": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
-   "published_at": "2026-12-14T21:39:33+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-core==1.9.5",
-   "snippet": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models ",
-   "published_at": "2026-12-14T21:09:50+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-   "source": "GitHub: ollama/ollama",
-   "weight": 1.0,
-   "title": "ollama/ollama v0.40.23",
-   "snippet": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes te",
-   "published_at": "2026-12-14T20:48:44+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/sec-decreases-pcaob-budget-enforcement-ai-regulation/877286/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "SEC cuts PCAOB budget by 3.4%",
-   "snippet": "The auditing watchdog’s 2027 budget also includes more money for technology, a change that comes after the PCAOB flagged “super intelligence” as a critical strategic component.",
-   "published_at": "2026-12-14T20:11:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "published_at": "2026-12-14T20:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-   "source": "GitHub: anthropics/claude-code",
-   "weight": 1.5,
-   "title": "anthropics/claude-code v2.1.347",
-   "snippet": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that a",
-   "published_at": "2026-12-14T19:55:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/microsoft-meta-outages-underscore-ongoing-system-woes/885909/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Microsoft, Meta outages underscore ongoing system woes",
-   "snippet": "The disruptions come just weeks after a technical issue took down Microsoft 365 services globally, creating operational disruption for tech leaders.",
-   "published_at": "2026-12-14T19:37:27+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How we rebuilt LangSmith Chat into a persistent agent",
-   "snippet": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
-   "published_at": "2026-12-14T18:19:22+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions",
-   "snippet": "LangChain just released new capabilities in Managed Deep Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
-   "published_at": "2026-12-14T18:19:22+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Meet Skydive",
-   "snippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "published_at": "2026-12-14T18:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Is insurance the answer?",
-   "snippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "published_at": "2026-12-14T18:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Vercel Agent can now clean up Vercel Flags",
-   "snippet": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags ",
-   "published_at": "2026-12-14T17:18:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-   "snippet": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-   "published_at": "2026-12-14T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-   "snippet": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver para",
-   "published_at": "2026-12-14T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Vercel Terraform provider supports OIDC token exchange",
-   "snippet": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your wor",
-   "published_at": "2026-12-14T16:49:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-openai==1.8.10",
-   "snippet": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 (#42470) feat(openai): add `OpenAIPromptCachingMiddleware` (#42415) chore(model-profiles): refresh model profile data (#42440)",
-   "published_at": "2026-12-14T16:37:34+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Exclusive: Ledger veterans raise $8m round for new cybersecurity startup",
-   "snippet": "",
-   "published_at": "2026-12-14T16:07:32+00:00",
    "also_in": []
   }
  ]
