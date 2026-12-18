@@ -1,8 +1,125 @@
 {
  "set": "latest",
  "page": 2,
- "pages": 12,
+ "pages": 13,
  "items": [
+  {
+   "url": "https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "LangSmith BYOC on AWS is generally available",
+   "snippet": "LangSmith Bring Your Own Cloud is now generally available on AWS, giving Enterprise teams managed observability, evaluation, and deployment inside their own VPC.",
+   "published_at": "2026-12-18T16:14:21+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/components-building-company-harness",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "The five components of building a \"company harness\"",
+   "snippet": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.",
+   "published_at": "2026-12-18T16:13:19+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Managed Agents is now in public beta",
+   "snippet": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure.",
+   "published_at": "2026-12-18T16:13:17+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/august-2026-langchain-newsletter",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
+   "snippet": "Managed Agents and LLM Gateway hit public beta, plus Deep Agents v0.7, Tuned Evaluators, Bring Your Own Cloud on AWS, and LangSmith Engine upgrades.",
+   "published_at": "2026-12-18T16:12:33+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/design-agent",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How We Built Our Design Agent",
+   "snippet": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.",
+   "published_at": "2026-12-18T16:12:27+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph==1.3.5",
+   "snippet": "Changes since 1.3.4 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)",
+   "published_at": "2026-12-18T16:12:26+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
+   "snippet": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
+   "published_at": "2026-12-18T16:12:24+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Connections: managed credentials and per-caller identity for Managed Agents",
+   "snippet": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity.",
+   "published_at": "2026-12-18T16:11:50+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Managed Agents delivers a better user experience for agents in production",
+   "snippet": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and",
+   "published_at": "2026-12-18T16:11:10+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/knowledge-factory",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How to build a knowledge factory for AI agents",
+   "snippet": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
+   "published_at": "2026-12-18T16:10:16+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
+   "snippet": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
+   "published_at": "2026-12-18T16:09:14+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph-prebuilt==1.2.0",
+   "snippet": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#1",
+   "published_at": "2026-12-18T16:06:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+   "snippet": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.",
+   "published_at": "2026-12-18T16:02:20+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
    "source": "LangChain blog",
@@ -19,6 +136,24 @@
    "title": "Managed Agents v0.10: Browser Use and Async Subagents",
    "snippet": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
    "published_at": "2026-12-18T16:02:20+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.aitidbits.ai/p/busy-beaver",
+   "source": "AI Tidbits (Sahar Mor)",
+   "weight": 1.1,
+   "title": "A Tamagotchi for My Coding Agents",
+   "snippet": "How I built a $50 desk pet that shows which agent is waiting on me, and how to build yours",
+   "published_at": "2026-12-18T16:01:51+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "snippet": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def",
+   "published_at": "2026-12-18T15:33:37+00:00",
    "also_in": []
   },
   {
@@ -136,141 +271,6 @@
    "title": "Horizon Trading Solutions launches prediction market making bundle",
    "snippet": "Horizon Trading Solutions (Horizon), a global provider of electronic trading technology, today announced the launch of its Prediction Market Making Bundle, enabling market makers and proprietary tradi",
    "published_at": "2026-12-18T12:54:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/112005/bitget-secures-full-licence-from-dubais-virtual-assets-regulatory-authority",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Bitget secures full Licence from Dubai's Virtual Assets Regulatory Authority",
-   "snippet": "Bitget, the world's largest Universal Exchange (UEX), today announced that its Dubai entity, BTGT MENA FZE, has been granted a full Virtual Asset Service Provider (VASP) licence by Dubai's Virtual Ass",
-   "published_at": "2026-12-18T12:52:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "The AI-Powered Future of Sales Performance Management",
-   "snippet": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
-   "published_at": "2026-12-18T12:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33826/2027-payments-predictions-what-uk-smes-need-to-know",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "2027 payments predictions: what UK SMEs need to know",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-18T12:08:05+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33825/as-the-k-shaped-economy-reaches-main-street-context-will-be-the-only-honest-advice",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "As the K-shaped economy reaches Main Street, context will be the only honest advice",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-18T11:54:44+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "source": "The Record",
-   "weight": 0.9,
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "snippet": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, oft",
-   "published_at": "2026-12-18T11:26:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33824/from-worker-to-consumer-the-silent-shift-that-redefined-prosperity",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "From Worker to Consumer. The Silent Shift that Redefined Prosperity",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-18T10:46:21+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Stablecoins can move in minutes. Getting the money into your bank account takes a day",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-18T10:00:55+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
-   "snippet": "This year’s 'Payments Modernisation Survey 2026’, offering a 2026 snapshot of the banking industry's payments modernisation agenda, is now available to download.",
-   "published_at": "2026-12-18T09:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Quoting Hang Xu",
-   "snippet": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]",
-   "published_at": "2026-12-18T08:03:51+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/global/global-2023-vat-gst-changes/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "2027 global VAT changes",
-   "snippet": "",
-   "published_at": "2026-12-18T08:02:57+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/japan/japan-evaluates-consumption-tax-cut/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Japan Consumption Tax food 2-year cut to 1% April 2027",
-   "snippet": "",
-   "published_at": "2026-12-18T08:00:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "How we built Intelligent UI in ChatGPT",
-   "snippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "published_at": "2026-12-18T08:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "snippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "published_at": "2026-12-18T08:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
-   "source": "GitHub: ml-explore/mlx",
-   "weight": 1.0,
-   "title": "ml-explore/mlx v0.33.0",
-   "snippet": "## Highlights - Improved ops fusion in JIT compiler for training (https://github.com/ml-explore/mlx/pull/4953) - Automatic checkpointing in JIT compiler with `MLX_COMPILE_RECOMPUTE=1` (https://github.",
-   "published_at": "2026-12-18T07:28:54+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/cuba/cuba-proposes-vat-implementation-2027-to-replace-sales-taxes/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Cuba proposes VAT implementation 2027 to replace sales taxes",
-   "snippet": "",
-   "published_at": "2026-12-18T07:24:50+00:00",
    "also_in": []
   }
  ]
