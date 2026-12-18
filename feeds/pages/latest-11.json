@@ -4,6 +4,96 @@
  "pages": 11,
  "items": [
   {
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Is insurance the answer?",
+   "snippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "published_at": "2026-12-14T18:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+   "source": "Don't Worry About the Vase (Zvi)",
+   "weight": 1.2,
+   "title": "Astra 6.3: The System Card",
+   "snippet": "OpenAI has dropped yet another upgrade, so it’s time to read another system card.",
+   "published_at": "2026-12-14T17:39:31+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Agent can now clean up Vercel Flags",
+   "snippet": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags ",
+   "published_at": "2026-12-14T17:18:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+   "snippet": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+   "published_at": "2026-12-14T17:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+   "source": "NVIDIA developer blog",
+   "weight": 1.0,
+   "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+   "snippet": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver para",
+   "published_at": "2026-12-14T17:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Terraform provider supports OIDC token exchange",
+   "snippet": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your wor",
+   "published_at": "2026-12-14T16:49:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-openai==1.8.10",
+   "snippet": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 (#42470) feat(openai): add `OpenAIPromptCachingMiddleware` (#42415) chore(model-profiles): refresh model profile data (#42440)",
+   "published_at": "2026-12-14T16:37:34+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Exclusive: Ledger veterans raise $8m round for new cybersecurity startup",
+   "snippet": "",
+   "published_at": "2026-12-14T16:07:32+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+   "source": "Lenny's Newsletter",
+   "weight": 1.0,
+   "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+   "snippet": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+   "published_at": "2026-12-14T16:01:57+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "Visa, Fiserv react to cyberthreats",
+   "snippet": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
+   "published_at": "2026-12-14T16:01:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
    "source": "Payments Dive",
    "weight": 1.1,
@@ -46,69 +136,6 @@
    "title": "Test connections from Secure Compute networks",
    "snippet": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network t",
    "published_at": "2026-12-14T13:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
-   "snippet": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
-   "published_at": "2026-12-14T12:05:31+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Preserving human understanding in the age of superintelligence",
-   "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "published_at": "2026-12-14T12:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "Monzo raises $500m at $9.4bn valuation",
-   "snippet": "",
-   "published_at": "2026-12-14T11:27:36+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "source": "SAP News Center",
-   "weight": 1.0,
-   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "snippet": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
-   "published_at": "2026-12-14T11:15:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/videoarticle/3653/sflive-hackathon-how-the-local-energy-market-could-be-sustainably-financed",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "SFLive Hackathon: How the Local Energy Market Could be Sustainably Financed",
-   "snippet": "In this interview, Lloyds Banking Group's Andrew Torr and Mihail Beshkov discuss their winning SFLive Hackathon solution.",
-   "published_at": "2026-12-14T11:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Stop treating the payments page as the bottom of the funnel",
-   "snippet": "Stop viewing checkout as the bottom of the funnel — it’s where your best new customers are won.",
-   "published_at": "2026-12-14T10:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Builds now finish 8s faster at P99",
-   "snippet": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects w",
-   "published_at": "2026-12-14T07:00:00+00:00",
    "also_in": []
   }
  ]
