@@ -1,13 +1,58 @@
 {
  "set": "latest",
  "page": 1,
- "pages": 12,
+ "pages": 11,
  "items": [
+  {
+   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Patterns for building persistent agents",
+   "snippet": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+   "published_at": "2026-12-19T16:53:51+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+   "source": "Lenny's Newsletter",
+   "weight": 1.0,
+   "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+   "snippet": "Community Wisdom 310",
+   "published_at": "2026-12-19T16:10:03+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/google-clouds-cro-on-running-a-16000-person-sales-org-with-flat-headcount-for-3-years-quarterly-planning-pass-fail-technical-training-and-reps-who-must-use-what-they-sell/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+   "snippet": "Matt Renner is President and CRO of Google Cloud. He ran US Enterprise at Microsoft before that, and before Microsoft he led cloud sales at Salesforce. He joined Google in March 2023, as the Microsoft",
+   "published_at": "2026-12-19T15:00:19+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "source": "Interconnects (Nathan Lambert)",
+   "weight": 1.3,
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "snippet": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "published_at": "2026-12-19T14:24:43+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "source": "Sebastian Raschka",
+   "weight": 1.2,
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "snippet": "December 2026 LLM Research Roundup",
+   "published_at": "2026-12-19T12:51:30+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
    "source": "Exponential View (Azeem Azhar)",
    "weight": 1.0,
-   "title": "🔮 AI opens science’s fourth era",
+   "title": "🔮 AI in science: oracle or telescope?",
    "snippet": "Science has become harder and more expensive. AI could change that – and how we understand the world",
    "published_at": "2026-12-19T11:21:42+00:00",
    "also_in": []
@@ -64,15 +109,6 @@
    "title": "crewAIInc/crewAI 1.15.54",
    "snippet": "## What's Changed ### Bug Fixes - Fix import of crewai and crewai-tools on a default install ### Documentation - Update snapshot and changelog for v1.15.53 ## Contributors @Vidit-Ostwal, @joaomdmoura",
    "published_at": "2026-12-19T01:12:48+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-   "source": "Don't Worry About the Vase (Zvi)",
-   "weight": 1.2,
-   "title": "State Attorneys General Sue to Halt AI R&D",
-   "snippet": "The attorneys general have a point.",
-   "published_at": "2026-12-18T22:36:35+00:00",
    "also_in": []
   },
   {
@@ -235,42 +271,6 @@
    "title": "The rapid pace of AI progress is a little bit illusory",
    "snippet": "Models are completing longer-horizon tasks — but only some of them.",
    "published_at": "2026-12-18T16:57:43+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/112007/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Fiserv takes on quantum cyber threat with new security practice",
-   "snippet": "Fiserv, Inc. (NASDAQ: FISV), a global leader in payments and financial technology, today announced a Post-Quantum Security Practice to help banks and credit unions confront accelerating cybersecurity ",
-   "published_at": "2026-12-18T16:42:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/blogposting/33829/the-invisible-heist-the-day-ai-brought-banks-to-their-knees",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "The Invisible Heist: The Day AI Brought Banks To Their Knees",
-   "snippet": "Author: A finextra community member",
-   "published_at": "2026-12-18T16:31:29+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/agents-are-going-async",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Agents Are Going Async",
-   "snippet": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
-   "published_at": "2026-12-18T16:20:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/langsmith-tool-gateway",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-   "snippet": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
-   "published_at": "2026-12-18T16:19:21+00:00",
    "also_in": []
   }
  ]
