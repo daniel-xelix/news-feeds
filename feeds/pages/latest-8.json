@@ -4,6 +4,42 @@
  "pages": 12,
  "items": [
   {
+   "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
+   "snippet": "Public AI benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. However, researchers keep finding serious flaws in popular benchmarks. Benchmarks wi",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Testing the Limits of Inference Scaling for Mathematics (17 minute read)",
+   "snippet": "Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked togeth",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "How to Fit End-to-End Scaling Laws (26 minute read)",
+   "snippet": "Pretraining, SFT, and verifiable RL on code and math obey the same IsoFLOP scaling laws as pretraining alone. Sizing a base model for pretraining cross-entropy alone is suboptimal once post-training i",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1 (7 minute read)",
+   "snippet": "Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis ",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://sgl-project.github.io/sglang-omni/",
    "source": "TLDR AI",
    "weight": 1.5,
@@ -195,6 +231,15 @@
    "also_in": []
   },
   {
+   "url": "https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "CFOs expect AI to boost 2027 profits: Grant Thornton",
+   "snippet": "CFOs are adjusting their AI investments to focus on areas that can help generate revenue, including customer-facing AI tools and data modernization, Grant Thornton found.",
+   "published_at": "2026-12-16T19:50:53+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
    "source": "GitHub: anthropics/claude-code",
    "weight": 1.5,
@@ -228,51 +273,6 @@
    "title": "langchain-ai/langgraph langgraph==1.3.4",
    "snippet": "Changes since 1.3.3 * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()` (#10205) * release(checkpoint): ",
    "published_at": "2026-12-16T17:53:02+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/v4.1.29",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline v4.1.29",
-   "snippet": "### Added - Settings has a **Local Models** tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, a",
-   "published_at": "2026-12-16T17:34:38+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.1",
-   "snippet": "Changes since checkpoint==4.4.0 * release(checkpoint): 4.4.1 (#10207) * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)",
-   "published_at": "2026-12-16T17:15:24+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.52",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline Desktop v0.0.52",
-   "snippet": "- Local Models: downloaded models now come first and run from there. Each has a context length slider. You can download any model by name or by pasting a Hugging Face link, and catalog models link to ",
-   "published_at": "2026-12-16T17:10:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-   "snippet": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calcula",
-   "published_at": "2026-12-16T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-   "snippet": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-   "published_at": "2026-12-16T17:00:00+00:00",
    "also_in": []
   }
  ]

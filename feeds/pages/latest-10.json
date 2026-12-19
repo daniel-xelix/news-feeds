@@ -4,6 +4,60 @@
  "pages": 12,
  "items": [
   {
+   "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "HarnessAgent v2 adds durable execution",
+   "snippet": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across p",
+   "published_at": "2026-12-16T07:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette 1.0a49",
+   "snippet": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract ",
+   "published_at": "2026-12-16T05:30:37+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "snippet": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+   "published_at": "2026-12-16T05:10:37+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The DeepMind ethos reshaping London's tech scene",
+   "snippet": "",
+   "published_at": "2026-12-16T05:00:37+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "The corporates that made their first bets on European tech in 2026",
+   "snippet": "",
+   "published_at": "2026-12-16T05:00:29+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sifted.eu/articles/british-business-bank-2026-investments/",
+   "source": "Sifted",
+   "weight": 1.0,
+   "title": "Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor",
+   "snippet": "",
+   "published_at": "2026-12-16T05:00:15+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
    "source": "Vercel blog",
    "weight": 0.9,
@@ -219,60 +273,6 @@
    "title": "OpenAI's Dynamic Weird Machine Programming (9 minute read)",
    "snippet": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI.",
    "published_at": "2026-12-16T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "MCP events are now in beta in Claude Code (2 minute read)",
-   "snippet": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them.",
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (8 minute read)",
-   "snippet": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options.",
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "OpenRouter's Decisions API v1 (7 minute read)",
-   "snippet": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint.",
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "snippet": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I fi",
-   "published_at": "2026-12-15T23:54:07+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "snippet": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for de",
-   "published_at": "2026-12-15T22:58:14+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-agent-sandbox 0.1a0",
-   "snippet": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxi",
-   "published_at": "2026-12-15T22:50:58+00:00",
    "also_in": []
   }
  ]
