@@ -1,8 +1,26 @@
 {
  "set": "latest",
  "page": 10,
- "pages": 13,
+ "pages": 12,
  "items": [
+  {
+   "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Patching the Linux kernel for 99% faster build cache initialization",
+   "snippet": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from th",
+   "published_at": "2026-12-16T03:02:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "weight": 1.0,
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "snippet": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Secur",
+   "published_at": "2026-12-16T03:00:29+00:00",
+   "also_in": []
+  },
   {
    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "source": "OpenAI blog",
@@ -255,24 +273,6 @@
    "title": "datasette-agent-sandbox 0.1a0",
    "snippet": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxi",
    "published_at": "2026-12-15T22:50:58+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-secrets 0.3a1",
-   "snippet": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The",
-   "published_at": "2026-12-15T22:27:05+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "How we make Vercel Flags fast",
-   "snippet": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about",
-   "published_at": "2026-12-15T22:05:00+00:00",
    "also_in": []
   }
  ]
