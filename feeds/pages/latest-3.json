@@ -1,8 +1,62 @@
 {
  "set": "latest",
  "page": 3,
- "pages": 11,
+ "pages": 10,
  "items": [
+  {
+   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
+   "snippet": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
+   "published_at": "2026-12-18T16:09:14+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+   "source": "GitHub: langchain-ai/langgraph",
+   "weight": 1.0,
+   "title": "langchain-ai/langgraph langgraph-prebuilt==1.2.0",
+   "snippet": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#1",
+   "published_at": "2026-12-18T16:06:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+   "snippet": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.",
+   "published_at": "2026-12-18T16:02:20+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How to build great out-of-the-box user experiences with Managed Agents",
+   "snippet": "Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.",
+   "published_at": "2026-12-18T16:02:20+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Managed Agents v0.10: Browser Use and Async Subagents",
+   "snippet": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
+   "published_at": "2026-12-18T16:02:20+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "snippet": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def",
+   "published_at": "2026-12-18T15:33:37+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data",
    "source": "Finextra headlines",
@@ -217,60 +271,6 @@
    "title": "2027 global VAT changes",
    "snippet": "",
    "published_at": "2026-12-18T08:02:57+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/japan/japan-evaluates-consumption-tax-cut/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Japan Consumption Tax food 2-year cut to 1% April 2027",
-   "snippet": "",
-   "published_at": "2026-12-18T08:00:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "How we built Intelligent UI in ChatGPT",
-   "snippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "published_at": "2026-12-18T08:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "snippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "published_at": "2026-12-18T08:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
-   "source": "GitHub: ml-explore/mlx",
-   "weight": 1.0,
-   "title": "ml-explore/mlx v0.33.0",
-   "snippet": "## Highlights - Improved ops fusion in JIT compiler for training (https://github.com/ml-explore/mlx/pull/4953) - Automatic checkpointing in JIT compiler with `MLX_COMPILE_RECOMPUTE=1` (https://github.",
-   "published_at": "2026-12-18T07:28:54+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.vatcalc.com/cuba/cuba-proposes-vat-implementation-2027-to-replace-sales-taxes/",
-   "source": "VATCalc (e-invoicing)",
-   "weight": 1.3,
-   "title": "Cuba proposes VAT implementation 2027 to replace sales taxes",
-   "snippet": "",
-   "published_at": "2026-12-18T07:24:50+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "llm-openai-via-codex 0.1a1",
-   "snippet": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then bil",
-   "published_at": "2026-12-18T07:10:13+00:00",
    "also_in": []
   }
  ]

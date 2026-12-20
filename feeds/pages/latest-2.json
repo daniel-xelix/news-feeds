@@ -1,8 +1,62 @@
 {
  "set": "latest",
  "page": 2,
- "pages": 11,
+ "pages": 10,
  "items": [
+  {
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-open-data-search 0.1a0",
+   "snippet": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "published_at": "2026-12-18T19:54:46+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0",
+   "source": "GitHub: All-Hands-AI/OpenHands",
+   "weight": 1.1,
+   "title": "All-Hands-AI/OpenHands v1.56.0",
+   "snippet": "## 1.56.0 (2026-12-18) ## What's Changed ### Features * feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in https://github.com/OpenHands/OpenHands/pull/20622 * feat: a",
+   "published_at": "2026-12-18T19:49:40+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada",
+   "source": "Finextra headlines",
+   "weight": 1.0,
+   "title": "Bunq wins regulatory green light in Canada",
+   "snippet": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country.",
+   "published_at": "2026-12-18T18:49:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "weight": 0.9,
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "snippet": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "published_at": "2026-12-18T18:32:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53",
+   "source": "GitHub: crewAIInc/crewAI",
+   "weight": 1.0,
+   "title": "crewAIInc/crewAI 1.15.53",
+   "snippet": "## What's Changed ### Features - Add optional `openpyxl` support for CrewAI. - Add optional `pdfplumber` support for CrewAI. - Move `instructor` into the CrewAI `litellm` extra. - Resume conversationa",
+   "published_at": "2026-12-18T18:13:58+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/databricks-unity-ontology/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "snippet": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "published_at": "2026-12-18T17:59:00+00:00",
+   "also_in": []
+  },
   {
    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
    "source": "Simon Willison",
@@ -217,60 +271,6 @@
    "title": "How to build a knowledge factory for AI agents",
    "snippet": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
    "published_at": "2026-12-18T16:10:16+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
-   "snippet": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
-   "published_at": "2026-12-18T16:09:14+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph-prebuilt==1.2.0",
-   "snippet": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#1",
-   "published_at": "2026-12-18T16:06:58+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
-   "snippet": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.",
-   "published_at": "2026-12-18T16:02:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How to build great out-of-the-box user experiences with Managed Agents",
-   "snippet": "Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.",
-   "published_at": "2026-12-18T16:02:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Managed Agents v0.10: Browser Use and Async Subagents",
-   "snippet": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
-   "published_at": "2026-12-18T16:02:20+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "snippet": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def",
-   "published_at": "2026-12-18T15:33:37+00:00",
    "also_in": []
   }
  ]
