@@ -1,8 +1,35 @@
 {
  "set": "latest",
  "page": 2,
- "pages": 10,
+ "pages": 9,
  "items": [
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "source": "GitHub: anthropics/claude-code",
+   "weight": 1.5,
+   "title": "anthropics/claude-code v2.1.353",
+   "snippet": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another",
+   "published_at": "2026-12-18T20:34:55+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+   "source": "GitHub: All-Hands-AI/OpenHands",
+   "weight": 1.1,
+   "title": "All-Hands-AI/OpenHands v1.57.0",
+   "snippet": "## 1.57.0 (2026-12-18) ## What's Changed ### Features * feat(factories): add an Overview page with run totals by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20798 * feat(factories): add",
+   "published_at": "2026-12-18T20:34:48+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-import-from-url 0.1a1",
+   "snippet": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+   "published_at": "2026-12-18T19:58:31+00:00",
+   "also_in": []
+  },
   {
    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
    "source": "Simon Willison",
@@ -244,33 +271,6 @@
    "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
    "snippet": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
    "published_at": "2026-12-18T16:12:24+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Connections: managed credentials and per-caller identity for Managed Agents",
-   "snippet": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity.",
-   "published_at": "2026-12-18T16:11:50+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Managed Agents delivers a better user experience for agents in production",
-   "snippet": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and",
-   "published_at": "2026-12-18T16:11:10+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/knowledge-factory",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How to build a knowledge factory for AI agents",
-   "snippet": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
-   "published_at": "2026-12-18T16:10:16+00:00",
    "also_in": []
   }
  ]
