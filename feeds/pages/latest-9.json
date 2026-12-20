@@ -4,6 +4,15 @@
  "pages": 9,
  "items": [
   {
+   "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Agent Plugins 1.1 brings portable hooks to agents",
+   "snippet": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps",
+   "published_at": "2026-12-16T21:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://github.com/cline/cline/releases/tag/v4.1.30",
    "source": "GitHub: cline/cline",
    "weight": 1.2,
@@ -37,186 +46,6 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "snippet": "",
    "published_at": "2026-12-16T20:03:38+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/cfos-expect-raise-prices-4percent-2027-duke-fed-survey-tariffs-inflation/886093/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "CFOs expect to raise prices by 4% in 2027: Duke-Fed survey",
-   "snippet": "High fuel costs are squeezing margins as CFOs weigh further price increases against uncertain customer demand.",
-   "published_at": "2026-12-16T19:53:49+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "CFOs expect AI to boost 2027 profits: Grant Thornton",
-   "snippet": "CFOs are adjusting their AI investments to focus on areas that can help generate revenue, including customer-facing AI tools and data modernization, Grant Thornton found.",
-   "published_at": "2026-12-16T19:50:53+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-   "source": "GitHub: anthropics/claude-code",
-   "weight": 1.5,
-   "title": "anthropics/claude-code v2.1.350",
-   "snippet": "## What's changed - Bug fixes and reliability improvements",
-   "published_at": "2026-12-16T19:45:09+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0",
-   "source": "GitHub: BerriAI/litellm",
-   "weight": 1.1,
-   "title": "BerriAI/litellm v1.114.0",
-   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
-   "published_at": "2026-12-16T19:32:16+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-   "source": "GitHub: anthropics/claude-code",
-   "weight": 1.5,
-   "title": "anthropics/claude-code v2.1.349",
-   "snippet": "## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claud",
-   "published_at": "2026-12-16T18:15:07+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph==1.3.4",
-   "snippet": "Changes since 1.3.3 * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()` (#10205) * release(checkpoint): ",
-   "published_at": "2026-12-16T17:53:02+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/v4.1.29",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline v4.1.29",
-   "snippet": "### Added - Settings has a **Local Models** tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, a",
-   "published_at": "2026-12-16T17:34:38+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.1",
-   "snippet": "Changes since checkpoint==4.4.0 * release(checkpoint): 4.4.1 (#10207) * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)",
-   "published_at": "2026-12-16T17:15:24+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.52",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline Desktop v0.0.52",
-   "snippet": "- Local Models: downloaded models now come first and run from there. Each has a context length slider. You can download any model by name or by pasting a Hugging Face link, and catalog models link to ",
-   "published_at": "2026-12-16T17:10:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-   "snippet": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calcula",
-   "published_at": "2026-12-16T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-   "snippet": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-   "published_at": "2026-12-16T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/cli-v3.0.77",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline CLI v3.0.77",
-   "snippet": "- New `cline local` command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended model",
-   "published_at": "2026-12-16T16:42:05+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "California Brown Pelican",
-   "snippet": "California Brown Pelican, in Pillar Point Harbor, CA, US <",
-   "published_at": "2026-12-16T16:35:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.3",
-   "source": "GitHub: cline/cline",
-   "weight": 1.2,
-   "title": "cline/cline SDK v0.2.3",
-   "snippet": "- Local model management moved into the SDK. `@cline/core` exports `getLocalModelsStatus`, `LOCAL_RUNTIME_BACKENDS`, `startLocalModelPull` and `cancelLocalModelPull` for Ollama and LM Studio. `@cline/",
-   "published_at": "2026-12-16T16:21:39+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Ramp raises $3bn at $78bn valuation",
-   "snippet": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation.",
-   "published_at": "2026-12-16T16:04:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "Google DeepMind blog",
-   "weight": 1.4,
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "snippet": "",
-   "published_at": "2026-12-16T16:00:35+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-   "snippet": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-   "published_at": "2026-12-16T16:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
-   "source": "Sifted",
-   "weight": 1.0,
-   "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
-   "snippet": "",
-   "published_at": "2026-12-16T15:53:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Google's revamped Gemini agent gets purchasing power",
-   "snippet": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots.",
-   "published_at": "2026-12-16T15:30:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "How shoppers pay for the holidays",
-   "snippet": "While credit card spending remained flat, consumers across all income levels are increasingly turning to BNPL providers, a Bank of America analysis found.",
-   "published_at": "2026-12-16T14:51:26+00:00",
    "also_in": []
   }
  ]

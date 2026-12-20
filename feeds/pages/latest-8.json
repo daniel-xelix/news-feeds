@@ -4,6 +4,15 @@
  "pages": 9,
  "items": [
   {
+   "url": "https://sourcegraph.com/blog/escape2shell-cve-2026-128988-find-php-shell-escaping",
+   "source": "Sourcegraph blog",
+   "weight": 0.9,
+   "title": "Can shell-escaped PHP input run commands? Find CVE-2026-128988 in your code",
+   "snippet": "PHP fixed a critical shell-escaping bypass in its December 2026 releases. Find older runtimes to upgrade and review request data passed to shell commands or mail() and mb_send_mail().",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://sourcegraph.com/blog/nextjs-cve-2025-29927-find-middleware-bypass",
    "source": "Sourcegraph blog",
    "weight": 0.9,
@@ -264,15 +273,6 @@
    "title": "BerriAI/litellm 1.108.32 (LTS)",
    "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
    "published_at": "2026-12-16T21:24:51+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Agent Plugins 1.1 brings portable hooks to agents",
-   "snippet": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps",
-   "published_at": "2026-12-16T21:00:00+00:00",
    "also_in": []
   }
  ]
