@@ -4,273 +4,277 @@
  "pages": 8,
  "items": [
   {
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face blog",
+   "weight": 1.3,
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "snippet": "",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (15 minute read)",
+   "snippet": "An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": [
+    "Hugging Face blog"
+   ]
+  },
+  {
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "SmolSwarm: learning to collaborate through self-distillation (12 minute read)",
+   "snippet": "SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": [
+    "Hugging Face blog"
+   ]
+  },
+  {
+   "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "source": "Apple ML research",
+   "weight": 1.0,
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "snippet": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+   "source": "Together AI blog",
+   "weight": 1.0,
+   "title": "Multi-cluster is where you start, not where you end up",
+   "snippet": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Kling 4.5 Preview now available on AI Gateway",
+   "snippet": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Run Android in Vercel Sandbox",
+   "snippet": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1 , so you don’t need an emulator. The image uses screen-relay to stre",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Seedance 2.6 now available on AI Gateway",
+   "snippet": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stab",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Observability Plus no longer counts cache writes as CDN Requests",
+   "snippet": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events: Image Optimization cache writes no longer count as billable Observability ",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Timelines and audit logs for Vercel Alerts",
+   "snippet": "You can now follow an issue from start to resolution in Vercel Alerts . Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the ale",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Gemini Helium now available on AI Gateway",
+   "snippet": "Gemini Helium from Google is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option for coding agents, parallel subagent tasks, and high-volume automation, a",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "raven-1 now available on AI Gateway for free",
+   "snippet": "r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an ag",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://sourcegraph.com/blog/14-cves-an-hour",
+   "source": "Sourcegraph blog",
+   "weight": 0.9,
+   "title": "14 CVEs an hour, every hour, all year!",
+   "snippet": "Over 118,000 CVEs dropped in 2026. Ben Pepper shows how Deep Search and Agentic Batch Changes take a team from CVE alert to patched PRs across every affected repo.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "The NSPM-19 clock is running on your agency's code",
+   "snippet": "On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to name an Action Officer, 30 days to inventory every in",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "GitLab.com now supports post-quantum SSH keys",
+   "snippet": "GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This art",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "What our EAB heard about scaling agents without losing trust",
+   "snippet": "Your teams and their agents are producing more code than ever, and every change still has to be cloned, built, tested, and merged on the platform underneath. That load keeps climbing. Over the past ye",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://about.gitlab.com/blog/amazon-ergo-on-duo-agent-platform/",
+   "source": "GitLab blog",
+   "weight": 1.0,
+   "title": "Amazon Ergo is now on GitLab Duo Agent Platform",
+   "snippet": "Amazon Ergo is now available as a GitLab-managed model on GitLab Duo Agent Platform. Ergo is a frontier open weight model, built for software engineering and agentic workflows. Open weight models have",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Mistral 5. Nano and Flash (8 minute read)",
+   "snippet": "Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per m",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Inkling Interaction (12 minute read)",
+   "snippet": "Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Neon vs Opus: we measured what benchmarks can't tell you (10 minute read)",
+   "snippet": "Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, re",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "What happens after an agent pull request merges (22 minute read)",
+   "snippet": "Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of a",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Perplexity for Engineering (6 minute read)",
+   "snippet": "Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://research.meta.ai/blog/muse-realtime-voice",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Meta's Muse Realtime Voice (2 minute read)",
+   "snippet": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the backgrou",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133743338071212488",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Grok 1.7T is in RL (1 minute read)",
+   "snippet": "Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.anthropic.com/conjectures",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Claude Conjectures (10 minute read)",
+   "snippet": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still a",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Make an audio model yours: Introducing Signature Models (7 minute read)",
+   "snippet": "Signature models can be trained on distinct styles using music clips or sound effects as reference.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Google prepares Gemini Helium and Antigravity Agents menu (3 minute read)",
+   "snippet": "Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81 (3 minute read)",
+   "snippet": "Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis.",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://claude.com/resources/articles/talk-instead-of-type",
    "source": "TLDR AI",
    "weight": 1.5,
    "title": "Claude Brings Voice to More Apps and Languages (3 minute read)",
    "snippet": "Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website.",
    "published_at": "2026-12-18T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://hermesagent.com/mobile",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud (2 minute read)",
-   "snippet": "Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate.",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://tomtunguz.com/half-of-software-gained-no-value-in-2026/",
-   "source": "Tomasz Tunguz",
-   "weight": 1.0,
-   "title": "A Violent Rotation Beneath the Surface",
-   "snippet": "Half of public software companies gained no value in 2026, but that flat median hides a violent rotation from semiconductors & application software into hyperscalers & security.",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://stripe.com/blog/introducing-stripe-vault",
-   "source": "Stripe blog",
-   "weight": 1.0,
-   "title": "Store and protect payment credentials with Stripe Vault",
-   "snippet": "Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or agent",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-openai==1.8.11",
-   "snippet": "Changes since langchain-openai==1.8.10 release(openai): 1.8.11 (#42522) feat(openai): stream Responses API custom tool call input deltas (#42388) feat(openai): support persistent reasoning output item",
-   "published_at": "2026-12-17T23:52:08+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "UK mountains in the Grand Canyon",
-   "snippet": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wal",
-   "published_at": "2026-12-17T22:32:19+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-   "source": "GitHub: ollama/ollama",
-   "weight": 1.0,
-   "title": "ollama/ollama v0.40.24",
-   "snippet": "## MolmoWeb2 Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on webs",
-   "published_at": "2026-12-17T22:05:01+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Vercel Cron Jobs will migrate to Schedules",
-   "snippet": "Vercel Cron Jobs are becoming Schedules . With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own r",
-   "published_at": "2026-12-17T21:50:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/lutnick-shifts-blame-failure-limit-nvidia-ai-chip-exports-china-trump/886250/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China",
-   "snippet": "The failure to prevent China from obtaining Nvidia chips “has put our national defense in a quagmire pit,” Senate Banking Committee Chair Tim Scott told Commerce Secretary Howard Lutnick.",
-   "published_at": "2026-12-17T21:26:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/lennar-cfo-says-adjustable-rate-mortgages-dinged-earnings/886248/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Lennar CFO says adjustable rate mortgages dinged earnings",
-   "snippet": "The Miami-based homebuilder offered more adjusted rate mortgages to help keep homes within reach of customers as interest rates continued to rise.",
-   "published_at": "2026-12-17T21:20:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-   "snippet": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demo",
-   "published_at": "2026-12-17T21:14:21+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/ai-drove-35-megadeal-volume-2026-mergersandacquisitions/886241/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "AI drove 35% of megadeal volume in 2026",
-   "snippet": "Investment in the technology is thriving even as overall transaction volume remains more subdued, PwC analysts said.",
-   "published_at": "2026-12-17T21:02:49+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-   "source": "Elad Gil",
-   "weight": 0.9,
-   "title": "AI 10X in 2027",
-   "snippet": "So much is happening. Some random musings, many probably wrong",
-   "published_at": "2026-12-17T20:26:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/112004/citi-commercial-bank-rolls-out-digital-standby-letters-of-credit-on-citidirect",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Citi Commercial Bank rolls out digital standby letters of credit on CitiDirect",
-   "snippet": "Citi Commercial Bank and Citi Services today announced the expansion of its digital trade finance capabilities on CitiDirect Commercial Banking, making digital Standby Letters of Credit (SBLCs) availa",
-   "published_at": "2026-12-17T20:20:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Workflow SDK now supports unlimited events per run",
-   "snippet": "Workflow SDK runs can now opt into the QuickJS runtime , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, ",
-   "published_at": "2026-12-17T20:12:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/catena-names-first-cfo-after-raising-30m/886225/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Catena names first CFO after raising $30M",
-   "snippet": "Catena named crypto industry alum Betsabe Botaitis as its first CFO as it pursues a banking charter to create a regulated, “AI native” financial institution.",
-   "published_at": "2026-12-17T19:48:55+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face blog",
-   "weight": 1.3,
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "snippet": "",
-   "published_at": "2026-12-17T19:24:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-   "source": "GitHub: anthropics/claude-code",
-   "weight": 1.5,
-   "title": "anthropics/claude-code v2.1.352",
-   "snippet": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull",
-   "published_at": "2026-12-17T18:35:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/quote-of-the-week-oracles-cfo/886202/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Quote of the week: Oracle CFO",
-   "snippet": "Oracle CFO Hilary Maxson said capital expenditures jumped in the Austin-based company’s fiscal Q2 as it completed a massive Texas data center.",
-   "published_at": "2026-12-17T18:29:32+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
-   "source": "The Pragmatic Engineer (Gergely Orosz)",
-   "weight": 1.2,
-   "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
-   "snippet": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
-   "published_at": "2026-12-17T18:23:06+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "US Bank completes first stablecoin-enabled fund subscription",
-   "snippet": "US Bank today announced it has completed its first live stablecoin-enabled fund subscription for an institutional investor. The transaction demonstrates a new way for investors to use digital assets t",
-   "published_at": "2026-12-17T18:22:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.finextra.com/newsarticle/48915/airwallex-chooses-manchester-for-uk-regional-hub",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "Airwallex chooses Manchester for UK regional hub",
-   "snippet": "Unicorn business payments outfit Airwallex has picked Manchester as its first UK regional hub, building on its London-based Emea headquarters.",
-   "published_at": "2026-12-17T18:09:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-   "snippet": "Domain-specific workflows need decisions that reflect their own categories and criteria. F",
-   "published_at": "2026-12-17T18:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face blog",
-   "weight": 1.3,
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "snippet": "",
-   "published_at": "2026-12-17T17:52:43+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Flexible Floating Point Precision and Analysis in CCCL",
-   "snippet": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, nati",
-   "published_at": "2026-12-17T17:39:15+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/global-post-election-report",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "Global post-election report",
-   "snippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-   "snippet": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goa",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Audited ZDR is now live on AI Gateway",
-   "snippet": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/coinflow-raises-42m-for-expansion/886178/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "Coinflow raises $42M for expansion",
-   "snippet": "With more capital in its coffers from an equity funding round, the company is planning international expansion.",
-   "published_at": "2026-12-17T16:18:58+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-   "source": "NVIDIA developer blog",
-   "weight": 1.0,
-   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-   "snippet": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
-   "published_at": "2026-12-17T16:00:00+00:00",
    "also_in": []
   }
  ]
