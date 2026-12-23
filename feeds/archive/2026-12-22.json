@@ -2,6 +2,56 @@
  "date": "2026-12-22",
  "items": [
   {
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-export-database 0.3a3",
+   "snippet": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "published_at": "2026-12-22T23:57:20+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "llm-anthropic 0.32",
+   "snippet": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , <a href=\"https://simonwillis",
+   "published_at": "2026-12-22T23:53:09+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "asgi-gzip 0.4",
+   "snippet": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent imple",
+   "published_at": "2026-12-22T23:49:26+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "How to Build a Company Coding Agent with LangSmith",
+   "snippet": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+   "published_at": "2026-12-22T22:56:20+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
+   "source": "Payments Dive",
+   "weight": 1.1,
+   "title": "BofA sharpens scam-fighting strategy",
+   "snippet": "“What we’ve learned is that we have to keep reminding clients to take advantage of the tools that are available” as scam tactics become more sophisticated, said Jenn Ehresman, BofA’s head of consumer client protection.",
+   "published_at": "2026-12-22T22:29:00+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
    "source": "Vercel blog",
    "weight": 0.9,
@@ -9,6 +59,26 @@
    "snippet": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or",
    "published_at": "2026-12-22T22:00:00+00:00",
    "first_seen": "2026-12-22T21:25:26+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.115.0",
+   "snippet": "## Verify Docker Image Signature ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.115.0 ``` ## What's Changed * feat(cost-map): add Fal Happy Wan text-to-video and image-to-video rows by @devin-ai-integration[bo",
+   "published_at": "2026-12-22T21:49:52+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.cfodive.com/news/consumer-confidence-slumps-stock-market-setback-conference-board-fed/886647/",
+   "source": "CFO Dive",
+   "weight": 1.3,
+   "title": "Consumer confidence slumps amid stock market setback: Conference Board",
+   "snippet": "“The fall in confidence was led by weaker perceptions of present and future labor market conditions as well as softer appraisals of business conditions,” the Conference Board said.",
+   "published_at": "2026-12-22T20:56:55+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
    "also_in": []
   },
   {
@@ -109,6 +179,16 @@
    "snippet": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct.",
    "published_at": "2026-12-22T17:16:00+00:00",
    "first_seen": "2026-12-22T21:25:26+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Batch processing now available in beta on AI Gateway",
+   "snippet": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI",
+   "published_at": "2026-12-22T17:00:00+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
    "also_in": []
   },
   {

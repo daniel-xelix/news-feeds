@@ -482,6 +482,16 @@
    "also_in": []
   },
   {
+   "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Sandbox deletion now waits for shutdown",
+   "snippet": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time could fail with 409 drive_attached . <",
+   "published_at": "2026-12-11T11:51:16+00:00",
+   "first_seen": "2026-12-23T02:14:06+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
    "source": "SAP News Center",
    "weight": 1.0,
