@@ -2,6 +2,16 @@
  "date": "2026-12-22",
  "items": [
   {
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "snippet": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million fligh",
+   "published_at": "2026-12-22T23:58:27+00:00",
+   "first_seen": "2026-12-23T11:24:21+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
    "source": "Simon Willison",
    "weight": 1.5,
@@ -419,6 +429,16 @@
    "snippet": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
    "published_at": "2026-12-22T11:55:00+00:00",
    "first_seen": "2026-12-22T15:49:27+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Sandbox deletion now waits for shutdown",
+   "snippet": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time could fail with 409 drive_attached . <",
+   "published_at": "2026-12-22T11:51:00+00:00",
+   "first_seen": "2026-12-23T11:24:21+00:00",
    "also_in": []
   },
   {
