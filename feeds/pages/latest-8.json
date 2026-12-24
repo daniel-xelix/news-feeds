@@ -4,6 +4,105 @@
  "pages": 9,
  "items": [
   {
+   "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "snippet": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like",
+   "published_at": "2026-12-21T04:55:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "snippet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI blog",
+   "weight": 1.4,
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "snippet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+   "source": "Together AI blog",
+   "weight": 1.0,
+   "title": "Together AI adds native SkyPilot support for GPU Clusters",
+   "snippet": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.together.ai/blog/zero-data-retention",
+   "source": "Together AI blog",
+   "weight": 1.0,
+   "title": "How we manage the lifecycle of ZDR prompts",
+   "snippet": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Schedules now supports the Container Runtime",
+   "snippet": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.js",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "GPT-Live 1.2 now available on AI Gateway",
+   "snippet": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared wit",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Chat SDK now supports OpenTelemetry",
+   "snippet": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, handlers, locks, deduplica",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "SubQ Savant 1.5 now available on AI Gateway",
+   "snippet": "SubQ Savant 1.5 from Subquadratic is now available on AI Gateway . It is a long-context reasoning model for agentic coding and large-scale reasoning work, with a 4M-token context window. Savant 1.5 ke",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Deepgram now available on AI Gateway",
+   "snippet": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+   "snippet": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with <a href=\"https://vercel.com/docs/ai-gateway/models-a",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
    "source": "Vercel blog",
    "weight": 0.9,
@@ -172,105 +271,6 @@
    "title": "Security Saves SaaS?",
    "snippet": "Security in the age of AI is more expensive than in the past : can businesses afford it, & could it drive applications to resurge in 2027?",
    "published_at": "2026-12-21T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "snippet": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that wor",
-   "published_at": "2026-12-20T22:50:17+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Building a CLI for coding agents",
-   "snippet": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How we built raven-1 to evaluate million-token agent trajectories",
-   "snippet": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "raven-1: a model for evaluating agent trajectories",
-   "snippet": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "",
-   "snippet": "",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/knowledge-factory",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How to build a knowledge factory for AI agents",
-   "snippet": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/langsmith-tool-gateway",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-   "snippet": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "How our GTM Agent builds consistent, high-quality sales artifacts",
-   "snippet": "Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/agents-are-going-async",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Agents Are Going Async",
-   "snippet": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
-   "snippet": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
-   "published_at": "2026-12-20T21:47:18+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "New context engineering challenges in late 2026",
-   "snippet": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.",
-   "published_at": "2026-12-20T21:47:18+00:00",
    "also_in": []
   }
  ]
