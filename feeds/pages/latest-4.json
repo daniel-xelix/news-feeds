@@ -1,8 +1,44 @@
 {
  "set": "latest",
  "page": 4,
- "pages": 9,
+ "pages": 7,
  "items": [
+  {
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Laptop-sized open models match frontier 11 months later (2 minute read)",
+   "snippet": "Open models that fit on a 48GB MacBook Pro catch up with leading AI systems in about 11 months on average. They come closest in coding and science reasoning and lag furthest on recalling facts.",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "A Language Model Built by Hand (14 minute read)",
+   "snippet": "A team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model by hand in 73 hours, with no training. The model predicts Wikipedia text better than common compression pr",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.primeintellect.ai/pretraining",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "INTELLECT-5-mini: Automating Pretraining Research (12 minute read)",
+   "snippet": "INTELLECT-5-mini is an 87-billion-parameter language model that Prime Intellect trained from scratch in five and a half days. AI agents ran many of the experiments, and one kept the training cluster r",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "How we got Gemini back to the frontier (6 minute read)",
+   "snippet": "Google has been shipping new models at a fast clip since October. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
    "source": "TLDR AI",
@@ -143,7 +179,7 @@
    "source": "GitHub: BerriAI/litellm",
    "weight": 1.1,
    "title": "BerriAI/litellm v1.115.0",
-   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "snippet": "> [!WARNING] > **Known issue: the Admin UI returns a 404 on `pip install`.** Docker is not affected, and the API still works > > Fixed in [1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.1",
    "published_at": "2026-12-22T21:49:52+00:00",
    "also_in": []
   },
@@ -235,42 +271,6 @@
    "title": "🔮🔒 Six things to do before the next cyberattack",
    "snippet": "A Christmas checklist to get your household ready for disruption",
    "published_at": "2026-12-22T16:40:34+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Web Analytics custom events now support up to 64 properties",
-   "snippet": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are ",
-   "published_at": "2026-12-22T16:26:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-anthropic==1.9.3",
-   "snippet": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 (#42594) fix(anthropic,langchain): parse structured output from the last text block (#42593) feat(anthropic): support Claude Opus 5.6",
-   "published_at": "2026-12-22T16:07:02+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
-   "source": "SaaStr (Jason Lemkin)",
-   "weight": 0.9,
-   "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake’s Comeback, and Why the Best B2B Agent We Used Is One We Built",
-   "snippet": "Plus: Ashton Kutcher as VC of the year, Apple beating Nvidia in the year of AI, and the apology we owe Alexandr Wang For the last show of the year, Harry skipped the news and ran an awards ceremony: b",
-   "published_at": "2026-12-22T15:35:27+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
-   "source": "The Pragmatic Engineer (Gergely Orosz)",
-   "weight": 1.2,
-   "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
-   "snippet": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
-   "published_at": "2026-12-22T15:35:03+00:00",
    "also_in": []
   }
  ]
