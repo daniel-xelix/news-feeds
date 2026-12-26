@@ -4,6 +4,62 @@
  "pages": 5,
  "items": [
   {
+   "url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "Vercel Daemons now run in custom environments",
+   "snippet": "Vercel Daemons can now run in custom environments , letting you run the same background workloads in staging or QA as in you do in production. In a custom environment, daemons follow the newest ready ",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Vercel AI Gateway adds batch processing in beta (2 minute read)",
+   "snippet": "AI Gateway now handles batch processing in beta for asynchronous text jobs such as evaluations, classification, and bulk extraction.",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": [
+    "Vercel blog"
+   ]
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)",
+   "snippet": "Anthropic embedded two METR researchers between October 8 and December 11 to assess whether internal agents could get away with serious harm without being stopped by security and oversight measures. T",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp%3Butm_source=tldrai",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips (9 minute read)",
+   "snippet": "US export controls are forcing Chinese companies to adapt by doing more with less. The country's edge is in making technology run leaner and work harder. Chinese developers are redesigning models and ",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Laptop-sized open models match frontier 11 months later (2 minute read)",
+   "snippet": "Open models that fit on a 48GB MacBook Pro catch up with leading AI systems in about 11 months on average. They come closest in coding and science reasoning and lag furthest on recalling facts.",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "A Language Model Built by Hand (14 minute read)",
+   "snippet": "A team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model by hand in 73 hours, with no training. The model predicts Wikipedia text better than common compression pr",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://www.primeintellect.ai/pretraining",
    "source": "TLDR AI",
    "weight": 1.5,
@@ -127,78 +183,6 @@
    "title": "asgi-gzip 0.4",
    "snippet": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's m",
    "published_at": "2026-12-22T23:49:26+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
-   "source": "Payments Dive",
-   "weight": 1.1,
-   "title": "BofA sharpens scam-fighting strategy",
-   "snippet": "“What we’ve learned is that we have to keep reminding clients to take advantage of the tools that are available” as scam tactics become more sophisticated, said Jenn Ehresman, BofA’s head of consumer ",
-   "published_at": "2026-12-22T22:29:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Updates to Vercel Agent Investigations in Observability Plus",
-   "snippet": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new ",
-   "published_at": "2026-12-22T22:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-   "source": "LangChain blog",
-   "weight": 1.0,
-   "title": "Patterns for building persistent agents",
-   "snippet": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
-   "published_at": "2026-12-22T21:56:16+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
-   "source": "GitHub: BerriAI/litellm",
-   "weight": 1.1,
-   "title": "BerriAI/litellm v1.115.0",
-   "snippet": "> [!WARNING] > **Known issue: the Admin UI returns a 404 on `pip install`.** Docker is not affected, and the API still works > > Fixed in [1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.1",
-   "published_at": "2026-12-22T21:49:52+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/consumer-confidence-slumps-stock-market-setback-conference-board-fed/886647/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Consumer confidence slumps amid stock market setback: Conference Board",
-   "snippet": "“The fall in confidence was led by weaker perceptions of present and future labor market conditions as well as softer appraisals of business conditions,” the Conference Board said.",
-   "published_at": "2026-12-22T20:56:55+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.cfodive.com/news/regis-corp-seeks-cfo-successor-amid-strategic-pivot-shareholder/886615/",
-   "source": "CFO Dive",
-   "weight": 1.3,
-   "title": "Supercuts owner Regis seeks new CFO as it ‘mitigates’ salon closures",
-   "snippet": "The salon operator aims to find a new CFO as it fends off shareholder calls for a refreshed board and focuses on refinancing its debt in the new year.",
-   "published_at": "2026-12-22T19:24:17+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "source": "OpenAI blog",
-   "weight": 1.4,
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "snippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "published_at": "2026-12-22T19:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
-   "source": "GitHub: langchain-ai/langgraph",
-   "weight": 1.0,
-   "title": "langchain-ai/langgraph langgraph==1.3.6",
-   "snippet": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages ",
-   "published_at": "2026-12-22T18:54:43+00:00",
    "also_in": []
   }
  ]
