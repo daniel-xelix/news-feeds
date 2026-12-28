@@ -4,21 +4,185 @@
  "pages": 3,
  "items": [
   {
-   "url": "https://vercel.com/blog/nitro-v3-on-vercel",
-   "source": "Vercel blog",
-   "weight": 0.9,
-   "title": "Nitro v3 on Vercel",
-   "snippet": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core ",
-   "published_at": "2026-12-24T07:00:00+00:00",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "source": "GitHub: vllm-project/vllm",
+   "weight": 1.0,
+   "title": "vllm-project/vllm v0.36.0",
+   "snippet": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 a",
+   "published_at": "2026-12-25T10:21:27+00:00",
    "also_in": []
   },
   {
-   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "datasette-sparklines 0.1",
+   "snippet": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: <a href=\"https://",
+   "published_at": "2026-12-25T08:57:27+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.115.1",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "published_at": "2026-12-25T02:10:08+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.3",
+   "source": "GitHub: BerriAI/litellm",
+   "weight": 1.1,
+   "title": "BerriAI/litellm v1.114.3",
+   "snippet": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://toke",
+   "published_at": "2026-12-25T01:55:02+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
    "source": "Vercel blog",
    "weight": 0.9,
-   "title": "Building vgpu, a WebGPU library designed by and for agents",
-   "snippet": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find",
-   "published_at": "2026-12-24T07:00:00+00:00",
+   "title": "Kimi K3.2 Flash now available on AI Gateway",
+   "snippet": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Pangram 4.2 (12 minute read)",
+   "snippet": "Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accura",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
+   "snippet": "Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-proj",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Sandboxes Are the New Permission Model (10 minute read)",
+   "snippet": "Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to comm",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Tencent's Hy4.1 flash (GitHub Repo)",
+   "snippet": "Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the ",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Bitter Lesson-proof primitives for building trustworthy agents (30 minute read)",
+   "snippet": "The Bitter Lesson, that the work put into building AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipul",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Please be careful with the band-aids (11 minute read)",
+   "snippet": "Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penal",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Surprising Agent Behavior in OpenAI's EIM-1 (121 minute read)",
+   "snippet": "Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an e",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "How current models misbehave (29 minute read)",
+   "snippet": "Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports.",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": [
+    "LangChain blog"
+   ]
+  },
+  {
+   "url": "https://benenewton.com/blog/call-mcp-server-from-server-code",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "I Never Thought to Call an MCP Server From My Own Code (7 minute read)",
+   "snippet": "MCP servers aren't just for agents.",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB (13 minute read)",
+   "snippet": "Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air.",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "DeepRSI v1.1: Evaluating Agents on ML Research Problems (3 minute read)",
+   "snippet": "DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems.",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "A requiem for cryptography research (10 minute read)",
+   "snippet": "Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months.",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "source": "Simon Willison",
+   "weight": 1.5,
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "snippet": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+   "published_at": "2026-12-24T22:58:15+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/greptile/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "snippet": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube",
+   "published_at": "2026-12-24T19:22:22+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+   "source": "Vercel blog",
+   "weight": 0.9,
+   "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+   "snippet": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image inp",
+   "published_at": "2026-12-24T19:00:00+00:00",
    "also_in": []
   }
  ]
