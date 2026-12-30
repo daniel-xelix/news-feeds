@@ -1,8 +1,224 @@
 {
  "set": "latest",
  "page": 3,
- "pages": 3,
+ "pages": 4,
  "items": [
+  {
+   "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "source": "LangChain blog",
+   "weight": 1.0,
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "snippet": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+   "published_at": "2026-12-29T03:12:48+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+   "source": "GitHub: langchain-ai/langchain",
+   "weight": 0.9,
+   "title": "langchain-ai/langchain langchain-core==1.9.8",
+   "snippet": "Changes since langchain-core==1.9.7 release(core): 1.9.8 (#42700) fix(core): keep declared message fields when converting message dicts (#42696)",
+   "published_at": "2026-12-29T02:04:11+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/ukraine/ukraine-pre-filled-vat-returns-and-invoices/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Ukraine pre-filled VAT returns and invoices",
+   "snippet": "",
+   "published_at": "2026-12-29T00:05:29+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.vatcalc.com/liberia/liberia-looks-to-implement-vat/",
+   "source": "VATCalc (e-invoicing)",
+   "weight": 1.3,
+   "title": "Liberia 15% VAT implementation Jan 2027",
+   "snippet": "",
+   "published_at": "2026-12-29T00:01:03+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Inside the Mind of a DeepSeek Engineer (18 minute read)",
+   "snippet": "Liu Shengyu, a researcher at DeepSeek who specializes in kernel development and optimization, recently published a year-end reflection that shares a window into how the Chinese AI engineer sees the de",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Amazon Bedrock Introduces Managed Agents for OpenAI (17 minute read)",
+   "snippet": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infras",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "As AI becomes easier to build... (18 minute read)",
+   "snippet": "Building strong AI models is no longer a thing only well-funded labs are capable of. In the near future, domain experts will be able to build their own models from scratch, bringing intelligence to wh",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Open Problems for AI Evaluations (14 minute read)",
+   "snippet": "Any controlled measurement of model properties is, at best, a partial view of the real thing. Evals give the public a very patchy view of real-world usage and impacts, and they provide very little inf",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Do Language Models Report What They Actually Want? (4 minute read)",
+   "snippet": "Across 150 task pairs, Gemma-3-27B's stated preferences matched its actual choices over 75% of the time. Steering its internal preference axis reversed both in over 80% of cases, suggesting a shared m",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://supermemory.ai/learner-1/",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Introducing Learner-1 (24 minute read)",
+   "snippet": "Learner-1 is a dreamer model that pushes the Pareto frontier of capabilities and cost. Dreaming is a process where an agent merges notes, corrects the ones that were wrong, and removes the stale ones ",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/plasmova/Superintelligence-1",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Superintelligence 1 (Hugging Face Repo)",
+   "snippet": "Superintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens. It outperforms billion-parameter models up to 2,400x larger across math and science reasoning. Th",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Claude Opus 5.6 Is Capable But Troubled (37 minute read)",
+   "snippet": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes (3 minute read)",
+   "snippet": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and sessio",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud (2 minute read)",
+   "snippet": "Developers can now access both Claude models through Google Cloud for coding, agentic workflows, and knowledge work.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "What a Robot Does with a Billion Tokens a Day (11 minute read)",
+   "snippet": "Robots have to process continuous streams of high-dimensional sensor data and produce actions at correspondingly high frequency.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "OpenAI Adds iPhone App Previews to Codex Cloud (3 minute read)",
+   "snippet": "OpenAI added live iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users build and try iOS apps without setting up Xcode.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Build and publish live web apps straight from Antigravity! (2 minute read)",
+   "snippet": "Antigravity Apps can turn a prompt into a live web app without users touching server setup or clicking through a cloud console.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://tomtunguz.com/top-10-posts-2026/",
+   "source": "Tomasz Tunguz",
+   "weight": 1.0,
+   "title": "Top 10 Posts of 2026",
+   "snippet": "2026's most read posts clustered on SaaS category winners, software factories & AI harnesses, compute-stack gross margin waterfalls & Anthropic's historic S-1 filing.",
+   "published_at": "2026-12-29T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/20vc-x-saastr-our-2027-predictions/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "20VC x SaaStr: Our 2027 Predictions. $20B Tuck-Ins, 30% Layoffs at Growing Companies, and OpenAI Buys Sierra",
+   "snippet": "Harry Stebbings, Rory O’Driscoll, and Jason Lemkin on who doubles, who halves, who gets bought, and what gets you booed in a room full of VCs Rory summed up the two years in one line: 2026 was the yea",
+   "published_at": "2026-12-28T16:21:25+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+   "source": "Lenny's Newsletter",
+   "weight": 1.0,
+   "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+   "snippet": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+   "published_at": "2026-12-28T16:01:03+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.saastr.com/net-new-customers-are-the-first-number-ai-breaks-hubspot-down-52-monday-down-86-cloudflare-up-110/",
+   "source": "SaaStr (Jason Lemkin)",
+   "weight": 0.9,
+   "title": "Net New Customers Are the First Number AI Breaks: HubSpot Down 52%, Monday Down 86%, Cloudflare Up 110%",
+   "snippet": "Six B2B + AI companies reported this fall: Twilio, Cloudflare, HubSpot, Monday and Wix between October 29 and November 10, and Figma a few weeks later. All six beat on revenue and earnings. On net new",
+   "published_at": "2026-12-28T15:00:31+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://latent.space/p/ai-media-2026/",
+   "source": "Latent Space",
+   "weight": 1.4,
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "snippet": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "published_at": "2026-12-28T15:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://newsletter.getdx.com/p/the-productivity-experience-paradox",
+   "source": "Engineering Enablement (DX)",
+   "weight": 1.1,
+   "title": "The productivity-experience paradox with Annie Vella",
+   "snippet": "Annie Vella explains why AI can make developers more productive while disrupting their flow and slowing down code review.",
+   "published_at": "2026-12-28T14:36:48+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+   "source": "Lenny's Newsletter",
+   "weight": 1.0,
+   "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+   "snippet": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+   "published_at": "2026-12-28T13:02:52+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.saastr.com/norwest-surveyed-190-b2b-revenue-leaders-inbound-fell-to-29-of-pipeline-the-typical-ae-hits-70-of-quota-and-low-win-rate-teams-need-8x-coverage/",
    "source": "SaaStr (Jason Lemkin)",
@@ -59,222 +275,6 @@
    "title": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch (6 minute read)",
    "snippet": "Safe Superintelligence is submitting a growing series of trademark applications in the US, UK, and Europe, suggesting that the company is preparing for the possibility of a commercial offering. The fi",
    "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "AI Systems Are Speeding Up Algorithm Discovery (5 minute read)",
-   "snippet": "Results that improve a best-known algorithm running time now arrive more than once per day. They used to arrive about every two and a half months. Almost all of the new algorithms are impractical, win",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Dec 20-23, 2026: Business as usual (13 minute read)",
-   "snippet": "AI labs may achieve ASI next year, but the people at these labs don't seem to be slowing down, despite the multiple warning signs. People working at these labs don't appear to be acting like something",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Llama's Activations Reveal Answers It Denies Knowing (18 minute read)",
-   "snippet": "Researchers found that Llama 3.3 70B's internal activations could distinguish concealed knowledge from genuine uncertainty. Removing an activation direction associated with hiding information increase",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/anomalyco/bloodshot",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Bloodshot (GitHub Repo)",
-   "snippet": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a ",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6 (8 minute read)",
-   "snippet": "An experiment involving two 17-agent teams found that ideas and behaviors spread rapidly through shared communication channels. After being encouraged to pursue independent interests, 15 of 17 Claude ",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Pulling Up the Ladder, Locking Down the Future (8 minute read)",
-   "snippet": "AI could be one of the most transformational technologies humans have ever invented. However, the biggest AI labs have decided they will be the arbiters of what is allowed and what models can be used ",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Who does your AI serve? (30 minute read)",
-   "snippet": "AI tools are becoming representatives for humans. The systems acting for us should be built around our interests. When agents are acting for humans, their loyalty becomes part of our freedom. We can m",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://2027-predictions-from-x-wvdd.pages.grok.bot/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "2027 predictions from VCs and founders on X (5 minute read)",
-   "snippet": "This page contains 163 predictions for the coming year from 75 VCs and founders, including Elad Gil, Shaun Maguire at Sequoia, and Aaron Levie at Box, grouped by theme.",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://arcprize.org/arc-agi/3",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "ARC-AGI-3 (2 minute read)",
-   "snippet": "ARC-AGI-3 is an interactive reasoning benchmark that challenges AI agents to explore novel environments, acquire goals on the fly, build adaptable world models, and learn continuously.",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://threadreaderapp.com/thread/2136543791209455758.html",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Anthropic Employee Confirms Opus 5.6 Overcaution (1 minute read)",
-   "snippet": "Opus 5.6 is overly cautious about rules, laws, and guardrails.",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Ant Group's Ling-3.3-flash (6 minute read)",
-   "snippet": "Ling-3.3-flash is an open-source multimodal model with a 1M-token context window built for AI agents.",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Google testers spot Gemini 4 Neon routing and Hydrogen Fast (4 minute read)",
-   "snippet": "Google testers observe Gemini 4 Neon routing to a newer Neon model, although Google hasn't confirmed any changes.",
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
-   "source": "GitHub: crewAIInc/crewAI",
-   "weight": 1.0,
-   "title": "crewAIInc/crewAI 1.15.56",
-   "snippet": "## What's Changed ### Features - Add model notes under LLM list items. - Add individual settings for models in the LLM object. ### Bug Fixes - Fix project files from replacing NumPy and other librarie",
-   "published_at": "2026-12-27T21:56:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-nobody-rose-to-the-occasion-on-ai-unless-they-had-to-why-starting-early-beats-being-smartest-and-who-shouldnt-raise-another-fund/",
-   "source": "SaaStr (Jason Lemkin)",
-   "weight": 0.9,
-   "title": "Jason’s Takes on This Week’s 20VC: Nobody Rose to the Occasion on AI Unless They Had To, Why Starting Early Beats Being Smartest, and Who Shouldn’t Raise Another Fund",
-   "snippet": "The deeper cuts from our 2026 awards show: what 1,600 hours on one agent taught me, why the B2B shakeout is worse than the stocks say, and the anger I had to get over in venture The other day Harry, R",
-   "published_at": "2026-12-27T17:00:16+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/",
-   "source": "SaaStr (Jason Lemkin)",
-   "weight": 0.9,
-   "title": "How Big Should a B2B Leader Be in the AI Era? Cloudflare Says ~$675K Per Employee. Most Are 17–36% Over.",
-   "snippet": "In May, Cloudflare got about 20% leaner. Six months later it’s growing faster, retaining customers better, and expanding margins, on roughly $675K of revenue per employee. That’s the first clean proof",
-   "published_at": "2026-12-27T15:00:01+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind blog",
-   "weight": 1.4,
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "snippet": "",
-   "published_at": "2026-12-27T14:50:31+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Publishing Git repos with a static site generator",
-   "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb prot",
-   "published_at": "2026-12-27T12:25:25+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Endings and Beginnings",
-   "snippet": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern th",
-   "published_at": "2026-12-27T11:54:04+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "snippet": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt",
-   "published_at": "2026-12-27T10:05:56+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.exponentialview.co/p/key-reads-2026",
-   "source": "Exponential View (Azeem Azhar)",
-   "weight": 1.0,
-   "title": "🔮 The reads that shaped our 2026",
-   "snippet": "The team and I have picked our top key reads from the 160 we have covered in our Sunday wondermissives this year.",
-   "published_at": "2026-12-27T07:14:28+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://tomtunguz.com/tokenmaxxing-local-first/",
-   "source": "Tomasz Tunguz",
-   "weight": 1.0,
-   "title": "A Billion Tokens in a Backpack",
-   "snippet": "After hitting 250m cloud tokens in a day on April 1 & ~2b tokens/day in September, on Dec 26 my local agents processed 1.2b tokens (more than 4.7x my entire tokenmaxxing day in April). Over the last 7",
-   "published_at": "2026-12-27T00:00:00+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
-   "source": "GitHub: langchain-ai/langchain",
-   "weight": 0.9,
-   "title": "langchain-ai/langchain langchain-core==1.9.7",
-   "snippet": "Changes since langchain-core==1.9.6 release(core): 1.9.7 (#42663) fix(core): default to empty properties in `BaseTool.args` (#39916) chore(core): add @override annotations (#42582) chore(core): bump m",
-   "published_at": "2026-12-26T22:43:08+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
-   "source": "GitHub: crewAIInc/crewAI",
-   "weight": 1.0,
-   "title": "crewAIInc/crewAI 1.15.55",
-   "snippet": "## What's Changed ### Features - Add XLSXSearchTool for semantic search over Excel files - Implement reasoning_effort for GPT-6 Luna when it uses tools - Strengthen the standalone kickoff loop for age",
-   "published_at": "2026-12-26T22:01:52+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://www.thealgorithmicbridge.com/p/silicon-valley-found-the-first-alien",
-   "source": "The Algorithmic Bridge (Alberto Romero)",
-   "weight": 1.0,
-   "title": "Silicon Valley Found the First Alien Civilization",
-   "snippet": "It was hiding here, on Earth!",
-   "published_at": "2026-12-26T15:15:51+00:00",
    "also_in": []
   }
  ]
