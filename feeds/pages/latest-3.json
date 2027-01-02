@@ -1,8 +1,35 @@
 {
  "set": "latest",
  "page": 3,
- "pages": 5,
+ "pages": 4,
  "items": [
+  {
+   "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Heuristic Learning as LLM Evaluation (6 minute read)",
+   "snippet": "Heuristic learning is a loop where a model writes a program, runs it, reads the result, and revises it. This post turns the loop into an evaluation. The tasks, loop, and budget are fixed, and only the",
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Xiaomi's Robots Fold 3,294 Boxes (2 minute read)",
+   "snippet": "Xiaomi reports that robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run. The same model followed natural language instructions for more than 200 tasks in unfamiliar ",
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "also_in": []
+  },
+  {
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "source": "TLDR AI",
+   "weight": 1.5,
+   "title": "Ant's LLaDA Drafts Tokens in Parallel (6 minute read)",
+   "snippet": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model. Ant Group reports that the open vision-language model ran 3.27 times as fast on gene",
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "also_in": []
+  },
   {
    "url": "https://www.qwencloud.com/models/qwen-audio-4-live",
    "source": "TLDR AI",
@@ -130,6 +157,15 @@
    "also_in": []
   },
   {
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source": "Don't Worry About the Vase (Zvi)",
+   "weight": 1.2,
+   "title": "Anthropic and Alignment",
+   "snippet": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+   "published_at": "2026-12-30T16:40:53+00:00",
+   "also_in": []
+  },
+  {
    "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
    "source": "The Pragmatic Engineer (Gergely Orosz)",
    "weight": 1.2,
@@ -211,15 +247,6 @@
    "also_in": []
   },
   {
-   "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026",
-   "source": "Finextra headlines",
-   "weight": 1.0,
-   "title": "The biggest fintech trends of 2026",
-   "snippet": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic A",
-   "published_at": "2026-12-30T09:00:00+00:00",
-   "also_in": []
-  },
-  {
    "url": "https://www.exponentialview.co/p/ai-economy-2027",
    "source": "Exponential View (Azeem Azhar)",
    "weight": 1.0,
@@ -244,33 +271,6 @@
    "title": "Jarvis",
    "snippet": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've eve",
    "published_at": "2026-12-30T01:28:11+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.36",
-   "source": "GitHub: BerriAI/litellm",
-   "weight": 1.1,
-   "title": "BerriAI/litellm 1.108.36 (LTS)",
-   "snippet": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-",
-   "published_at": "2026-12-30T01:20:31+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-   "source": "Simon Willison",
-   "weight": 1.5,
-   "title": "Quoting Amos Wenger",
-   "snippet": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply ",
-   "published_at": "2026-12-30T01:19:23+00:00",
-   "also_in": []
-  },
-  {
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "source": "TLDR AI",
-   "weight": 1.5,
-   "title": "Google Reports Unauthorized Exfiltration From a Testing Environment (1 minute read)",
-   "snippet": "Google says an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a vulnerability invol",
-   "published_at": "2026-12-30T00:00:00+00:00",
    "also_in": []
   }
  ]
